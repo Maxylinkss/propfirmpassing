@@ -56,6 +56,10 @@ const SITE = {
   // on a stale file: the HTML file must stay at the site root after verification,
   // and the build wipes docs/ on every run, so it is written here rather than by hand.
   googleSiteVerification: 'google21a9e6a0ea2d4d8a',
+  // IndexNow key: the file /<key>.txt must be live at the site root before a URL
+  // submission is accepted. Like the Search Console file it is emitted by the
+  // build, because the build wipes docs/ on every run.
+  indexNowKey: '98bb0c7e8030219957cf3f2cc50c9d5b',
   telegram: TELEGRAM,
   disclosure:
     'This site is operated by the provider of the flat $220 service described here, so that provider\'s row in the price table is our own price rather than an independent figure. Prices for every other provider come from their own pricing pages, read on the dates shown.'
@@ -463,6 +467,9 @@ function build() {
       'google-site-verification: ' + SITE.googleSiteVerification + '.html\n'
     )
   );
+
+  // IndexNow key file. The body is the key itself, nothing else.
+  written.push(write(SITE.indexNowKey + '.txt', SITE.indexNowKey + '\n'));
 
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
   // GitHub Pages still answers maxylinkss.github.io/propfirmpassing/ with a 200 copy
