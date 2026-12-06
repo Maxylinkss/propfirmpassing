@@ -446,7 +446,7 @@ function programMatrix(firm) {
   }));
   return table({
     columns: [
-      'Program',
+      firm.short + ' program',
       'Market',
       'Phase 1 target',
       'Phase 2 target',
@@ -474,7 +474,7 @@ function dollarTable(firm) {
   }
   return table({
     columns: [
-      'Program and account size',
+      firm.short + ' program and account size',
       'Target in dollars',
       'Daily loss in dollars',
       'Maximum loss in dollars'
@@ -570,7 +570,7 @@ function equitySvg(firm) {
         <p class="figure-kicker">Figure 2 ${DASH} one target, two habits</p>
         <p>Illustration, not a track record. The upper path risks small and accepts losing days; the lower one oversizes the first three decisions and never reaches the fourth.</p>
       </div>
-      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Two illustrative equity paths: one reaching the profit target, one breaching the daily loss line">
+      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Two illustrative ${esc(firm.short)} equity paths: one reaching the profit target, one breaching the daily loss line">
         <line x1="60" y1="${yOf(0)}" x2="640" y2="${yOf(0)}" stroke="#c9c2b6" stroke-width="1.5"/>
         <line x1="60" y1="${yOf(target)}" x2="640" y2="${yOf(
     target
@@ -737,10 +737,11 @@ function firmPage(firm, firms) {
 <section class="intro">
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/#firms">Firms</a> / ${esc(firm.name)}</p>
-    <p class="eyebrow">Prop firm evaluations${MIDDOT}${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
+    <p class="eyebrow">${esc(firm.display || firm.short)} prop firm evaluations${MIDDOT}${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
     <h1>We pass your ${esc(firm.short)} challenge</h1>
     <p class="lede">${esc(firm.lede)}</p>
     <div class="cta-row">${tg}<a class="btn btn-ghost" href="/#demo">How the free demo works</a></div>
+    ${c.intro}
     <p class="micro">Flat $220 at any account size${MIDDOT}retries covered${MIDDOT}rules re-read on the day you order${MIDDOT}your account, your name, your payout.</p>
   </div>
 </section>
@@ -756,7 +757,7 @@ function firmPage(firm, firms) {
 
 <section class="section alt" id="dollars">
   <div class="wrap">
-    <h2>2. What those percentages cost in dollars</h2>
+    <h2>2. What ${esc(firm.short)}'s percentages cost in dollars</h2>
     ${ladderSvg(firm)}
     ${c.dollars}
     ${dollarTable(firm)}
@@ -774,14 +775,14 @@ function firmPage(firm, firms) {
 
 <section class="section alt" id="rules">
   <div class="wrap">
-    <h2>4. The four rules that get misread</h2>
+    <h2>4. The four ${esc(firm.short)} rules that get misread</h2>
     ${c.rules}
   </div>
 </section>
 
 <section class="section" id="paths">
   <div class="wrap">
-    <h2>5. Two paths through the same rulebook</h2>
+    <h2>5. Two ${esc(firm.short)} paths through the same rulebook</h2>
     ${equitySvg(firm)}
     ${c.equity}
   </div>
@@ -789,7 +790,7 @@ function firmPage(firm, firms) {
 
 <section class="section alt" id="process">
   <div class="wrap">
-    <h2>6. The pass, step by step</h2>
+    <h2>6. Passing a ${esc(firm.short)} account, step by step</h2>
     ${c.process}
     ${processFlow(firm)}
   </div>
@@ -797,14 +798,14 @@ function firmPage(firm, firms) {
 
 <section class="section" id="worked">
   <div class="wrap">
-    <h2>7. What the same target costs at three account sizes</h2>
+    <h2>7. What a ${esc(firm.short)} target costs at three sizes</h2>
     ${c.worked}
   </div>
 </section>
 
 <section class="section alt" id="sizing">
   <div class="wrap">
-    <h2>8. The sizing arithmetic, worked out</h2>
+    <h2>8. The sizing arithmetic on a ${esc(firm.short)} account</h2>
     ${c.sizing}
     ${riskTable(firm)}
     <p class="figure-note">Winners needed assumes a fixed ${
@@ -815,14 +816,14 @@ function firmPage(firm, firms) {
 
 <section class="section" id="payout">
   <div class="wrap">
-    <h2>9. Payouts, splits, and the change once you are funded</h2>
+    <h2>9. ${esc(firm.short)} payouts, splits, and the change once funded</h2>
     ${c.payout}
   </div>
 </section>
 
 <section class="section alt" id="handover">
   <div class="wrap">
-    <h2>10. What you get back at target</h2>
+    <h2>10. What you get back from a ${esc(firm.short)} pass</h2>
     ${c.handover}
   </div>
 </section>
