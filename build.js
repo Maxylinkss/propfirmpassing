@@ -686,6 +686,9 @@ function firmSchema(firm) {
         '@type': 'Service',
         '@id': SITE.url + '/' + firm.slug + '/#service',
         name: firm.name + ' evaluation passing service',
+        // The firm is written both as one word and two, and searchers use both, so the
+        // alternate spellings belong in the entity rather than only in the prose.
+        alternateName: firm.aliases,
         serviceType: 'Prop firm evaluation passing',
         description:
           'Completion of a ' +
@@ -734,7 +737,7 @@ function firmPage(firm, firms) {
 <section class="intro">
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/#firms">Firms</a> / ${esc(firm.name)}</p>
-    <p class="eyebrow">${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
+    <p class="eyebrow">Prop firm evaluations${MIDDOT}${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
     <h1>We pass your ${esc(firm.short)} challenge</h1>
     <p class="lede">${esc(firm.lede)}</p>
     <div class="cta-row">${tg}<a class="btn btn-ghost" href="/#demo">How the free demo works</a></div>
