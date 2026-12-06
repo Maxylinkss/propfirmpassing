@@ -25,7 +25,7 @@
       "headlineSize": 50000,
       "assumedRR": 1.5,
       "title": "We Pass Your SharkFunded Prop Firm Challenge — Flat $220",
-      "description": "We pass SharkFunded prop firm challenges for a flat $220 at any account size: Lite, Prime, Strike or Instant. Rules re-read before we start, free 7-day demo, retries covered.",
+      "description": "We pass SharkFunded prop firm challenges for a flat $220 at any size: Lite, Prime, Strike or Instant. Rules re-read before we start, free demo, retries covered.",
       "lede": "We pass SharkFunded challenges, also written Shark Funded. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $5,000 to $100,000, on any of the firm's evaluation products.",
       "programs": [
         {
@@ -1192,6 +1192,433 @@
         {
           "q": "Are these Hola Prime figures current?",
           "a": "They were read from the plan objectives, comparison table, Fly pages, payout policy and rule change log on 6 December 2026. The firm changed the Fly plans on 10 and 20 November 2026 and publishes each change, so before an order we re-read the plan you are buying and tell you if anything has moved."
+        }
+      ]
+    },
+    {
+      "slug": "fundedsquad",
+      "name": "FundedSquad",
+      "short": "FundedSquad",
+      "display": "Funded Squad",
+      "aliases": [
+        "Funded Squad",
+        "FundedSquad",
+        "funded squad prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://fundedsquad.com/",
+      "platforms": "MetaTrader 5 and cTrader, plus the firm's own perpetuals venue",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "2 Step Lite",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Funded Squad Challenge — Flat $220",
+      "description": "We pass Funded Squad challenges for a flat $220 at any size: 1 Step Lite, Flex or Pro, 2 Step Lite, Flex or Squad, and both Instant accounts. Rules re-read first.",
+      "lede": "We pass FundedSquad challenges, also written Funded Squad: eight products across a one-phase line, a two-phase line and two instant accounts. You buy the evaluation in your own name, we trade it to target inside the firm's daily limit, and you get the account back at target with the statement. Flat $220 at any size, from $5,000 to $200,000.",
+      "programs": [
+        {
+          "name": "1 Step Lite",
+          "market": "CFD",
+          "target1": 8,
+          "target2": null,
+          "daily": 3,
+          "max": 7,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "Up to 100%",
+          "payout": "On demand (add-on)",
+          "notes": "The shortest route on the menu: one 8% target, a 7% static floor and no minimum trading days at all."
+        },
+        {
+          "name": "1 Step Flex",
+          "market": "CFD",
+          "target1": 9,
+          "target2": null,
+          "daily": 3,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "Up to 100%",
+          "payout": "Bi-weekly",
+          "notes": "Three points more target than Lite in exchange for three points more floor, a 20% bonus on the evaluation gains, and a slower payout cycle."
+        },
+        {
+          "name": "1 Step Pro",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80% (100% add-on)",
+          "payout": "Daily",
+          "notes": "The payout product. A 10% target, then daily rewards, but the funded floor tightens to 6% and a 1.5% floating loss rule applies."
+        },
+        {
+          "name": "2 Step Lite",
+          "market": "CFD",
+          "target1": 6,
+          "target2": 6,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "Up to 100%",
+          "payout": "Weekly (add-on)",
+          "notes": "The most forgiving shape on the site: two 6% phases, a 4% daily limit and an 8% static floor that never moves."
+        },
+        {
+          "name": "2 Step Flex",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 6,
+          "daily": 4,
+          "max": 12,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "Up to 100%",
+          "payout": "Bi-weekly",
+          "notes": "Twelve percent of floor with a 4% daily limit, three minimum days per phase, and the same 20% evaluation bonus as the one-phase Flex."
+        },
+        {
+          "name": "2 Step Squad",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 8,
+          "daily": 5,
+          "max": 12,
+          "maxType": "static",
+          "minDays": 5,
+          "consistency": "None",
+          "split": "80% (100% add-on)",
+          "payout": "Bi-weekly",
+          "notes": "The two-phase line with the widest daily allowance and the heaviest target: 8% twice at a 5% daily limit. The firm's own help article contradicts itself on two of these figures, so the order is checked by hand."
+        },
+        {
+          "name": "Instant Lite",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "trailing",
+          "minDays": 5,
+          "consistency": "None",
+          "split": "Up to 100%",
+          "payout": "On demand",
+          "notes": "No evaluation and no target, but the 6% floor trails your balance upward, so profits that are given back can end the account."
+        },
+        {
+          "name": "Instant Flex",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "static",
+          "minDays": 4,
+          "consistency": "None",
+          "split": "Up to 90%",
+          "payout": "On demand",
+          "notes": "A 5% fixed floor and a 3% daily limit from the first trade, with news trading available as a paid add-on."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Funded Squad does not sell one challenge. It sells eight, and the names repeat words that do not mean the same thing twice. Lite is the faster, cheaper shape on both evaluation lines; Flex trades a bigger target for more room and a bonus; Pro is the one-phase product with daily payouts; Squad is the two-phase product with a 5% daily allowance. Anyone comparing them by the headline target alone will buy the wrong one.</p><p>What follows is the arithmetic of the eight products, read from the firm's own model pages and help centre on 6 December 2026. Where the firm's own documents disagree with each other, this page says so rather than choosing the number that reads better.</p>",
+        "programs": "<p>Start with the shape of the loss limits, because the targets are the least interesting number on this site. Every evaluation product uses static drawdown: a floor fixed below the starting balance that never follows profits upward. That is a friendlier rule than a trailing floor and a less friendly one than it sounds, because it also never moves down, and a trader who has given back half the account cannot widen it by making a little back.</p><p>The one-phase line has three variants. Lite is an 8% target against a 7% static floor and a 3% daily limit, at 1:100, with rewards on demand available as an add-on and no minimum trading days. Flex is a 9% target against a 10% floor, at 1:50, with three minimum days, bi-weekly rewards and a 20% bonus on the simulated gains from the evaluation. Pro is a 10% target at a 3% daily limit, with a 10% floor during the evaluation that tightens to 6% once funded, daily payouts, a 1.5% floating loss rule on the funded side and a 2% cap on a single reward.</p><p>The two-phase line follows the same Lite and Flex logic, plus Squad. Lite is 6% then 6% at a 4% daily limit on an 8% floor, with weekly rewards available as an add-on and no minimum days. Flex is 8% then 6% at the same 4% daily limit, but on a 12% floor and with three minimum days per phase. Squad is 8% then 8% at a 5% daily limit on a 12% floor, with five minimum days, an 80% split that can be raised to 100% with an add-on, and a 1.5% floating loss rule on the funded side.</p><p>Then the two instant accounts, which have no target because there is no evaluation. Instant Lite carries a 3% daily limit and a 6% floor that trails the balance, with five minimum trading days, on-demand rewards and a split of up to 100%. Instant Flex carries the same 3% daily limit against a fixed 5% floor, four minimum days, on-demand rewards, up to 90% and news trading as an add-on. The difference between those two is not the size of the floor. It is whether the floor moves.</p><p>One warning before the table is read as gospel. Funded Squad's help article for 2 Step Squad gives 8% then 8% at a 5% daily limit and a 12% static floor in its table, and then describes 4% daily and 8% maximum in the body of the same article, with an example that uses a 12% figure. The checkout and the model page both point at the table. We quote the table, and we re-read the checkout on the day an order is placed, because that is the document that governs the purchase.</p>",
+        "dollars": "<p>Percentages are where Funded Squad is easiest to misjudge, because the account sizes run to $200,000 and a single-digit percentage at that size is a real amount of money. On a $50,000 2 Step Lite account, the 4% daily limit is $2,000 and the 8% floor is $4,000. Two bad days at the daily limit consume the entire floor with nothing left over. On a $10,000 account the same percentages are $400 and $800, which sounds survivable until it is measured against the spread and slippage on a gold position large enough to matter.</p><p>The table below converts every product at every size the firm publishes. Read it down a column rather than across a row: the daily figure is what a single session can take, and the maximum is the total budget for the evaluation. When the daily figure is half the maximum, the account can absorb two full losing days only if the first one is not followed by a second at the same size. When it is a third of the maximum, as it is on 2 Step Flex, a losing streak has somewhere to go before the floor is in play.</p><p>The 1 Step Pro line is the exception worth pricing separately. Its evaluation floor is 10% of the account, but its funded floor is 6%, so a trader who passes by using the full width of the evaluation has learned a shape the funded account will not accept. On a $100,000 Pro account that is the difference between a $10,000 cushion and a $6,000 one.</p>",
+        "lost": "<p>Funded Squad evaluations almost never fail on the target. They fail on the daily limit, or on the funded-side rules that arrive after the target is reached. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Sizing the first trade from the target",
+            "p": "An 8% target invites a trader to think in eights. Risk 2% a trade, four winners, done. The first two trades lose, the account is 4% down, and a 3% daily limit was breached on the second one. The target says nothing about position size. The daily limit is the only number that should be allowed to size a trade."
+          },
+          {
+            "h": "Reading a static floor as a trailing one",
+            "p": "Funded Squad's evaluation floors are static, so realised profit is banked and cannot be taken back by the rulebook. Traders arriving from trailing-drawdown firms over-correct: they refuse to give back any open profit, close winners early and never let a position reach the target. The floor is not following them. The market is the only thing that can take the profit back."
+          },
+          {
+            "h": "Forgetting which instant account trails",
+            "p": "Instant Lite has a 6% floor that trails the balance, and Instant Flex has a 5% floor that does not. The Lite account is the one with the higher split, and it is also the one where a good week followed by a normal pullback can end the account. A trader who buys Lite for the split and trades it like the static Flex account will lose it in profit."
+          },
+          {
+            "h": "Ignoring the funded-side tightening",
+            "p": "1 Step Pro funds at a 6% floor, not the 10% the evaluation allowed, and adds a 1.5% floating loss rule plus a 2% single-reward cap. A trader who passes by holding through a 4% intraday drawdown has demonstrated exactly the habit the funded account penalises. The pass is not the end of the rules; it is the point where a tighter set begins."
+          }
+        ],
+        "rules": "<p><strong>The daily limit resets at midnight UTC.</strong> Funded Squad's help centre states that the daily drawdown is calculated at 12:00 AM UTC from the account balance or equity at that moment. That means the allowance is a percentage of the day's starting figure, not of the original purchase. A good day raises tomorrow's dollar allowance; a bad day lowers it.</p><p><strong>Static means static.</strong> The maximum loss floor is set from the initial balance and does not move. On a $50,000 2 Step Lite account the floor sits at $46,000 for the life of the evaluation, whether the balance is $48,000 or $58,000. Reaching the target does not move it, and neither does withdrawing profit, because there is no profit to withdraw before the pass.</p><p><strong>Minimum days are counted in profit, not in activity.</strong> Where a product has minimum trading days, the help centre describes them as days with at least 0.5% of the initial balance generated. A day with ten trades and no net gain does not count. On 2 Step Flex that is three qualifying days in each phase; on 2 Step Squad it is five.</p><p><strong>The funded-side floating rule is separate from the floor.</strong> On 2 Step Squad and 1 Step Pro, a combined floating loss of 1.5% of the initial balance across open positions is a violation even if the trades later recover. The first breach cuts the split to 40%; the second closes the account. That rule is not a drawdown limit and does not replace one. All of the limits apply at once.</p><p><strong>Trades held for less than two minutes are treated differently by default.</strong> Funded Squad sells an add-on that removes the two-minute rule, which is the clearest statement of what the default does: very short-held trades do not count in the way longer ones do. Anyone whose method lives inside a two-minute candle should price that add-on into the purchase rather than discover the rule at payout.</p>",
+        "equity": "<p>The two lines below are the same $50,000 2 Step Lite account, the same 6% target and the same trader, separated by one decision. The upper path risks 0.5% a position, accepts nine losing trades over eleven sessions, and reaches target on day fourteen. The lower path risks 1.5% on each of its first three trades, loses two, and is through the 4% daily limit before the fourth.</p><p>Nothing about the entries changes between the lines. The rulebook does not care how good the analysis was. It cares how much was at risk when the analysis was wrong.</p>",
+        "process": "<p>The service is deliberately unglamorous, because the rules are where these accounts are won and lost. Seven steps, in order, every time.</p>",
+        "processSteps": [
+          "You message us on Telegram with the Funded Squad model and account size you are considering, before you buy anything.",
+          "We re-read that model's page and help article on the day, because the Lite, Flex, Pro and Squad lines differ in ways the marketing does not spell out.",
+          "We tell you whether the model you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the evaluation yourself, in your own name, on your own account. We do not resell accounts and we do not take payment for the challenge fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>A 6% target on a $50,000 2 Step Lite account is $3,000, reached in two phases of $3,000 each if the target is measured from each phase's starting balance. At 0.5% risk per position, a winner at 1.5R returns 0.75% of the account, or $375. Eight winners cover the phase with room for the losing trades that sit between them. At 1% risk the same eight winners arrive twice as fast and the account has half as many attempts before the daily limit is in play.</p><p>Put that in instruments. One standard lot of EURUSD pays about $10 a pip; 0.5% of $50,000 is $250, so a 25-pip stop is the largest position that respects the risk at one lot, or a 12-pip stop at two lots. On gold, one lot is roughly $100 a dollar of movement, so a $4 stop at half a lot risks $200. Neither of those is a large position. That is the point: the accounts are large and the risk per decision is not.</p><p>The one-phase line changes the arithmetic without changing the discipline. A 9% target on a $50,000 1 Step Flex account is $4,500, reached in one phase. At 0.5% risk and 1.5R winners, that is twelve winners, with a 10% floor absorbing losing runs that the two-phase account would have split across two phases. The target is bigger because there is no second chance to reset the phase.</p><p>The instant accounts invert the question entirely. There is no target, so the arithmetic is about how much can be lost before the floor is reached. On a $50,000 Instant Flex account, a 5% floor is $2,500 and a 3% daily limit is $1,500. The first bad day can consume 60% of the entire budget. On Instant Lite the 6% floor trails, which means the budget grows with the balance and shrinks back when profit is given up; the account is not a fixed runway but a moving one.</p>",
+        "sizing": "<p>The table below is the arithmetic a trader should do before the first trade, not after the first loss. It assumes a fixed target of 1.5R per winner, does not compound, and counts consecutive losses in the worst possible order. Real sequences are messier and usually kinder. The point is the order of magnitude, not a forecast.</p><p>Two columns matter more than the rest. The fourth column is how many consecutive losses at a given risk take the account to the daily line; the fifth is how many take it to the static floor. On a 4% daily limit and an 8% floor, the second number is exactly twice the first. That ratio is the account's entire margin for error, and it does not change with the size of the account or the quality of the entries.</p><p>At 0.5% risk the 2 Step Lite account survives eight consecutive losses before the daily limit and sixteen before the floor. At 1.5% it survives two and five. No target is worth that trade, because the target can be reached across as many sessions as the trader wants and the floor cannot be refunded.</p>",
+        "payout": "<p>Funded Squad pays 80% on the products that do not advertise a higher split, and up to 100% on the ones that do, usually through an add-on bought at checkout. The 2 Step Squad help article is explicit: 80% standard, 100% with the add-on, paid every 14 days, with weekly rewards and the removal of the two-minute rule sold separately.</p><p>The payout cycles are not the same across the eight products, and this is where the Lite and Flex distinction earns its name. One Step Lite has rewards on demand available as an add-on. One Step Flex is bi-weekly. One Step Pro pays daily. Two Step Lite offers weekly rewards as an add-on. Two Step Flex and Two Step Squad are bi-weekly. Both instant accounts are on demand with no withdrawal threshold.</p><p>Processing is quoted at 48 hours for 99% of rewards, and the firm publishes a running rewards total on its model pages. The minimum payout is $100. The account fee is refunded after the second approved payout on the products that carry a refundable fee, which is every evaluation model; the instant accounts are not refundable. The 20% evaluation bonus on the Flex models is paid with the first reward, not at the pass.</p><p>The 1 Step Pro cap deserves its own sentence. Its help article lists a 2% profit cap alongside the daily payout cycle, which means a single reward is capped at 2% of the account rather than paid on every dollar of profit at once. That is a real constraint on a fast, large winner, and it is the kind of detail that turns a headline daily payout into something slower in practice.</p>",
+        "handover": "<p>At target you get the account back with the statement, the phase results and the date of the pass. It stays in your name, on your email, with your payment method attached, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed rather than passed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the limit was. Retries are covered by the flat fee, so a failed attempt is not a second invoice. That is the whole reason the fee is flat rather than a percentage of the account: a retry has to be affordable, or the service only works when it is not needed.</p><p>What you do with the funded account is your decision. Some clients trade it themselves and use the pass as proof of process. Some take a second pass at a larger size. Some stop at the pass and use the statement as the thing they came for. None of those choices changes the price.</p>",
+        "fit": "<p>Eight products is enough choice to make the wrong one easy to buy. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "2 Step Lite",
+            "profile": "First evaluation, tightest budget",
+            "why": "Two 6% phases at a 4% daily limit on an 8% floor is the most forgiving shape Funded Squad sells, and the fee is at the bottom of the range. The lack of minimum trading days means a clean week can finish it."
+          },
+          {
+            "program": "2 Step Flex",
+            "profile": "Wants room to be wrong twice",
+            "why": "A 12% static floor is the widest cushion on the two-phase line, and the 20% evaluation bonus is paid with the first reward. The cost is three qualifying days per phase and a bi-weekly payout cycle."
+          },
+          {
+            "program": "1 Step Lite",
+            "profile": "Wants one phase and a fast payout",
+            "why": "One 8% target, no minimum days, 7% static floor and on-demand rewards available as an add-on. The fastest clean route on the site, with the smallest margin between the daily limit and the floor."
+          },
+          {
+            "program": "1 Step Pro",
+            "profile": "Already funded elsewhere, wants daily payouts",
+            "why": "The only Funded Squad product with a daily reward cycle. The trade-off is a 6% funded floor, a 1.5% floating rule and a 2% single-reward cap, all of which arrive after the pass rather than before it."
+          },
+          {
+            "program": "Instant Flex",
+            "profile": "Has a method, does not want an evaluation",
+            "why": "A fixed 5% floor is easier to size against than a trailing one, and the 3% daily limit is the same as every other model. The split is 90% rather than 100%, which is the price of the static floor."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because the firm does not publish one per model and we do not have a sample large enough to invent one. It will not claim that the service makes a challenge easy: the limits are the same whether a trader or a service is holding the mouse, and a 4% daily limit does not care who is at the keyboard.</p><p>It will not pretend the products are interchangeable. The difference between a 7% and a 10% static floor, or between a trailing 6% and a static 5%, is the difference between an account that survives a normal losing week and one that does not. Anyone who describes those as minor is selling something.</p><p>It also will not hide the documentation problem. Funded Squad's 2 Step Squad help article contradicts itself on the daily limit and the floor, and the checkout is the only document that settles it. That is a reason to re-read the checkout before buying, not a reason to avoid the firm. Every prop firm's rule pages drift; the ones that drift least are the ones that get read twice.</p><p>Finally, this page does not recommend buying an account you cannot afford to lose the fee on. A challenge fee is not an investment and the evaluation is simulated trading. The fee buys a chance to demonstrate a process, and the firm's own disclaimer says so in plainer language than most.</p>",
+        "history": "<p>Funded Squad operates as a simulated trading firm under Devionics Technology FZCO, with FundedSquad Ltd registered in Saint Lucia and an office in Colombo, Sri Lanka. The site describes accounts in 130+ countries and publishes a cumulative rewards figure that passed $4 million at the time of reading. Those are the firm's own numbers and this page repeats them as claims, not as audited facts.</p><p>The product line has moved quickly. The one-phase line now has Lite, Flex and Pro; the two-phase line has Lite, Flex and Squad; and the instant line has Lite and Flex. A separate perpetuals venue is advertised alongside the CFD business. That pace of change is the reason the order process begins with a re-read of the current model page rather than a cached summary, and the reason the 2 Step Squad discrepancy exists at all.</p><p>Restrictions are explicit: the service is not intended for residents of the United States, and it is unavailable in a list of sanctioned jurisdictions that includes North Korea, Iran, Libya, Somalia, South Sudan, Sudan, Syria and Yemen. Traders must be 18 or over.</p>",
+        "instruments": "<p>Evaluations run on MetaTrader 5 and cTrader, with the perpetuals venue separate. The instrument list covers forex, metals, indices, commodities and crypto, and the leverage is not uniform across them. Funded Squad's help centre lists 1:100 on forex for the evaluation models, 1:20 on metals, indices and commodities, and 1:2 on crypto; the one-phase Flex is listed at 1:50 on forex. The instant accounts are 1:50 across the board.</p><p>Expert advisors are allowed on every model, which is unusual enough to be worth stating plainly: the firm permits automated execution, and the add-on list does not include a rule against it. What the two-minute rule and the floating-loss rules do is constrain the kind of automated trading that lives inside a single candle.</p><p>Leverage is not the same thing as position size. At 1:100 a $50,000 account can open a notional position far larger than anything the daily limit would tolerate, which is why the risk table earlier in this page is the more useful document. The platform will let a trader open a position that ends the account in one candle. The rulebook will not stop it either. That part is on the trader, or on the service holding the mouse.</p>",
+        "why": "<p>We wrote this page because Funded Squad is one of the firms traders ask about by name, and because the eight-product menu is genuinely hard to compare from the marketing pages. The Lite and Flex labels repeat across two lines and mean different things on each; the Pro and Squad products have their own funded-side rules; and the instant accounts differ mainly in whether the floor trails. A single page that puts the numbers side by side is more useful than another review that lists the same eight names without the arithmetic.</p><p>The service on this page is the same flat $220 as every other firm page on this site. The price does not change with the account size, the model or the number of phases, and it does not change if the first attempt fails. You buy the evaluation, we trade it, you keep the account. That is the entire transaction.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Funded Squad challenge for me?",
+          "a": "Yes. You buy the evaluation in your own name, we trade it to target inside the firm's daily limit for a flat $220, and you get the account back at target with the statement. We do not resell accounts, and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which Funded Squad model should I buy?",
+          "a": "For a first evaluation, 2 Step Lite at a 4% daily limit and an 8% static floor is the most forgiving shape. If you want one phase and a fast payout, 1 Step Lite. If you want the widest floor, 2 Step Flex at 12%. If you want daily payouts, 1 Step Pro, but read its funded-side rules first."
+        },
+        {
+          "q": "What is the difference between Funded Squad Lite and Flex?",
+          "a": "On the one-phase line, Lite is an 8% target with a 7% floor at 1:100 and on-demand rewards as an add-on. Flex is a 9% target with a 10% floor at 1:50, three minimum days, bi-weekly rewards and a 20% bonus on the evaluation gains. On the two-phase line the same split applies: Lite is 6% then 6% on an 8% floor, Flex is 8% then 6% on a 12% floor."
+        },
+        {
+          "q": "Is Funded Squad drawdown static or trailing?",
+          "a": "Every evaluation model is static, set from the initial balance and never moved by profit. The instant accounts differ: Instant Lite has a 6% trailing floor, Instant Flex has a fixed 5% static floor."
+        },
+        {
+          "q": "When does the Funded Squad daily loss limit reset?",
+          "a": "At 12:00 AM UTC, according to the firm's help centre. The limit is calculated from the balance or equity at that moment, so the dollar allowance is a percentage of the day's starting figure rather than the original purchase."
+        },
+        {
+          "q": "How much does a Funded Squad account cost?",
+          "a": "The fee is one-time and varies by model and size. At the time of reading, the $5,000 one-phase tier listed $89 before a promotion. Evaluation fees are refundable after the second approved payout on the models that carry a refund; the instant accounts are not refundable."
+        },
+        {
+          "q": "What is the Funded Squad 1.5% floating loss rule?",
+          "a": "On 2 Step Squad and 1 Step Pro, a combined unrealised loss of 1.5% of the initial balance across all open positions is a violation even if the trades recover. The first breach cuts the split to 40%; the second closes the account. It sits alongside the daily and maximum limits, not instead of them."
+        },
+        {
+          "q": "Are Funded Squad payouts really within 48 hours?",
+          "a": "The firm says 99% of rewards are processed within 48 hours, and publishes a running total on its model pages. The payout cycle differs by product: daily on 1 Step Pro, bi-weekly on the Flex and Squad lines, on demand on the instant accounts, and weekly or on demand as an add-on on the Lite models."
+        }
+      ]
+    },
+    {
+      "slug": "fundedroom",
+      "name": "The Funded Room",
+      "short": "Funded Room",
+      "display": "The Funded Room",
+      "aliases": [
+        "The Funded Room",
+        "Funded Room",
+        "the funded room prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://thefundedroom.com/",
+      "platforms": "the firm's own web terminal and mobile app",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "headlineProgram": "Two-Step",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Funded Room Challenge — Flat $220",
+      "description": "We pass The Funded Room challenges for a flat $220 at any size: Instant, One-Step or Two-Step. Rules re-read before we start, daily limits explained in dollars.",
+      "lede": "We pass The Funded Room challenges, also searched as Funded Room: a name easy to confuse with a dozen other rooms, and a firm split into three products with three different sets of limits. You buy the evaluation in your own name, we trade it to target under the firm's own rulebook, and you get the account back with the statement. Flat $220 at any size, from $5,000 to $100,000.",
+      "programs": [
+        {
+          "name": "Instant Funding",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 7,
+          "consistency": "15% (best day or best trade)",
+          "split": "80%",
+          "payout": "Weekly window, Sunday 23:59 to Monday 12:00 IST",
+          "notes": "No evaluation. The daily allowance recalculates from the 2 AM UTC balance each day, so profit raises tomorrow's dollar limit and a loss lowers it."
+        },
+        {
+          "name": "One-Step",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80%",
+          "payout": "Weekly window, Sunday 23:59 to Monday 12:00 IST",
+          "notes": "One 10% phase at a 3% daily limit and a 6% static floor. Three qualifying evaluation days, seven funded days before a payout, and a 3% maximum risk per trade once funded."
+        },
+        {
+          "name": "Two-Step",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 5,
+          "consistency": "None",
+          "split": "80%",
+          "payout": "Weekly window, Sunday 23:59 to Monday 12:00 IST",
+          "notes": "8% then 5% at a 5% daily limit on a 10% static floor, five qualifying days per phase, and higher leverage than the other two products."
+        }
+      ],
+      "copy": {
+        "intro": "<p>The Funded Room is a three-product firm: an instant funded account, a one-phase evaluation and a two-phase evaluation. They do not share a daily loss basis, they do not share leverage, and they do not share a minimum-days rule. The one thing they do share is the payout window, which is narrower than any other firm on this site and is the detail most traders discover only when they try to withdraw.</p><p>Everything below was read from the firm's rules page and terms and conditions on 6 December 2026. The terms are the longer document and the one that wins in a dispute, so where the two differ this page follows the terms.</p>",
+        "programs": "<p>The instant account is the simplest shape: no target, a 3% daily loss limit, a 6% static floor, seven minimum trading days before the first payout and a 15% consistency rule. Its daily limit is the odd one out, because it recalculates from the balance at 2 AM UTC each day. Start a day at $10,500 after a good session and the allowance is 3% of $10,500, or $315. Start a day at $9,800 and it is $294. The rule scales with the account rather than staying fixed at 3% of the original purchase.</p><p>The one-phase evaluation is a 10% target at a 3% daily limit on a 6% static floor, with three qualifying trading days in the evaluation and seven in the funded stage. Its daily limit is fixed at 3% of the initial balance, measured from the 2 AM balance, so a good day does not raise tomorrow's dollar allowance. Once funded, a 3% maximum risk per trade applies, and multiple positions on the same asset on the same day count as one trade for that rule.</p><p>The two-phase evaluation is 8% then 5% at a 5% daily limit on a 10% static floor, with five qualifying days in each phase and seven in the funded stage. It also carries the highest leverage of the three: 1:100 on forex, 1:30 on commodities and 1:2 on crypto, against 1:30, 1:10 and 1:1 on the other two products. That is not a small difference. It is the difference between a position that can be sized to the daily limit and one that can breach it on a single candle.</p><p>The trading-day definition is the same on all three products and is stricter than most. A day counts only if the balance at the next 2 AM UTC snapshot has moved by at least 0.25% in either direction. On a $10,000 account that is $25. A day with twenty trades and a $20 net gain does not count. A day with one trade and a $30 net gain does.</p>",
+        "dollars": "<p>At $50,000 the percentages become the numbers a trader actually manages. The two-phase account carries a 5% daily limit, which is $2,500, and a 10% floor, which is $5,000. Two full losing days at the daily limit consume the entire floor. The one-phase account carries a 3% daily limit, $1,500, and a 6% floor, $3,000, which is the same two-to-one ratio in a tighter package. The instant account is the same shape again at a different starting point, with the daily figure recalculating each morning.</p><p>Read the table by column. The daily figure is a session's budget; the maximum is the account's life. When the ratio between them is two to one, the account has exactly two full attempts at the daily limit before the floor is reached, and only if the first attempt does not leave the second one short. That is not a generous margin, and it is the same margin at every account size.</p><p>The fixed-versus-recalculated distinction is worth pricing too. On the two-step account, a 5% daily limit on $50,000 is $2,500 every day of the evaluation, whether the account is at $50,000 or $54,000. On the instant account, a 3% limit on a balance that has grown to $54,000 is $1,620 rather than $1,500. The instant account's allowance grows with success; the evaluation's does not.</p>",
+        "lost": "<p>The Funded Room's limits are not unusual in size. What ends accounts here is the interaction between a fixed daily allowance, a static floor and a payout window that opens once a week. Four patterns repeat.</p>",
+        "lostCards": [
+          {
+            "h": "Trading the evaluation like the instant account",
+            "p": "On the instant account, the daily allowance is recalculated from the 2 AM balance, so a good day raises tomorrow's dollar limit. On the one-step and two-step evaluations it is fixed at a percentage of the initial balance. A trader who carries the instant habit into an evaluation over-sizes after a winning day and finds the limit has not moved with the balance."
+          },
+          {
+            "h": "Assuming a trading day counted",
+            "p": "A trading day only counts if the balance moves by 0.25% or more by the next 2 AM UTC snapshot. A trader who needs five qualifying days can spend a week at the screen, finish flat, and still need five more. The clock is measured in balance movement, not in screen time."
+          },
+          {
+            "h": "Reaching target on a Thursday",
+            "p": "Payout requests are only accepted from Sunday 23:59 IST to Monday 12:00 IST. A pass on Thursday means the funded account is live for four days before a request can even be submitted. Traders who plan their exit around an immediate payout plan it around a window that is roughly twelve hours wide."
+          },
+          {
+            "h": "Letting one trade carry the account",
+            "p": "In the funded stage of both evaluations, no single trade may risk 3% or more of the account, and multiple positions on the same asset on the same day are counted together. A 4% risk on one idea is not a large trade by most standards; here it is a rule violation before it is a loss."
+          }
+        ],
+        "rules": "<p><strong>The daily limit resets at 2 AM UTC, and the basis depends on the product.</strong> The instant account recalculates 3% from the balance at that moment. The one-step and two-step evaluations use a fixed 3% and 5% of the initial balance, measured from the 2 AM balance. That is the single most important difference between the three products and the one most often missed.</p><p><strong>The floors are static.</strong> Six percent on the instant and one-step accounts, ten percent on the two-step, all set from the initial balance. Profit never moves the floor up, which is friendly, and a withdrawal never moves it down, which is not. On a $50,000 two-step account the floor is $45,000 for the life of the evaluation.</p><p><strong>Risk per trade is capped once funded.</strong> On the funded stage of both evaluations, no single trade may risk 3% or more of total capital, every position must carry a stop or equivalent risk management, and multiple trades on the same asset on the same day are treated as one trade. This is a rule about intent as much as size, and it is checked independently of the daily limit.</p><p><strong>Fast trading is restricted in two ways.</strong> More than three filled orders in the same direction on the same asset within three minutes is classified as high-frequency trading; the first offence is a warning and the second fails the account. Separately, if more than 10% of trades are closed inside one minute, or more than 10% of profits come from trades closed inside one minute, a payout cannot be requested until those ratios fall back under 10%.</p><p><strong>News profits are conditional once funded.</strong> News trading is allowed during the evaluation. On a funded account, profit from a trade opened or closed within three minutes of a high-impact event does not count unless the position was opened at least five hours before the event. Holding through news is allowed; trading the spike is not paid for.</p><p><strong>Hedging, copy trading and account sharing are prohibited.</strong> Opposite positions on the same instrument in the same account, or across accounts at this firm or another, are treated as arbitrage. Third-party copy trading and account management are not allowed. Expert advisors for trade and risk management are allowed; EAs built to pass evaluations are not. Accounts inactive for 30 consecutive days are closed.</p>",
+        "equity": "<p>The two lines below are the same $50,000 Two-Step account and the same 8% first-phase target, separated by position size. The upper path risks 0.5% a position, absorbs ten losing trades over twelve sessions, and reaches the target on day fifteen. The lower path risks 1.5% on its first three trades, loses two, and is through the 5% daily limit on the third.</p><p>The entries are identical. Only the size differs. That is the entire lesson of the rulebook, and it is the reason the service trades to the limit rather than to the target.</p>",
+        "process": "<p>The process is the same on every firm page, because the rules are where these accounts are won and lost. Seven steps, in order.</p>",
+        "processSteps": [
+          "You message us on Telegram with the product and account size you are considering: Instant, One-Step or Two-Step.",
+          "We re-read the rules page and the terms and conditions on the day, because the daily loss basis and the leverage differ between the three products.",
+          "We tell you whether the product you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the evaluation yourself, in your own name, on your own account. We do not resell accounts and we do not take the challenge fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the fixed daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>An 8% first phase on a $50,000 Two-Step account is $4,000. The second phase is a 5% target, $2,500, and it sits on a 10% floor that has not moved. At 0.5% risk per position, a 1.5R winner returns 0.75%, or $375, so eleven winners cover the first phase with a losing trade or two between them. At 1% risk the same eleven winners arrive twice as fast, and the account has half as many attempts before the 5% daily line is in play.</p><p>In instruments, 0.5% of $50,000 is $250. One standard lot of EURUSD pays about $10 a pip, so a 25-pip stop is the largest position at one lot; at two lots the stop has to be inside 12 pips. On gold, a half-lot with a $5 stop risks around $250. Those are small positions relative to the account, and that is the arithmetic the 1:100 leverage makes easy to ignore.</p><p>The one-phase product pays the same kind of arithmetic at a different shape. A 10% target on $50,000 is $5,000, reached in a single phase on a 6% floor, at a 3% daily limit. At 0.5% risk and 1.5R winners that is fourteen winners, with no second phase to reset the account and a floor half the size of the two-step's. The two-step is more forgiving per phase and slower overall; the one-step is faster and less forgiving.</p><p>The instant account has no target at all, so the arithmetic is about runway. On a $50,000 Instant account, the 6% floor is $3,000 and the 3% daily limit is $1,500, but the daily figure recalculates each morning. Two bad days at the limit take the account to the floor if both days start at the original balance. A single good day first raises the allowance for the next day and widens the runway slightly. It is a smaller margin than the percentages suggest.</p>",
+        "sizing": "<p>The table below is the arithmetic to do before the first trade. It assumes a fixed 1.5R target per winner, does not compound, and counts losing trades in the worst possible order. Real sequences are kinder. The point is the order of magnitude.</p><p>Two columns matter. The fourth is how many consecutive losses at a given risk reach the daily line; the fifth is how many reach the static floor. On the Two-Step product the fifth is exactly twice the fourth, because 10% is twice 5%. On the one-step it is also twice, because 6% is twice 3%. The ratio is built into every product this firm sells.</p><p>At 0.5% risk the two-step survives ten consecutive losses before the daily limit and twenty before the floor. At 1.5% it survives three and six. No entry quality compensates for choosing the second column, because the target can be reached over as many sessions as the trader wants and the floor cannot be reset.</p>",
+        "payout": "<p>The Funded Room pays 80% on all three products, with a scaling plan that the terms say can raise the share for traders who meet its criteria. The minimum withdrawal is $100, paid in USDT on Ethereum, BNB Chain or Tron. Processing is quoted at under two hours once a request is submitted, or up to 24 hours where verification is needed.</p><p>The payout window is the distinctive rule. Requests are only accepted from Sunday 23:59 IST to Monday 12:00 IST, which is a window of roughly twelve hours once a week. A request submitted on Tuesday is not processed late; it is not accepted. That single rule changes how a funded account is planned. A pass on a Thursday means the first request cannot be made for four days, and a trader who is travelling or asleep during that window waits another week.</p><p>Before the first payout, seven trading days are required on every product, counted the same way as everywhere else in this rulebook: the balance must move by at least 0.25% by the 2 AM UTC snapshot for the day to count. The instant account also carries a 15% consistency rule, measured as the higher of the best profitable day or the best profitable trade against total accumulated profit. It is checked at payout time, so a single large day does not fail the account; it delays the withdrawal until the ratio falls back inside the limit.</p><p>Two further conditions sit on top. A single trade's profit cannot exceed the account's net profit and loss, which prevents a payout built on one outlier that is larger than everything else combined. And the sub-one-minute rule means a payout can be blocked until fast trades fall below 10% of the total by count or by profit. Neither is a drawdown rule, and neither is visible on the marketing pages.</p><p>Challenge fees are explicitly non-refundable on every product, including where an account is failed or the trader changes their mind. That is different from most firms on this site and belongs in the budget before the purchase, not after it.</p>",
+        "handover": "<p>At target you get the account back with the statement, the phase results and the date of the pass. It stays in your name, on your email, with your payment method, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the limit sat. Retries are covered by the flat fee, so a failed attempt is not a second invoice. That is deliberate. A flat fee that did not cover retries would make the service only affordable when it was not needed.</p><p>The funded account's rules are not the evaluation's rules, and the handover includes a written note of what changes: the 3% maximum risk per trade, the seven funded trading days, the news restriction and the payout window. A pass that ignores those is a pass that produces a first payout request at the wrong time.</p>",
+        "fit": "<p>Three products, three different jobs. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "Two-Step",
+            "profile": "First evaluation, wants the widest floor",
+            "why": "A 10% static floor against an 8% then 5% target and a 5% daily limit is the most forgiving shape the firm sells, and the 1:100 leverage gives room to size positions without using the whole allowance."
+          },
+          {
+            "program": "One-Step",
+            "profile": "Wants one phase and a simpler rulebook",
+            "why": "A single 10% target at a 3% daily limit on a 6% floor. The floor is half the two-step's and the leverage is a third of it, so the position sizing has to be smaller in notional terms for the same risk."
+          },
+          {
+            "program": "Instant Funding",
+            "profile": "Has a method and does not want an evaluation",
+            "why": "No target and a daily allowance that recalculates from the 2 AM balance, so profit raises tomorrow's dollar limit. The trade-off is a 15% consistency rule and a seven-day wait before the first payout."
+          },
+          {
+            "program": "Two-Step",
+            "profile": "Trades gold or indices with wide stops",
+            "why": "The 1:30 commodities leverage is the highest on the site and the 10% floor is the widest, which leaves room for a stop that is not measured in single dollars."
+          },
+          {
+            "program": "One-Step",
+            "profile": "Plans to withdraw immediately after a pass",
+            "why": "The shorter rulebook is easier to hold to, but the payout window is the same twelve hours a week, so plan the pass around a Sunday night rather than a Thursday afternoon."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because the firm does not publish one and we do not have a sample large enough to invent one. It will not claim that the service makes a challenge easy: a 5% daily limit is the same whether a trader or a service is holding the mouse.</p><p>It will not pretend the three products are interchangeable. The daily loss basis differs, the leverage differs, and the funded-side rules differ. A trader who buys the instant account expecting the evaluation's fixed daily figure, or the two-step expecting the one-step's slower leverage, has bought the wrong product before the first trade.</p><p>It will not hide the payout window. A twelve-hour window once a week is a real constraint, and it is the kind of rule that is easy to read past on a marketing page and impossible to read past on a Tuesday. Anyone who needs payouts on demand should know that before buying, not after passing.</p><p>Finally, the challenge fee is non-refundable and the evaluation is simulated trading. The fee buys a chance to demonstrate a process, not a share of a fund. Budget it as a cost, not an investment.</p>",
+        "history": "<p>The Funded Room is operated by Xybit Inc., with a New York address on Wall Street and a support address at thefundedroom.com. Its public material describes a proprietary trading challenge, an academy, a scaling plan and a mobile app, and the terms state plainly that accounts are simulated and that the firm does not accept deposits or manage external funds.</p><p>The product line is three challenges rather than a long menu, and the terms describe them in a single section with the numbers attached, which is more than most firms do. The same document is where the payout window, the news restriction, the sub-one-minute rule and the non-refundable fee are stated. That makes the terms the document to read before buying, even though the rules page is the one that reads more easily.</p><p>The terms also set the inactivity limit at 30 consecutive days without a trade, allow unlimited time to reach a target otherwise, and cap the firm's liability at the lower of the fee paid or $1,000. None of that changes the trading arithmetic, but it changes what a trader can expect if something goes wrong.</p>",
+        "instruments": "<p>The firm offers forex, commodities, indices and crypto on its own web terminal and mobile app. Leverage is set by asset class and by product: the two-step account gets 1:100 on forex, 1:30 on commodities and 1:2 on crypto, while the one-step and instant accounts get 1:30, 1:10 and 1:1. The gap between the two-step and everything else is the largest single difference on the site.</p><p>Hedging is prohibited in the same account and across accounts, including accounts at other firms, which is a broader restriction than most. Holding overnight and over the weekend is allowed. Expert advisors for trade and risk management are allowed; third-party EAs built to pass evaluations, copy trading and account management are not. The platform will not enforce any of that, so the rulebook is the only guard.</p><p>Leverage is not position size, and this is the product line where the distinction matters most. At 1:100 on a $50,000 two-step account, the notional available is far larger than the 5% daily limit, which is $2,500, can tolerate. The platform will let a trader open a position that ends the account inside one candle. Sizing to the daily limit rather than to the leverage is the whole job.</p>",
+        "why": "<p>We wrote this page because The Funded Room is searched by name and because its three products are easy to confuse. The daily loss basis changes between them, the leverage changes between them, and the payout window is narrower than almost anywhere else. A single page that puts the numbers side by side is more useful than another review that lists the same three names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the product or the number of phases, and it does not change if the first attempt fails. You buy the evaluation, we trade it, you keep the account. That is the entire transaction.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Funded Room challenge for me?",
+          "a": "Yes. You buy the evaluation in your own name, we trade it to target under the firm's rules for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which Funded Room product should I buy?",
+          "a": "For a first evaluation, the Two-Step at 8% then 5%, a 5% daily limit and a 10% static floor is the most forgiving. The One-Step is faster and tighter: a 10% target on a 6% floor and a 3% daily limit. The Instant account suits a trader with a working method who does not want an evaluation at all."
+        },
+        {
+          "q": "Is The Funded Room drawdown static or trailing?",
+          "a": "Static on all three products. The instant account has a 6% floor, the one-step a 6% floor and the two-step a 10% floor, all set from the initial balance and never moved by profit."
+        },
+        {
+          "q": "When does the Funded Room daily loss limit reset?",
+          "a": "At 2 AM UTC. On the instant account the limit is 3% of the balance at that moment. On the one-step and two-step evaluations it is a fixed 3% and 5% of the initial balance, measured from the 2 AM balance."
+        },
+        {
+          "q": "How do Funded Room payouts work?",
+          "a": "Payout requests are only accepted from Sunday 23:59 IST to Monday 12:00 IST. Processing is quoted at under two hours, or up to 24 hours with verification. The minimum withdrawal is $100 in USDT, and seven trading days are required before the first payout on every product."
+        },
+        {
+          "q": "What is the Funded Room 0.25% trading day rule?",
+          "a": "A trading day runs from 2 AM UTC to 2 AM UTC and only counts if the balance moves by at least 0.25% by the next snapshot. On a $10,000 account that is $25. Days that finish flat do not count toward the three, five or seven days a product requires."
+        },
+        {
+          "q": "Does The Funded Room allow news trading and EAs?",
+          "a": "News trading is allowed during the evaluation. On a funded account, profit from a trade opened or closed within three minutes of a high-impact event does not count unless the position was opened at least five hours earlier. EAs for trade and risk management are allowed; EAs built to pass evaluations, copy trading and account management are not."
+        },
+        {
+          "q": "Is the Funded Room challenge fee refundable?",
+          "a": "No. The terms state that challenge fees are non-refundable on every product, including where an account is failed or the trader changes their mind. That is different from several firms on this site and should be budgeted before the purchase."
         }
       ]
     }
