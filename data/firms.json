@@ -3175,6 +3175,843 @@
           "a": "Yes. The work is trading the account to its payout threshold under the firm's rules, which is the same kind of work as an evaluation but with the goal being a withdrawal rather than a pass. The fee is flat at $220 at any size, and we confirm the current limits for the exact size before starting."
         }
       ]
+    },
+    {
+      "slug": "alphafutures",
+      "name": "Alpha Futures",
+      "short": "Alpha Futures",
+      "display": "Alpha Futures",
+      "aliases": [
+        "Alpha Futures",
+        "AlphaFutures",
+        "alpha futures prop firm",
+        "alphafutures prop firm"
+      ],
+      "market": "Futures",
+      "marketShort": "futures",
+      "site": "https://alpha-futures.com/",
+      "platforms": "Tradovate, NinjaTrader, TradingView and Volumetrica",
+      "sizes": [
+        25000,
+        50000,
+        100000,
+        150000
+      ],
+      "headlineProgram": "Standard",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "dollarMode": true,
+      "title": "We Pass Your Alpha Futures Challenge — Flat $220",
+      "description": "Alpha Futures runs three one-step evaluations on an EOD trailing floor, plus a no-evaluation Direct account. We pass it for a flat $220 at any size.",
+      "lede": "Alpha Futures sells one-step futures evaluations and calls the funded stage Qualified. The plans differ less by target than by which limit exists at all: a daily guard on Zero, none on Standard until funded, and no consistency rule once Advanced is funded.",
+      "programs": [
+        {
+          "name": "Zero",
+          "market": "Futures",
+          "sizes": [
+            25000,
+            50000,
+            100000
+          ],
+          "usd": {
+            "target1": [
+              1500,
+              3000,
+              6000
+            ],
+            "target2": null,
+            "daily": [
+              500,
+              1000,
+              2000
+            ],
+            "max": [
+              1000,
+              2000,
+              3000
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 1,
+          "consistency": "None in the evaluation, 40% on Qualified",
+          "split": "90/10",
+          "payout": "5 winning days of $200, up to 4 requests a month",
+          "notes": "The entry plan, monthly, with a Daily Loss Guard in both the evaluation and the Qualified stage. One minimum trading day, no evaluation consistency rule, and a 40% best-day test once funded. Payout caps are $1,000, $1,500 and $2,500 by size."
+        },
+        {
+          "name": "Standard",
+          "market": "Futures",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "usd": {
+            "target1": [
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 2,
+          "consistency": "50% in the evaluation, 40% on Qualified, removable as an add-on",
+          "split": "90/10",
+          "payout": "5 winning days of $200, up to 4 requests a month",
+          "notes": "No daily limit during the evaluation; a Daily Loss Guard applies once funded ($1,000, $2,000, $3,000 by size). Two minimum days and a 50% consistency rule, with a paid add-on that removes the funded consistency rule. Payout caps $3,000, $4,000 and $5,000."
+        },
+        {
+          "name": "Advanced",
+          "market": "Futures",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "usd": {
+            "target1": [
+              4000,
+              8000,
+              12000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1750,
+              3500,
+              5250
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 3,
+          "consistency": "40% in the evaluation, none on Qualified",
+          "split": "90/10",
+          "payout": "5 winning days of $200, up to 4 requests a month",
+          "notes": "The highest targets and the tightest floor in percentage terms. No daily loss guard at either stage, no consistency rule once funded, three minimum days, and the largest payout cap on the site at $15,000 per request."
+        },
+        {
+          "name": "Direct",
+          "market": "Futures",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "usd": {
+            "target1": null,
+            "target2": null,
+            "daily": [
+              500,
+              1000,
+              2000,
+              3000
+            ],
+            "max": [
+              1000,
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": null,
+          "consistency": "20% on every size",
+          "split": "90/10",
+          "payout": "No winning-day requirement",
+          "notes": "No evaluation and a one-time fee. A daily loss limit and an EOD trailing maximum apply from the first trade, a 20% consistency rule governs each request, and there is no winning-day requirement. Payout caps $1,000, $2,000, $2,500 and $3,000 by size."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Alpha Futures is a futures prop firm that sells one-step evaluations in three flavours and a funded account with no evaluation at all. Its vocabulary is its own: traders are analysts, the funded stage is Qualified, and the evaluation is a one-step challenge with no time limit. The plans are Zero, Standard, Advanced and Direct, and the differences between the first three are more about which limits apply than about how much profit is asked for.</p><p>The structure is a monthly subscription for the three evaluations, with a priced reset option, and a one-time fee for Direct. That matters more than it sounds: a pass that takes two months costs twice the headline price, and the resets are not cheap at the larger sizes. The arithmetic below uses list prices read on 6 December 2026 and treats the subscription as a recurring cost rather than a one-off.</p><p>The other detail worth knowing before reading further is that Alpha Futures describes its maximum loss as end-of-day trailing. The floor moves from the closing balance, not from an intraday equity high, so an open drawdown that recovers before the close is not a breach. The firm also says the maximum loss limit stays intact from the date of a withdrawal, which is unusual: most futures firms reset the buffer once a payout is taken.</p>",
+        "programs": "<p>Zero is the cheapest route and the tightest in one specific way. It is sold at 25K, 50K and 100K, with targets of $1,500, $3,000 and $6,000, floors of $1,000, $2,000 and $3,000, and a Daily Loss Guard of $500, $1,000 and $2,000 that applies in the evaluation and again on the Qualified account. One minimum trading day, no consistency rule in the evaluation, and a 40% best-day test on Qualified. The guard is what separates it from the other two plans: the daily number is half the total room at every size, so two bad days end the account and a single guard breach restricts it for the day.</p><p>Standard is the middle plan and the one the firm prices at 50K, 100K and 150K. Targets are $3,000, $6,000 and $9,000 against floors of $2,000, $3,000 and $4,500. During the evaluation there is no daily limit at all; once funded, a Daily Loss Guard of $1,000, $2,000 or $3,000 appears. Two minimum days, a 50% consistency rule in the evaluation, and a paid add-on that removes the funded 40% consistency rule. Payout caps are $3,000, $4,000 and $5,000 by size.</p><p>Advanced asks the most and constrains the least after funding. Targets are $4,000, $8,000 and $12,000 against floors of $1,750, $3,500 and $5,250, with no daily guard at either stage and no consistency rule once funded. Three minimum days, a 40% evaluation consistency rule, and a $15,000 cap per request. Read as percentages, the 100K asks 8% against a 3.5% floor, which is the widest target-to-room ratio on the site; read as dollars, it is the plan for a trader who needs a large single payout rather than a fast pass.</p><p>Direct is the no-evaluation product: one-time fees of $349, $519, $689 and $859 at 25K, 50K, 100K and 150K, with floors of $1,000, $2,000, $3,000 and $4,500, daily limits of $500, $1,000, $2,000 and $3,000, and a 20% consistency rule on every size. It has no winning-day requirement and no profit target separate from the withdrawal rules, and the position caps run from 2 minis at 25K to 10 at 150K. It is the product to buy if the goal is a payout cycle rather than a pass.</p><p>Two things that are not in the tables. The three evaluations are monthly subscriptions, and the reset prices are separate: $79 to $249 on Zero, $109 to $289 on Standard, and a Direct reset is not offered because there is no evaluation to reset. And the firm's payout policy allows up to four requests a month, each after five winning days of at least $200, with up to half the account's profit per request and 90% of the requested amount paid to the trader.</p>",
+        "dollars": "<p>On a 50K Standard the target is $3,000 against a $2,000 floor, with no daily limit during the evaluation. That is 6% asked against 4% allowed, and the floor trails at the close. A trader can be $1,500 down at lunchtime and finish the day flat without a breach; the floor only moves when the balance is marked at the end of the day, and it moves down as well as up. The absence of a daily guard is genuine freedom during the evaluation and disappears once funded, when a $1,000 daily limit appears on the same account.</p><p>On the 50K Zero the numbers are the same target against the same $2,000 floor, but with a $500 daily guard in both stages. The guard is a quarter of the total room, so four guard breaches would use the entire account, and a single breach restricts trading for the day. Two plans, same target, same floor, and completely different session risk: that is the clearest example on the site of why a percentage table is not enough.</p><p>Advanced at 50K asks $4,000 against a $1,750 floor, which is 8% against 3.5% and the tightest ratio the firm sells relative to the target. At 150K the target is $12,000 against a $5,250 floor, and the position cap is not published in the same place as the others, so the dollar floor is the only reliable sizing reference. A trader who assumes the percentage is constant across plans will size Advanced as though it had Standard's room and be wrong by half a per cent of the account, which is $500 at 100K.</p><p>Direct inverts the arithmetic because there is no target. On a 50K Direct, the daily limit is $1,000 and the maximum is $2,000, both from the first trade, and the consistency rule is 20% rather than 40%. The account's first goal is the withdrawal threshold, which is set by the payout policy rather than a pass mark. The fee is $519 once, and there is no monthly charge: over three months, Direct is cheaper than a Standard subscription that fails twice.</p>",
+        "lost": "<p>Alpha Futures accounts are lost to the interaction between the plan's guard, the consistency rule and the monthly clock. Four patterns account for most of them.</p>",
+        "lostCards": [
+          {
+            "h": "Buying Zero for the cheap price and treating the guard as advisory",
+            "p": "The $500 guard on a 25K Zero is half the account's total room and it applies during the evaluation as well as after. A trader who risks $250 a trade has two losses before the guard restricts the day, and two guard days in a row uses the whole $1,000 floor. Zero is the cheapest plan and the least forgiving at the session level; the $89 subscription buys a small account, not an easy one."
+          },
+          {
+            "h": "Assuming the Standard evaluation has the funded rules",
+            "p": "Standard has no daily limit during the evaluation and a Daily Loss Guard once funded. A pass built on wide intraday swings, with drawdowns of $1,500 on a 50K account, is legal in the evaluation and illegal on the Qualified account, where a $1,000 daily guard ends the day. The account changes shape at the moment it starts paying, and a pass built for the evaluation shape is not automatically a funded strategy."
+          },
+          {
+            "h": "Letting the monthly subscription run while not trading",
+            "p": "All three evaluations are monthly, and the clock does not stop because the trader takes a week off. A pass that takes six weeks is two payments, and a reset is another $79 to $289 on top. The real cost of a Standard 100K pass is the fee times the number of months plus any resets, which is often double the advertised price and never appears in a comparison table."
+          },
+          {
+            "h": "Passing at 50% consistency and meeting a 40% payout test",
+            "p": "Standard's evaluation allows a best day of up to 50% of profit; the Qualified account tests 40% between requests. A trader who passes on two big days out of five satisfies the first rule and fails the second, and the account can be profitable and still unable to pay until other days dilute the share. The add-on that removes the funded consistency rule exists precisely because this mismatch is common."
+          }
+        ],
+        "rules": "<p>Four rules decide Alpha Futures accounts, and each one behaves differently across the four plans.</p><p><strong>The maximum loss trails at end of day.</strong> The floor is set from the closing balance and moves up with profit and down with realised losses; intraday equity highs do not move it. The firm's own description is explicit that the floor moves from the end-of-day balance rather than unrealised intraday highs. That makes it forgiving to a trader who can hold through a drawdown and recover by the close, and unforgiving to one who closes the loss at the close, because the floor follows the balance down.</p><p><strong>The daily loss limit exists on Zero and Direct, appears on funded Standard, and never appears on Advanced.</strong> Zero's Daily Loss Guard applies in the evaluation and on the Qualified account, at $500, $1,000 or $2,000 by size. Standard has none in the evaluation and a guard of $1,000, $2,000 or $3,000 once funded. Advanced has none at either stage. Direct has one from the first trade. The same firm, the same futures contracts and four different session-risk profiles, which is the single most important thing to read before buying.</p><p><strong>Consistency is a stage-specific number.</strong> Zero has none in the evaluation and 40% on Qualified. Standard has 50% in the evaluation and 40% on Qualified, with a paid add-on that removes the funded rule. Advanced has 40% in the evaluation and none once funded. Direct has 20% on every size. The percentages are not comparable across plans because the denominator differs: some are measured against profit and some against the target, and the firm's own payout page states the funded test is on net profit since the previous request.</p><p><strong>Payouts are a five-day, $200-a-day cycle with a 50% cap.</strong> A request needs five winning days of at least $200 each, not necessarily consecutive, and up to four requests are allowed a month. A trader may take up to half the profit in the account per request, subject to a plan minimum and maximum, and receives 90% of the requested amount, with the rest staying on the account as drawdown room. Direct skips the winning-day requirement but keeps the 20% consistency rule.</p>",
+        "equity": "<p>Two traders, same 50K Standard, same $3,000 target, same $2,000 floor. The first risks $250 a trade and accepts a slow pass. The second risks $700 because the target is five trades away. The second has three losses before the floor and no daily guard to stop them, and the third loss at the close moves the floor to the account's end.</p>",
+        "process": "<p>The pass is a one-step evaluation with no time limit, so the work is pacing rather than speed. The order matters because the same account changes rules when it becomes Qualified.</p>",
+        "processSteps": [
+          "Confirm the plan, the size and the current monthly price, plus the reset price, because the subscription runs whether or not the account is traded.",
+          "Read the limits for that plan and stage: Zero has a guard in both stages, Standard has no guard in the evaluation and one when funded, Advanced never has one.",
+          "Convert the floor and any guard into points for the instrument and contract count being traded, using the position cap as a ceiling rather than a target.",
+          "Set risk per trade from the daily guard if the plan has one, and from the floor if it does not; on a 50K Standard with no guard, the $2,000 floor is the only limit.",
+          "Plan the consistency numbers before the last day: Standard's 50% in the evaluation is looser than the 40% that applies after funding.",
+          "Stop at the target and close everything, because the floor is marked from the closing balance and an open position is exposure the account still carries.",
+          "Hand back a clean account with the target reached, the minimum days recorded and no open positions or pending orders."
+        ],
+        "worked": "<p>Take the 50K Standard, the middle plan at the middle size. Subscription $129 a month, target $3,000, floor $2,000, no daily guard in the evaluation, two minimum days, 50% consistency, five minis or fifty micros. At $250 of risk a trade, a loser costs $250 and a winner at 1.5R brings $375. The target takes eight net winners and the floor absorbs eight losses. Eight net winners is a realistic month for a trader with a small edge, which is why the subscription term matters: the pass is likely to cost two months, not one.</p><p>At $500 of risk, a loser costs $500 and a winner brings $750. The target takes four net winners and the floor absorbs four losses. Four consecutive losses end the account, and the probability of four in a row is high enough over a month of trading that the plan is a bet on order, not on edge. The absence of a daily guard makes it worse rather than better: there is no forced pause after the second loss, so the third and fourth arrive in the same session.</p><p>Convert to contracts. On NQ, five contracts are $100 a point, so the $2,000 floor is 20 points. Ten points is $1,000, which is half the floor and, notably, the same as the daily guard that appears once the account is funded. A trader who plans to keep the account after passing should use the funded guard as the sizing constraint from day one: two contracts make the floor 50 points and a 50-point stop is $2,000, while five contracts make a 20-point stop the entire floor.</p><p>Advanced at 50K changes both numbers: target $4,000, floor $1,750, no guard, 8% asked against 3.5% allowed. At $250 risk the target takes 11 net winners and the floor absorbs 7 losses. There is no daily limit at any stage, so the only stop is the trader's. A 50-point stop on two NQ contracts is $2,000, more than the entire floor; one contract is $20 a point, and a 50-point stop is $1,000, which leaves $750 before the floor. Advanced is a one-contract plan at 50K for anything resembling a normal NQ stop, whatever the position cap says.</p><p>Zero at 50K is the opposite case: target $3,000, floor $2,000, guard $1,000 in both stages. At three contracts, $60 a point, a 16-point stop is $960 and inside the guard; at five contracts, $100 a point, a 10-point stop is the guard exactly. The guard forces a smaller clip than Standard's evaluation, and it applies after funding too, so a pass built on five contracts has to be traded differently once it is Qualified.</p>",
+        "sizing": "<p>Position size on Alpha Futures has to be set twice: once for the evaluation and once for the Qualified account, because the two stages do not have the same limits on Standard and Advanced. On a 50K Standard, the evaluation has a $2,000 floor and no daily limit, while the Qualified account has the same floor plus a $1,000 guard. Sizing to the evaluation means a stop can be $1,500; sizing to the funded account means it cannot. The second number is the one that determines whether the account survives after it starts paying.</p><p>The table below reads the plan limits across a normal range of risk per position. On Standard, at 0.5% risk a loss is $250, eight losses reach the $2,000 floor, and the funded guard absorbs four. On Zero, at the same risk, the $1,000 guard absorbs four and the floor eight, and both limits apply in both stages. On Advanced, at 0.5%, seven losses reach the $1,750 floor and there is no guard to stop the sequence sooner.</p><p>The position caps add a second constraint that is easy to ignore. Five minis on a 50K Standard are $100 a point on NQ, so a 20-point stop is the entire floor; fifty micros are $10 a point, so the same floor buys 200 points. The plan allows either, and the arithmetic says the micro route is the one that leaves room for a normal stop. The cap is a maximum, and on the larger plans it is far above what the floor can support with a full-size contract.</p>",
+        "payout": "<p>The Qualified stage pays on a five-day cycle. A request needs five winning trading days of at least $200 each, not necessarily consecutive, and up to four requests are allowed per month. A trader may withdraw up to half the profit in the account per request, subject to a plan minimum and a plan maximum, and receives 90% of the requested amount while the rest stays on the account as drawdown room.</p><p>The caps differ sharply by plan. Standard pays up to $3,000, $4,000 or $5,000 per request at 50K, 100K and 150K, with a $500 minimum. Zero pays up to $1,000, $1,500 or $2,500 with a $200 minimum. Advanced pays up to $15,000 on every size with a $1,000 minimum. Direct has its own caps of $1,000, $2,000, $2,500 and $3,000, no winning-day requirement and a 20% consistency rule on each request.</p><p>The consistency rule applies to the money, not just the evaluation. On Standard and Zero Qualified accounts, the 40% test is measured on net profit since the previous request, and a best day above 40% blocks the request until other days dilute it. The paid add-on removes that rule on Standard and Zero; Advanced has no funded consistency rule at all. That single difference is worth more to a trader who makes money in bursts than the plan's target-to-floor ratio, and it is priced per month rather than per account.</p><p>One unusual term works in the trader's favour. The firm says the maximum loss limit stays intact from the date of a withdrawal, so taking a payout does not shrink the buffer to the new starting balance. Most futures firms reset the floor after a withdrawal, which turns a payout into a smaller account. Alpha Futures keeps the floor where it was, so the room after a payout is the same room that existed before it, and the account does not have to rebuild its buffer from scratch.</p>",
+        "handover": "<p>What comes back from an Alpha Futures pass is a Qualified account, which is the firm's funded stage, with the rules that will govern it: an end-of-day trailing maximum at the same dollar level, a daily guard on Standard and Zero, no guard on Advanced, and a 40% consistency test on Standard and Zero unless the add-on was bought. The account is simulated, and the firm describes the path to live capital as an invitation for consistent traders rather than an automatic promotion.</p><p>The handover is a dashboard account with the trade history intact. The position cap, the news policy and the prohibited-practices list carry over, and the firm's payout review checks the winning days and the consistency share before releasing anything. The account is personal, cannot be shared, and a breach after handover belongs to the account holder.</p><p>Because the evaluation is monthly and the Qualified account is not, the cost structure flips at the handover: the subscription stops mattering once the account is funded, and the payout caps and the consistency rule become the numbers that decide the return. A trader who passed at 50% consistency on Standard may find the funded 40% rule is the real constraint, and the add-on exists to remove it for exactly that reason.</p>",
+        "fit": "<p>Alpha Futures has four plans that look similar in the table and behave differently in the session. The right one depends on whether the trader's risk lives inside a day or across a month.</p>",
+        "fits": [
+          {
+            "program": "Zero",
+            "profile": "A trader who wants the cheapest entry and trades small clips",
+            "why": "The lowest monthly price and the lowest position caps, with a guard that forces discipline in both stages. It suits micros and a method that can produce $3,000 in small pieces. The 40% funded consistency rule and the small payout caps make it a starting account rather than a scaling one."
+          },
+          {
+            "program": "Standard",
+            "profile": "A trader who can hold through intraday drawdown and wants the highest payout cap with a guard",
+            "why": "No daily limit during the evaluation, so a 50-point stop on two contracts is legal; a guard appears once funded, which is the point at which the account starts paying. The 50% evaluation consistency is the loosest on the site, and the add-on can remove the funded rule entirely."
+          },
+          {
+            "program": "Advanced",
+            "profile": "A trader with a large single-payout goal and no need for a daily stop",
+            "why": "The $15,000 per-request cap is the highest the firm sells, and there is no consistency rule once funded. The cost is the tightest floor relative to target on the site: 8% asked against 3.5% allowed at 100K, with no daily guard to interrupt a losing session. It is a one-contract plan at 50K for a normal futures stop."
+          }
+        ],
+        "limits": "<p>This page will not present the four plans as difficulty levels. Zero is cheaper and has a guard that bites in both stages; Standard has no guard until it is funded; Advanced has no guard at all and the tightest floor; Direct has no evaluation and a 20% consistency rule. Two traders with the same target can have completely different risk profiles depending on which card they bought.</p><p>It will not quote the headline subscription as the cost of a pass. The three evaluations are monthly, the clock runs whether or not the account is traded, and a reset is a separate charge. A pass that takes two months plus a reset costs roughly double the advertised figure, and a comparison that uses the monthly price alone understates what a failed attempt actually costs.</p><p>It will not promise a payout at the cap. The caps are per request, the 50% rule limits how much profit can leave at once, and the funded consistency test can postpone a request that has already met the winning-day count. The add-on removes the consistency rule on Standard and Zero for a monthly fee; Advanced already has none, which is part of what its higher price buys.</p><p>Finally, it will not hide the change at funding. Standard and Zero gain a daily guard and a 40% consistency test when the account becomes Qualified, and a pass built around the evaluation's freedom can fail on the funded account's constraints. The arithmetic in section 7 sizes for the funded stage, not the evaluation, because the funded stage is where the money is.</p>",
+        "history": "<p>Alpha Futures describes itself as a futures prop firm selling one-step evaluations, and its site footer is explicit that references to trading, analysts, revenue and profit are references to virtual trading. The firm's funded stage is called Qualified, and it sells three recurring evaluations plus a one-time Direct account. Prices, targets and limits changed several times through 2026, and the firm publishes a running changelog on its blog, including an October 2026 correction to the Advanced activation fee and the FAQ.</p><p>The plan lineup has been stable in shape but not in detail. Premium was discontinued and its section kept as historical. The Direct line was introduced in July 2026 at one-time prices of $349 to $859 across four sizes, with a 20% consistency rule and no winning-day requirement. OPS 001, a limited Direct variant with no consistency rule, appeared in November 2026 in 25K and 50K sizes, capped at 200 accounts. That pace of change is the reason to read the dashboard terms rather than a review: a figure from a mid-2026 article may describe a plan that has been repriced or retired.</p><p>Structurally the firm is a simulation business, not a broker: evaluations and Qualified accounts are simulated, payouts are performance fees from the firm rather than brokerage profit, and live capital is an invitation rather than a product feature. That is standard for the sector, and it means the terms of the account, not a broker statement, are the record of what the money can do.</p>",
+        "instruments": "<p>Alpha Futures trades CME futures: NQ, MNQ, ES, MES, YM, MYM, RTY, M2K, CL, MCL, GC, MGC and the rest of the mini and micro complex. Platforms named at checkout include Tradovate, NinjaTrader, TradingView and Volumetrica, with DeepCharts and ATAS appearing in third-party profiles of the firm; the platform choice does not change the rules, which are enforced on the firm's dashboard.</p><p>The position caps are written per plan and per size, and they differ more than the targets do. Zero allows 1 mini at 25K, 3 at 50K and 6 at 100K; Standard allows 5, 10 and 15; Direct allows 2, 4, 8 and 10. On a 50K Zero with a $1,000 guard, one NQ contract is $20 a point, so the guard is 50 points and the floor is 100; at the three-contract cap, the guard is 16.7 points. The same account on MNQ at thirty micros is $6 a point, and the guard is 167 points. The instrument and the contract count together decide whether the guard is a speed bump or a wall.</p><p>The EOD marking also interacts with the instrument. A trader holding an overnight gap on a futures contract takes the gap at the next mark, and the floor is set from the closing balance rather than the intraday low, so a gap through the floor is a breach that no intraday stop could prevent. That is a reason to keep positions small enough that a normal overnight move cannot cross the line, particularly on energy and metals, where gaps are wider than on the index contracts.</p>",
+        "why": "<p>We wrote this page because Alpha Futures is one of the few futures firms whose plans genuinely differ in structure rather than in price, and the differences are easy to miss in a table. Zero and Standard have the same target and floor at 50K, and completely different session risk; Standard and Advanced have the same daily-limit story and different consistency stories; Direct has no evaluation and a 20% rule that none of the others use. A trader choosing on price alone will buy the wrong plan for their method.</p><p>The service on this site is a completion of the evaluation to its target under the firm's rules for a flat $220 at any size, with retries covered. Alpha Futures is a good fit for that because the rules are published in dollars and the pass condition is arithmetic: a target, a trailing floor marked at the close, a guard on some plans and a consistency percentage. There is no discretionary review of the evaluation itself.</p><p>If a plan is repriced or a limit changes, the firm's page wins. The lineup has already changed several times in 2026, and we re-read the current terms before an order rather than working from this snapshot.</p>"
+      },
+      "faq": [
+        {
+          "q": "What is the difference between Alpha Futures Zero, Standard and Advanced?",
+          "a": "Zero has a daily loss guard in the evaluation and on the funded account, one minimum day and no evaluation consistency rule. Standard has no daily limit during the evaluation, a guard once funded, two minimum days and a 50% evaluation consistency rule. Advanced has no guard at either stage, three minimum days, a 40% evaluation rule and no consistency rule once funded."
+        },
+        {
+          "q": "Does Alpha Futures have a daily loss limit?",
+          "a": "It depends on the plan. Zero has a Daily Loss Guard of $500, $1,000 or $2,000 by size in both stages. Standard has none during the evaluation and a guard of $1,000, $2,000 or $3,000 once funded. Advanced has none at either stage, and Direct has one from the first trade."
+        },
+        {
+          "q": "How does the Alpha Futures maximum loss work?",
+          "a": "It is an end-of-day trailing limit: the floor moves from the closing balance, not from unrealised intraday highs, and it moves down with realised losses as well as up with profit. The firm also says the limit stays intact from the date of a withdrawal, so a payout does not reset the buffer."
+        },
+        {
+          "q": "What are the Alpha Futures profit targets and prices?",
+          "a": "Zero asks $1,500, $3,000 or $6,000 at 25K, 50K and 100K from $89 a month. Standard asks $3,000, $6,000 or $9,000 at 50K, 100K and 150K from $129 a month. Advanced asks $4,000, $8,000 or $12,000 from $209 a month. Direct is $349 to $859 once, with no evaluation."
+        },
+        {
+          "q": "How many trading days do I need for an Alpha Futures pass?",
+          "a": "One on Zero, two on Standard and three on Advanced. There is no time limit, so the minimum is a floor rather than a deadline, and the monthly subscription continues for as long as the evaluation takes. Direct has no evaluation and therefore no minimum."
+        },
+        {
+          "q": "What is the Alpha Futures profit split and payout cycle?",
+          "a": "90/10, with up to four requests a month after five winning days of at least $200 each. A trader may request up to half the profit in the account per request, subject to plan caps: Standard up to $5,000, Zero up to $2,500, Advanced up to $15,000 and Direct up to $3,000."
+        },
+        {
+          "q": "Is there a consistency rule after passing Alpha Futures?",
+          "a": "On Standard and Zero, yes: 40% on net profit since the previous request. It can be removed on Standard and Zero with a monthly add-on. Advanced has no consistency rule once funded, and Direct uses a 20% rule on every request."
+        },
+        {
+          "q": "What platforms does Alpha Futures support?",
+          "a": "Tradovate, NinjaTrader, TradingView and Volumetrica at checkout, with DeepCharts and ATAS listed in some third-party profiles. The platform does not change the rules, which are enforced on the firm's dashboard."
+        },
+        {
+          "q": "Can I get a reset on an Alpha Futures account?",
+          "a": "Yes on the three evaluations, at a published reset price: $79 to $249 on Zero, $109 to $289 on Standard, with Advanced priced by size. There is no reset on Direct because there is no evaluation to reset; a breach ends the one-time account."
+        },
+        {
+          "q": "Is the $220 pass available on every Alpha Futures plan?",
+          "a": "Yes, on the three evaluations and on Direct. The fee is flat at $220 at any size. We confirm the current plan, size, target, floor and guard in writing before starting, because the plans differ in which limits apply and the firm has repriced them repeatedly in 2026."
+        }
+      ]
+    },
+    {
+      "slug": "futureselite",
+      "name": "FuturesElite",
+      "short": "FuturesElite",
+      "display": "FuturesElite",
+      "aliases": [
+        "FuturesElite",
+        "Futures Elite",
+        "futures elite prop firm",
+        "futureselite prop firm"
+      ],
+      "market": "Futures",
+      "marketShort": "futures",
+      "site": "https://futureselite.com/",
+      "platforms": "Tradovate, NinjaTrader, WealthCharts, DeepCharts, Quantower and ATAS",
+      "sizes": [
+        25000,
+        50000,
+        100000,
+        150000
+      ],
+      "headlineProgram": "Elite",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "dollarMode": true,
+      "title": "We Pass Your FuturesElite Challenge — Flat $220",
+      "description": "FuturesElite sells four one-time futures account families with EOD trailing drawdown. Elite has no daily limit. We pass the evaluation for a flat $220.",
+      "lede": "FuturesElite sells four account families at a one-time price and none of them charges an activation fee. The differences are in how the drawdown behaves once funded and how often a payout can be requested, not in the profit targets.",
+      "programs": [
+        {
+          "name": "Elite",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1250,
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1000,
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 3,
+          "consistency": "40% in the evaluation, none once funded",
+          "split": "90/10",
+          "payout": "Every 6 profitable days, no funded consistency rule",
+          "notes": "The flagship one-step evaluation. No daily loss limit by default, an EOD trailing maximum, three minimum trading days and a 40% consistency rule (50% is an extra-cost option). Once funded there is no consistency rule and payouts open after six profitable days. Payout caps are $1,000 at 25K and $2,000 at 50K."
+        },
+        {
+          "name": "Prime",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1250,
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": [
+              600,
+              1200,
+              1800,
+              2700
+            ],
+            "max": [
+              1000,
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": null,
+          "consistency": "40% of each payout once funded",
+          "split": "90/10",
+          "payout": "After the funded minimum days",
+          "notes": "Same target and maximum as Elite, with a daily soft lock of $600, $1,200, $1,800 or $2,700 that applies in the evaluation and once funded. Sold as the plan that can be passed in a day, with a 40% consistency test applied to each payout rather than to the evaluation."
+        },
+        {
+          "name": "Nitro",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1250,
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1000,
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing, intraday once funded",
+          "minDays": 3,
+          "consistency": "50% in the evaluation",
+          "split": "90/10",
+          "payout": "Daily after the first payout",
+          "notes": "The daily-payout family. No daily loss limit, the same targets and maximum as Elite, and a 50% evaluation consistency rule. The drawdown is end-of-day during the evaluation and intraday once funded, which is the key difference from Elite."
+        }
+      ],
+      "copy": {
+        "intro": "<p>FuturesElite is a futures prop firm that sells four account families at a one-time price: Elite, Prime, Nitro and Instant. There is no monthly subscription, no activation fee and no time limit to pass. That structure makes it easy to compare prices and hard to compare rules, because the four families ask similar targets against similar maximum losses and differ almost entirely in how the drawdown moves after funding and how often a payout is allowed.</p><p>The firm's own positioning is blunt: the Elite account is printed as a set of four numbers, with a 90% profit split, a $2,000 payout cap on a 50K, no activation fee, an end-of-day drawdown, no daily loss limit and no consistency rule once funded. Prime adds a daily soft lock in both stages. Nitro pays daily and switches to an intraday drawdown once funded. Instant skips the evaluation entirely.</p><p>Every figure below is read from FuturesElite's own pricing and FAQ pages on 6 December 2026, with the exceptions named where a number appears only in the help centre. Prices are one-time list prices, so a pass costs what the card says rather than a monthly fee multiplied by however long it takes.</p>",
+        "programs": "<p>Elite is the family the firm leads with. At 25K, 50K, 100K and 150K it asks $1,250, $3,000, $6,000 and $9,000, against maximum losses of $1,000, $2,000, $3,000 and $4,500. There is no daily loss limit by default, three minimum trading days and a 40% consistency rule; a 50% rule is offered as an extra-cost option, which reads backwards until you see that the higher figure is the target share the trader wants to be allowed, not a stricter test. Prices are one-time: $99, $160, $306 and $368 at list, before the firm's frequent discount codes. Reset fees run from $79 to $289 by size, and there is no activation fee.</p><p>Prime carries the same targets and the same maximums and adds a daily soft lock: $600, $1,200, $1,800 and $2,700 by size, in the evaluation and once funded. The firm sells it as the plan that can be passed in a day, and it applies a 40% consistency test to each payout rather than to the evaluation. That is a different product from Elite in the way that matters most: the daily number exists, so a bad session can end the day rather than the account.</p><p>Nitro is the daily-payout family. It asks the same targets against the same maximums, has no daily loss limit, and applies a 50% consistency rule in the evaluation. The distinguishing term is the drawdown: end-of-day during the evaluation, intraday once funded. A trader who passes Nitro and keeps trading the way that produced the pass will find the funded floor moves against open positions rather than at the close, which is a tighter mechanic than the one that passed the account.</p><p>Instant has no evaluation, an 80% split, an end-of-day drawdown and a one-time price starting at $239. It is the family for a trader who wants funded exposure immediately rather than a pass, and its rules are documented separately from the three evaluations. The position caps across the families are written in minis and micros and follow the size ladder: 25K starts at one or two minis depending on the family, and 150K tops out around ten to twelve, with the micro allowance ten times the mini count.</p><p>Two terms are common to all four. Payouts are capped per request at levels that depend on the family and size rather than being a flat percentage of profit, and the firm advertises instant upgrades so a passed evaluation becomes a funded account without a waiting period. Neither term appears in the target table, and both decide what a pass is actually worth.</p>",
+        "dollars": "<p>On a 50K Elite the target is $3,000 and the maximum loss is $2,000 below the balance, trailing at the close. There is no daily line, so the only number that ends the account is the floor, and the floor moves at end of day rather than intraday. That is the same mechanic as several firms on this site, and it means an intraday drawdown that recovers before the close costs nothing while a realised loss at the close is permanent.</p><p>The 50K Prime is the contrast: same $3,000 target, same $2,000 floor, plus a $1,200 daily soft lock. One session can use 60% of the account's entire loss budget, and a breach of the lock does not end the account but ends the day. A trader choosing between Elite and Prime is choosing between a plan with no session limit and a plan whose session limit is more than half the total room.</p><p>The 50K Nitro is the third shape: $3,000 target, $2,000 end-of-day floor during the evaluation, and the same floor intraday once funded. In the evaluation the dollars behave like Elite's; after funding the floor can be touched by an open position at any moment. The pass and the account it produces are governed by different mechanics, which is the single most important dollar fact about the family.</p><p>The payout caps change the value of the dollars. Elite pays $1,000 per request on a 25K and $2,000 on a 50K, so a 50K account that reaches a $3,000 target does not pay $3,000 in one request. The 100K and 150K caps are higher and scale with the account, but the first two rungs are capped well below the target, which means the account keeps most of its profit as buffer and pays in instalments. That is a pacing rule rather than a deduction, and it is the number to read before deciding which size to buy.</p>",
+        "lost": "<p>FuturesElite accounts are lost in the gap between the family that was bought and the family the trader behaves like. Four patterns account for most of them.</p>",
+        "lostCards": [
+          {
+            "h": "Trading a passed Nitro account like the evaluation",
+            "p": "Nitro's drawdown is end-of-day in the evaluation and intraday once funded. A trader who passed with a 30-point open drawdown at two contracts was legal before funding and is inside the floor after it. The account does not announce the change; the same trades that built the pass can breach the funded account in a single session, and the first sign is usually a closed account."
+          },
+          {
+            "h": "Buying Prime and treating the daily soft lock as a suggestion",
+            "p": "Prime's daily lock is $600 at 25K and $1,200 at 50K, which is 60% of the account's total room at both sizes. Two guard days use the whole floor. A trader who sizes for the maximum rather than the daily number has sized for a plan that does not exist, and the lock will end the day long before the maximum is anywhere near."
+          },
+          {
+            "h": "Assuming a high set-up consistency rule is a stricter pass",
+            "p": "The 50% option on Elite costs extra and sounds like a harder requirement. It is the opposite: the rule caps the share of profit a single day may contribute, so a higher percentage is a looser cap. A trader who pays for 50% because the number is larger has bought less restriction than the default, and a trader who wants the strictest version is already on it."
+          },
+          {
+            "h": "Planning the payout as the target",
+            "p": "A 50K Elite pays at most $2,000 per request against a $3,000 target, and the funded stage needs six profitable days before the first request. A trader who reaches the target and expects the full profit in one transfer has planned on a number the account cannot pay in one go. The remainder stays as buffer and is reachable later, which is a different cash-flow plan."
+          }
+        ],
+        "rules": "<p>Four rules decide FuturesElite accounts, and three of them are stage-specific rather than family-specific.</p><p><strong>The maximum loss is end-of-day on Elite and Prime, and changes to intraday on Nitro once funded.</strong> The floor is calculated from the closing balance during the evaluation and, for Elite and Prime, on the funded account as well. Nitro is the exception: its funded drawdown is intraday, so an open position can touch the floor before the close. That is a mechanic most traders do not expect from a firm whose other families are EOD, and it is the reason the paid-up Nitro account is not a continuation of the evaluation.</p><p><strong>A daily loss limit exists only on Prime.</strong> Elite has none by default, Nitro has none, and Instant's terms are documented separately. Prime's soft lock is $600, $1,200, $1,800 or $2,700 by size and applies in both stages. The firm calls it a soft lock because it does not immediately close the account; it ends the trading day. The distinction matters if a trader's plan depends on resuming after a bad session, because on Prime the next session starts at the same balance with the same lock.</p><p><strong>Consistency moves with the family and the stage.</strong> Elite has 40% in the evaluation, 50% if the option is bought, and none once funded. Prime has no evaluation consistency test and a 40% test on each payout. Nitro has 50% in the evaluation. The figures are not comparable across families because they apply at different points: a funded payout test is measured against profit since the last request, while an evaluation test is measured against the pass target.</p><p><strong>Funded payouts require trading days and are capped per request.</strong> Elite opens payouts after six profitable days, with no consistency rule attached to the funded account. Nitro pays daily after the first payout. The caps are $1,000 on a 25K and $2,000 on a 50K for Elite, rising with size, and the account retains the profit above the cap as buffer. The funded minimum days and the caps are the two terms that decide how quickly a passed account turns into money.</p>",
+        "equity": "<p>Two traders, same 50K Elite, same $3,000 target. The first risks $200 a trade and accepts that the pass will take a month. The second risks $650 because the target is five trades away. The second has three losses before the $2,000 floor and no daily lock to stop the sequence, and the third realised loss at the close ends the evaluation.</p>",
+        "process": "<p>The evaluation is one step with no time limit and no monthly fee, so the work is sizing and pacing rather than speed. The order matters because the funded account may not share the evaluation's drawdown mechanic.</p>",
+        "processSteps": [
+          "Confirm the family, the size and the one-time price, plus the reset price, and note whether the family is Elite, Prime, Nitro or Instant.",
+          "Read the drawdown mechanic for that family and stage: EOD in the Elite evaluation, EOD once funded, intraday once Nitro is funded.",
+          "Read the daily number if the family has one. Prime's lock is $600 to $2,700 by size and applies in both stages; Elite and Nitro have none.",
+          "Convert the maximum loss into points for the instrument and contract count, using the position cap as a ceiling rather than a target.",
+          "Plan the consistency numbers before the final day, and remember that Elite's 50% option is a looser cap, not a stricter one.",
+          "Stop at the target and close everything, because the EOD floor is marked from the closing balance and an open position is still exposure.",
+          "Hand back a clean account with the target reached, the minimum days recorded and no open positions or pending orders."
+        ],
+        "worked": "<p>Take the 50K Elite, the flagship at the middle size. One-time price $160 at list, target $3,000, maximum loss $2,000, no daily limit, three minimum days, 40% consistency, five minis or fifty micros. At $200 of risk a trade, a loser costs $200 and a winner at 1.5R brings $300. The target takes ten net winners and the floor absorbs ten losses. Ten net winners over a few weeks is a realistic pace for a trader with a modest edge, and there is no monthly fee to punish the time it takes.</p><p>At $400 of risk, a loser costs $400 and a winner brings $600. The target takes five net winners and the floor absorbs five losses. Five consecutive losses end the account, and without a daily lock there is nothing to interrupt the run. The absence of a daily limit is a real advantage to a trader who can stop themselves and a real danger to one who cannot, because the floor is the only feedback the account gives.</p><p>Convert to contracts. On NQ, five contracts are $100 a point, so the $2,000 floor is 20 points. Two contracts are $40 a point and the floor is 50 points, and one contract is $20 a point and the floor is 100 points. A trader using a 50-point stop on NQ has one workable size on this account: two contracts. The five-contract cap is reachable only with a 20-point stop, which is a scalp rather than a swing.</p><p>Prime at 50K changes the constraint: same $3,000 target and $2,000 floor, plus a $1,200 daily lock. At two contracts, $40 a point, the lock is 30 points and the floor is 50. A 25-point stop is $1,000, inside the lock; a 35-point stop is $1,400, outside it. The same strategy that fits Elite at two contracts does not fit Prime at two contracts unless the stop is tighter, which is why the daily number, not the maximum, is the sizing reference on Prime.</p><p>Nitro at 50K is the same evaluation arithmetic with a different funded future. The evaluation floor is $2,000 EOD, so the pass looks like Elite's; after funding the same $2,000 trails intraday, and a 30-point open drawdown at two contracts is $1,200 of it at any moment of the day. A trader who wants to keep trading the same clip should check whether the family's funded mechanic matches the evaluation before buying, and Nitro is the one where it does not.</p>",
+        "sizing": "<p>Position size on FuturesElite is set by the maximum loss and, on Prime, by the daily lock. The position caps are a separate ceiling that bites only on the largest accounts with full-size contracts: five minis at 50K are $100 a point on NQ, so the $2,000 floor is 20 points, while fifty micros are $10 a point and the same floor is 200 points. The cap allows either, and only one of them leaves room for a normal futures stop.</p><p>The risk table below reads the Elite limits across a range of risk per position. At 0.25% risk a loss is $125 on a 50K account, sixteen losses reach the $2,000 floor; at 0.5% it is eight; at 1% it is four; at 1.5% it is three. The funded account has no daily line on Elite, so those are the only numbers that matter, and the absence of an interruption is what makes the larger risk levels dangerous rather than merely aggressive.</p><p>On Prime the daily lock becomes the binding constraint: $1,200 at 50K is six losses at 0.25%, three at 0.5%, two at 1% and one at 1.5%. A trader who uses the same risk on both families is sizing for a plan whose daily limit does not exist. The correct comparison is not Elite versus Prime on price; it is the number of consecutive losses each allows before the session ends.</p>",
+        "payout": "<p>Elite pays after six profitable days with no consistency rule attached to the funded account. That is the loosest payout condition the firm sells: no best-day test, no cap on the share one day can contribute. A request is capped per request at $1,000 on a 25K and $2,000 on a 50K, rising with size, and the profit above the cap stays on the account as buffer. A 50K account that reaches a $3,000 target therefore pays in at least two requests, with the remainder protecting the floor.</p><p>Prime adds a 40% consistency test to each payout rather than to the evaluation. A trader who passes Prime comfortably can still be blocked from a request by a single large day, and the test is measured against the profit since the previous request rather than against the account's lifetime profit. That makes it a recurring test rather than a one-time gate, and it is the main difference between Prime and Elite on the funded side.</p><p>Nitro pays daily after the first payout, which is the fastest cadence on the site but comes with the intraday funded drawdown and a 50% evaluation consistency rule. A daily cadence suits a trader who wants frequent small transfers; it is less useful to one whose profit arrives in a few large days, because the same days that produce the profit are the ones a consistency test can flag.</p><p>Instant is the no-evaluation family, with an 80% split and its own terms. The two things common to all four families are that the split is 90% on the evaluation-based accounts and that payouts are capped per request rather than as a percentage of profit. The caps are published per family and size, and reading them before choosing a size avoids the surprise of a $3,000 target that can only be drawn in $2,000 pieces.</p>",
+        "handover": "<p>What comes back from a FuturesElite pass is a funded account on the same one-time purchase, with the rules of its family: an EOD trailing maximum on Elite and Prime, an intraday funded drawdown on Nitro, no daily limit except on Prime, and the payout cadence that family uses. The firm advertises instant upgrades, so the funded account is live on passing rather than after an email queue.</p><p>The handover is a dashboard account with the trade history intact, and the funded contract and KYC sit between the pass and a payout. The position cap, the news policy and the prohibited-practices list carry over. The account is personal and cannot be shared, and a breach after handover belongs to the account holder.</p><p>The thing that does not carry over is the drawdown mechanic on Nitro. A pass built on end-of-day marking hands back an account marked intraday, and the difference is not cosmetic: it converts an open drawdown that was previously invisible into a live count against the floor. A trader who wants the funded account to behave like the evaluation should buy Elite or Prime rather than Nitro, and Elite is the only one with neither a daily limit nor an evaluation consistency rule on the funded side.</p>",
+        "fit": "<p>FuturesElite's four families are one-time purchases that differ in session risk and payout cadence. The right one depends on whether the trader needs a daily stop and how often they want to be paid.</p>",
+        "fits": [
+          {
+            "program": "Elite",
+            "profile": "A trader who wants the loosest funded conditions at the lowest price",
+            "why": "No daily limit, no consistency rule once funded, six profitable days to a payout and 90% of the profit. The 40% evaluation rule is the only consistency test, and it applies to the pass rather than to every request. It is the family to buy if the method is a swing style that needs end-of-day marking."
+          },
+          {
+            "program": "Prime",
+            "profile": "A trader who wants to pass quickly and accepts a daily stop",
+            "why": "The same target and maximum as Elite with a daily soft lock of $600 to $2,700, which makes a one-day pass realistic and a bad session survivable only until the lock. The 40% test moves to each payout, so the funded account is stricter than the evaluation in a way that suits a trader whose edge is spread evenly."
+          },
+          {
+            "program": "Nitro",
+            "profile": "A trader who wants frequent payouts and trades intraday only",
+            "why": "Daily payouts after the first request, no daily loss limit, and a 50% evaluation consistency rule. The funded drawdown is intraday, so it rewards a method that does not carry open risk and punishes one that waits for a recovery. It is the right family for a scalper or day trader who is flat by the close."
+          }
+        ],
+        "limits": "<p>This page will not describe the four families as one product at four prices. Elite has no daily limit and no funded consistency rule, Prime has a daily lock in both stages and a consistency test on every payout, Nitro switches to an intraday drawdown once funded, and Instant has no evaluation at all. A trader comparing on the size of the target is reading the one number that is the same across three of the four.</p><p>It will not quote the payout cap as the profit target. On a 50K Elite the cap is $2,000 per request against a $3,000 target, and the first request cannot pay the whole target. The remainder stays as buffer and is reachable later, which is a different cash-flow plan from the one the target suggests.</p><p>It will not promise that a pass transfers its mechanics. Nitro's funded drawdown is intraday and the evaluation's is end-of-day; a trader who buys Nitro for the pass and expects the funded account to behave the same way has bought a different risk profile after funding. Elite and Prime keep end-of-day marking, and Elite is the only family with no daily limit at any stage.</p><p>Finally, it will not hide the reset prices or the option fees. Resets are $79 to $289 by size and the 50% consistency option on Elite costs extra and is looser than the default, not stricter. The one-time price is the entry cost, not the whole cost of a failed attempt.</p>",
+        "history": "<p>FuturesElite is a futures prop firm selling one-time evaluation and instant accounts in 25K, 50K, 100K and 150K sizes. Its public materials lead with payout proof: more than $9.5 million paid, a largest single payout above $30,000, certificates published for each payout, and a 24-hour average payout time. The firm also sells account bundles, up to ten accounts of one size at a discount, and states a $1.5 million maximum allocation.</p><p>The family lineup has expanded through 2026. Elite, Prime, Nitro and Instant are the current four; the help centre documents them as separate products with their own daily-limit and consistency rules, and the firm has changed prices and discount codes repeatedly through the year. Reviews from the first half of 2026 often describe only Elite and Nitro, and the Prime daily-limit figures were revised during the year, so a figure from an older article may not describe the account being sold today.</p><p>The firm is a simulation business rather than a broker: evaluation and funded accounts are simulated, payouts are performance fees from the firm, and live capital is offered to consistent traders rather than sold as a product. That is the standard structure in futures prop trading, and it means the account terms, not a broker statement, are the record of what the account may do.</p>",
+        "instruments": "<p>FuturesElite trades CME futures: NQ, MNQ, ES, MES, YM, MYM, RTY, M2K, CL, MCL, GC, MGC and the rest of the mini and micro complex. Platforms named by the firm include Tradovate, NinjaTrader, WealthCharts, DeepCharts, Quantower and ATAS, and the platform choice does not change the rules, which are enforced on the firm's dashboard.</p><p>The position caps are written in minis and micros and follow the size ladder. A 50K account's five minis are $100 a point on NQ, so the $2,000 floor is 20 points; fifty micros are $10 a point, so the same floor is 200 points. The same account supports a 200-point stop on micros and a 20-point stop on minis, and a strategy built for one is not transferable to the other without resizing.</p><p>The drawdown mechanic interacts with the instrument differently on Nitro. An intraday funded floor can be touched by an open position at any time, so a contract with a wide range and fast moves, such as NQ around the cash open, uses more of the floor than a slower instrument. On Elite and Prime the mark is at the close, and the same position can be carried through an intraday drawdown as long as it recovers before the mark. The instrument, the family and the contract count have to be chosen together.</p>",
+        "why": "<p>We wrote this page because FuturesElite's four families are easy to mistake for one another and the differences are decisive. Elite and Prime share a target and a maximum and differ by a daily lock; Elite and Nitro share an evaluation and differ by what happens once funded; Instant removes the evaluation entirely. A trader choosing on price per account will not see any of that, and the page should say it in dollars.</p><p>The service on this site is a completion of the evaluation to its target under the firm's rules for a flat $220 at any size, with retries covered. FuturesElite suits that because the pass conditions are arithmetic and the accounting is transparent: a target, a trailing maximum marked at the close, a daily lock on one family and a consistency percentage. There is no monthly fee, so the cost of a slow pass is time rather than money.</p><p>If a family is repriced or a rule changes, the firm's page wins. The lineup has changed repeatedly in 2026, and we re-read the current terms before an order rather than working from this snapshot.</p>"
+      },
+      "faq": [
+        {
+          "q": "What is the difference between FuturesElite Elite, Prime and Nitro?",
+          "a": "Elite has no daily loss limit and no consistency rule once funded. Prime keeps the same target and maximum but adds a daily soft lock ($600 to $2,700 by size) and applies a 40% consistency test to each payout. Nitro pays daily after the first payout, has no daily limit, a 50% evaluation consistency rule, and switches from end-of-day to intraday drawdown once funded."
+        },
+        {
+          "q": "Does FuturesElite charge a monthly fee or an activation fee?",
+          "a": "No. The three evaluations and Instant are one-time purchases, with no activation fee. Resets are separate and cost $79 to $289 depending on size. A failed account is replaced by buying a reset rather than by another subscription payment."
+        },
+        {
+          "q": "What are the FuturesElite profit targets and maximum losses?",
+          "a": "$1,250, $3,000, $6,000 and $9,000 at 25K, 50K, 100K and 150K on Elite, Prime and Nitro, against maximum losses of $1,000, $2,000, $3,000 and $4,500. The drawdown is end-of-day during the evaluation; Nitro's funded account is intraday."
+        },
+        {
+          "q": "How many trading days do I need for a FuturesElite pass?",
+          "a": "Three on Elite and Nitro. Prime is sold as the plan that can be passed in a day and does not apply an evaluation consistency test. There is no time limit to pass any of the evaluations, and no monthly fee for taking longer."
+        },
+        {
+          "q": "What is the FuturesElite profit split and payout cap?",
+          "a": "90/10 on Elite, Prime and Nitro, and 80% on Instant. Payouts are capped per request: $1,000 on a 25K Elite and $2,000 on a 50K, rising with size. The profit above the cap stays on the account as buffer."
+        },
+        {
+          "q": "How often can I withdraw from FuturesElite?",
+          "a": "Elite opens payouts after six profitable days with no funded consistency rule. Prime applies a 40% consistency test to each payout. Nitro pays daily after the first payout. All three allow multiple requests, and the caps apply to each one."
+        },
+        {
+          "q": "Does FuturesElite have a daily loss limit?",
+          "a": "Only Prime does, at $600, $1,200, $1,800 or $2,700 by size, in both the evaluation and the funded stage. Elite and Nitro have no daily loss limit, and Instant's terms are documented separately. On Elite the maximum loss is the only limit."
+        },
+        {
+          "q": "Does the Elite consistency option make the rule stricter?",
+          "a": "No. The 40% rule is the default and a 50% option costs extra. The percentage caps how much of the profit one day may contribute, so a higher percentage is a looser cap. Paying for 50% buys more freedom than the default, not less."
+        },
+        {
+          "q": "Which platforms can I trade FuturesElite on?",
+          "a": "Tradovate, NinjaTrader, WealthCharts, DeepCharts, Quantower and ATAS. The platform does not change the rules, which are enforced on the firm's dashboard, and the account is the same regardless of which connection is chosen."
+        },
+        {
+          "q": "Is the $220 pass available on every FuturesElite size?",
+          "a": "Yes, on the three evaluations and on Instant. The fee is flat at $220 at any size. We confirm the current family, size, target, maximum and daily lock in writing before starting, because the family rules differ and the prices have changed repeatedly through 2026."
+        }
+      ]
+    },
+    {
+      "slug": "fundedfriday",
+      "name": "Funded Friday",
+      "short": "Funded Friday",
+      "display": "Funded Friday",
+      "aliases": [
+        "Funded Friday",
+        "FundedFriday",
+        "funded friday prop firm",
+        "fundedfriday prop firm"
+      ],
+      "market": "Forex, indices, metals, energies and crypto",
+      "marketShort": "CFD",
+      "site": "https://www.fundedfriday.com/",
+      "platforms": "MetaTrader 5",
+      "sizes": [
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "One Step",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Funded Friday Challenge — Flat $220",
+      "description": "Funded Friday sells One Step, Two Step and instant accounts on a 6% or 8% static floor. We pass the evaluation for a flat $220 at any size.",
+      "lede": "Funded Friday's selling point is the payout cadence: a weekly Friday transfer, an 80% split and a 35% best-day rule. The evaluations are ordinary one- and two-step challenges, and the differences that matter are in the payout caps and the weekend rule.",
+      "programs": [
+        {
+          "name": "One Step",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "3 profitable days of 0.1%, 35% best day on funded",
+          "split": "80/20",
+          "payout": "First request after 7 days, then weekly on Fridays",
+          "notes": "A 10% target against a 6% static floor and a 3% daily limit that resets at 00:00 UTC. Three minimum trading days and three profitable days of at least 0.1% each. The first payout is capped at 20% of account size."
+        },
+        {
+          "name": "Two Step",
+          "market": "CFD",
+          "target1": 10,
+          "target2": 8,
+          "daily": 5,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "3 profitable days of 0.1% per phase, 35% best day on funded",
+          "split": "80/20",
+          "payout": "First request after 7 days, then weekly on Fridays",
+          "notes": "Phase one asks 10% and phase two 8%, against an 8% static floor and a 5% daily limit. Three minimum trading days in each phase. The same payout structure as One Step: 80% split, 20% of account size cap on the first request."
+        },
+        {
+          "name": "Instant Funded",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "trailing from the all-time high",
+          "minDays": null,
+          "consistency": "15% daily profit consistency",
+          "split": "80/20",
+          "payout": "Withdrawal rules apply from the first trade",
+          "notes": "No evaluation. A 3% daily limit measured from the day's highest equity and a 5% maximum measured from the all-time high equity, so both trail. Sold up to $50,000, with a 1:50 cap on FX and indices and a 15% daily profit consistency rule."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Funded Friday is a CFD prop firm registered in Saint Lucia that sells three products: a One Step evaluation, a Two Step evaluation and an instant funded account. Its marketing is built around the payout calendar rather than the challenge: profits are paid weekly on Fridays, the split is 80%, and the firm advertises a $2 million funding pool and no payout denials. The challenges themselves are conventional, and the parts that decide whether an account survives are the drawdown structure, the payout cap and the weekend rule.</p><p>The account types do not share one rule set. One Step runs a 10% target against a 6% static floor and a 3% daily limit. Two Step runs 10% then 8% against an 8% floor and a 5% daily limit. Instant Funded has no target, a 5% trailing maximum from the all-time high and a 3% trailing daily limit. A trader comparing the three on target size alone will miss the fact that the daily limit alone consumes half the total room on One Step.</p><p>Every figure below is read from Funded Friday's own trading-rules page and account cards on 6 December 2026. The firm's rules page also lists additional trailing variants (a 4% trailing daily and an 8% trailing drawdown on one set of accounts, a 7% and a 10% on another), so the numbers here use the core limits stated for each product and the firm's own tab governs where the two differ.</p>",
+        "programs": "<p>The One Step asks 10% of the initial balance, allows 6% of total loss and 3% of daily loss, and requires three trading days with at least 0.1% of profit each. The daily limit resets at 00:00 UTC and is measured against the starting balance rather than against equity, so profit made earlier in the week does not enlarge it. The three profitable days must be genuine: on a $10,000 account a day needs $10 of profit to count, which is small but not zero, and a day that ends flat does not qualify.</p><p>The Two Step asks 10% in phase one and 8% in phase two, allows 8% of total loss and 5% of daily loss, and requires three trading days in each phase with the same 0.1% profitable-day test. The floor is static, so the 8% is measured from the initial balance throughout both phases. Phase two's 8% target is measured from the initial balance as well, not from the balance at the end of phase one, which means profit banked in phase one becomes room that phase two can lose without breaching the floor.</p><p>Instant Funded has no target. It is sold up to $50,000, carries a 5% maximum measured from the all-time high equity and a 3% daily limit measured from the day's highest equity, and applies a 15% daily profit consistency rule. The leverage is lower than the evaluations: 1:50 on FX and indices, 1:20 on metals and energy, 1:2 on crypto and 1:50 on stocks. The homepage card for a $50,000 Instant shows a 3% ($1,500) trailing daily loss and a 5% ($2,500) trailing maximum, which match the rulebook.</p><p>Prices vary by size and the firm runs frequent promotions; the account ladder runs from a few thousand dollars to $200,000, with instant funding capped at $50,000. Payouts are common to all three products: an 80/20 split, a first request seven days after the first funded trade, then weekly Friday payments, a minimum profit of 5% of account size before a request, and a first-payout cap of 20% of account size. The best-day rule caps any single day at 35% of the profit in a payout cycle.</p><p>Two restrictions shape the products more than the marketing suggests. All positions must be closed before the weekend, with the firm's example closing by Friday 23:00 UTC and resuming Sunday 23:00 UTC, and an account inactive for 30 days is closed. A trader whose method holds over the weekend, or who takes a month off, is not trading the account the rulebook describes.</p>",
+        "dollars": "<p>On a $50,000 One Step the target is $5,000, the maximum loss is $3,000 and the daily limit is $1,500. The daily number is half the maximum, which means one full daily loss takes half the account's room and the second ends it. That ratio is the defining fact of the One Step: there is no sequence of two ordinary losing sessions that survives, and the 10% target has to be earned without ever being down $1,500 twice.</p><p>The Two Step at the same size allows more room in total and less discipline per day: an $8,000 target across two phases, a $4,000 maximum and a $2,500 daily limit. The daily limit is 62.5% of the maximum, slightly worse than One Step's 50%, but the total room is four times the daily loss instead of two. A Two Step trader can lose a full day and still have $1,500 of the floor left, which is the difference between a plan that survives a bad week and one that does not.</p><p>Instant Funded is the trailing case. On a $50,000 account the maximum is $2,500 below the all-time high equity and the daily limit is $1,500 below the day's highest equity. Both reference points move up and neither moves down. A trader who reaches $55,000 is defending a floor at $52,500, which is $2,500 above the starting balance; a trader who reaches $60,000 defends $57,500. Giving back a $1,500 intraday gain is a daily breach even if the day closes flat, because the day's high is the reference.</p><p>The payout arithmetic is where the challenge's dollars translate into cash. The first request cannot exceed 20% of account size, so a $50,000 One Step that passes and reaches its $5,000 target can draw at most $10,000 in the first request, and the minimum request is 5% of the account, or $2,500. The 80% split applies to the approved amount, and a 35% best-day rule can postpone a request whose profit arrived in one session. The weekly cadence is real, but the caps mean a large gain is paid in instalments rather than in one Friday.</p>",
+        "lost": "<p>Most failed Funded Friday accounts are lost to the daily limit and the payout rules rather than to the target. Four patterns account for the bulk of them.</p>",
+        "lostCards": [
+          {
+            "h": "Reading the 6% maximum as the risk budget",
+            "p": "On a $50,000 One Step the daily limit is $1,500 and the maximum is $3,000. A trader who sizes a stop at 4% has risked $2,000, which is inside the maximum and outside the daily limit. The account is closed for a daily breach on a trade that never threatened the floor, and the daily line is the binding number on every session."
+          },
+          {
+            "h": "Holding a position through the weekend",
+            "p": "Funded Friday requires all trades to be closed before the weekend, with the firm's own example closing by Friday 23:00 UTC and resuming Sunday 23:00 UTC. A position held over the gap is a rule breach even if it is profitable, and a gap through the floor is a breach no stop can prevent. The rule removes the swing-trading route entirely, which matters for a firm whose daily limits are otherwise generous."
+          },
+          {
+            "h": "Passing with one large day and failing the 35% rule",
+            "p": "The best-day rule caps any one day at 35% of the profit in a payout cycle. A $50,000 One Step with a $5,000 target and $3,000 of profit in a single day is at 60% of a $5,000 cycle and cannot be paid until the rest of the profit catches up. The account is not breached; the payout is postponed, which is the outcome most traders do not plan for."
+          },
+          {
+            "h": "Assuming the first payout is the whole profit",
+            "p": "The first request is capped at 20% of account size and the minimum is 5%, so a $100,000 account that makes $12,000 can draw $10,000 and leaves $2,000 for the next cycle. The split applies to the approved amount, the rest stays as buffer, and a trader who planned on the full gain in one transfer has planned on a number the rulebook does not allow."
+          }
+        ],
+        "rules": "<p>Four rules decide Funded Friday accounts, and two of them are unlike the futures firms on this site.</p><p><strong>The daily limit is measured against the starting balance on the evaluations.</strong> One Step is 3% of the initial balance, Two Step 5%, and the reset is at 00:00 UTC. Profit earned during the week does not enlarge the daily allowance, and equity including floating positions does not change the reference. The Instant product is the exception: its daily limit trails the day's highest equity and its maximum trails the all-time high, so both move with the account rather than staying fixed.</p><p><strong>The rules page carries extra trailing variants.</strong> Alongside the static maximum, the firm publishes a trailing daily drawdown (4% from the day's high on one account set, 7% on another) and a trailing drawdown (8% or 10% from the all-time high). These are separate rules on the page rather than restatements of the static numbers, and they make the effective limit tighter than the headline percentage on the accounts they apply to. The tab for the exact product is the document that decides which set is live, which is why this page quotes the core figures and tells you to read the tab.</p><p><strong>Funded payouts have three tests before money moves.</strong> The account must show at least 5% of account size in profit, no single day may exceed 35% of the profit in the cycle, and the request must be between 5% and 20% of account size on the first payout. The 80/20 split applies to the approved amount, the first request can be made seven days after the first funded trade, and payments run weekly on Fridays thereafter.</p><p><strong>Trading stops at the weekend and inactivity closes the account.</strong> All positions must be closed before Friday 23:00 UTC and can be reopened from Sunday 23:00 UTC, and an account with no trade for 30 days is closed. The firm also limits stacked trades to five in the same direction on the same pair, with two soft breaches allowed before the account is disabled, and requires a stop-loss on every trade set within three minutes of entry on funded accounts.</p>",
+        "equity": "<p>Two traders, same $50,000 One Step, same 10% target. The first risks $150 a trade, a tenth of the daily limit, and accepts that the pass will take a month. The second risks $750 because the target is seven trades away. The second has two losses before the daily limit and four before the floor, and no rule that forces a pause after the first.</p>",
+        "process": "<p>The pass is a conventional one- or two-step evaluation. What is less conventional is what happens after it: weekly payouts, a 35% best-day test and a 20% cap on the first request. The order of operations should account for both halves.</p>",
+        "processSteps": [
+          "Confirm the product and size: One Step has a 10% target and a 6% floor, Two Step 10% then 8% against an 8% floor, and Instant has no target and a 5% trailing maximum.",
+          "Read the daily limit for that product and remember it is measured against the starting balance on the evaluations and against the day's high on Instant.",
+          "Set risk per trade from the daily limit, not the maximum. On a $50,000 One Step, 0.25% risk is $125 and twelve consecutive losses reach the 3% daily line.",
+          "Plan three profitable days of at least 0.1% for the One Step, and three per phase for the Two Step, before the target is reached.",
+          "Keep the best day under 35% of the cycle profit from the start, rather than discovering the rule when the first payout is requested.",
+          "Close every position before Friday 23:00 UTC and keep at least one trade every 30 days, because both are account-ending rules.",
+          "Stop at the target, close everything, and hand back an account with the days recorded and the statement showing the pass."
+        ],
+        "worked": "<p>Take the $50,000 One Step. Target $5,000, maximum $3,000, daily $1,500, three minimum days, three profitable days of at least $50. At $125 of risk, a loser costs $125 and a winner at 1.5R brings $187.50. The target takes 27 net winners and the daily limit absorbs twelve losses; the floor absorbs 24. That is a slow pass, and it is the only risk level at which the daily and total budgets are both comfortable.</p><p>At $250 of risk, a loser costs $250 and a winner brings $375. The target takes 14 net winners, the daily limit six losses and the floor twelve. Six consecutive losses inside a day is uncommon but possible; six across a week is almost certain in a losing stretch, and the daily reset means the sixth does not have to be in one session. At $500 of risk, a loser costs $500, the daily limit is three losses and the floor six. The 10% target now takes ten net winners, and three bad trades end a day.</p><p>The Two Step at the same size is a different calculation because the daily limit is larger and there are two targets. Phase one asks $5,000 against an $4,000 floor with a $2,500 daily limit; phase two asks $4,000 from the initial balance, not from the phase-one balance, against the same floor. At $250 risk, phase one takes 14 net winners and the floor absorbs 16 losses; at $500 risk it takes seven net winners and the floor eight. The daily limit absorbs five at $500, which is the number that matters: a five-loss day ends the session, not the account.</p><p>The Instant account has no target, so the arithmetic is a payout threshold rather than a pass. On a $50,000 Instant with a 5% trailing maximum, the floor starts at $47,500 and rises with the all-time high. Reaching $55,000 raises the floor to $52,500 and leaves $2,500 of room; the 3% daily limit is measured from the day's high, so a $1,500 reversal from a $55,000 peak breaches the day even though the account is still $5,000 in profit. A first payout needs 5% of account size, or $2,500, and is capped at 20%, or $10,000. The account can be profitable and still unable to pay until the minimum is cleared and the best-day share is under 35%.</p>",
+        "sizing": "<p>Funded Friday's percentages are simple and the sizing question is which number binds. On the One Step it is the daily limit: 3% against a 6% maximum means one full losing day uses half the account's room, so a trader who sizes from the maximum is sizing for a plan with twice the room. On the Two Step the daily limit is 5% against an 8% maximum, still more than half. On the Instant both limits trail, and the reference points move with the account rather than staying at the starting balance.</p><p>The table below reads the limits across a normal range of risk per position at the $50,000 headline size. At 0.25% risk a loss is $125, twelve losses reach the 3% daily line on One Step, sixteen reach the 8% floor on Two Step's phase one at the same risk on a 100K account, and the daily figure scales with size. The point of the table is the gap between the daily and total columns: on every evaluation product it is small, and on the Instant product it moves as the account grows.</p><p>The denomination matters too. Funded Friday is a CFD firm, so position size is lots rather than contracts, and the leverage caps differ by asset: 1:100 on FX, indices and metals, 1:60 on energies and 1:20 on crypto in the evaluations, with lower caps on Instant. A 1% risk on a $50,000 account is $500 whatever the instrument, and the lot size that produces it depends on the pair and the stop distance. The daily limit is the number to convert, because on One Step it arrives after three $500 losses.</p>",
+        "payout": "<p>Funded Friday pays on a weekly calendar. The first request can be made seven days after the first trade on a funded account, and payments run on Fridays after that. The split is 80/20, the minimum profit before a request is 5% of account size, and the first payout is capped at 20% of account size, with profit above the cap withdrawable in the next cycle. On a $100,000 account, the first request can be up to $20,000 and no more, whatever the account has earned.</p><p>The best-day rule is the other gate. No single trading day may exceed 35% of the profit in a payout cycle, measured on the funded account and reset after each payout. A trader whose profit arrived in two large days will find the ratio above the line until other days accumulate. The firm's own worked example shows $600 as 50% of $1,200 and explains that the trader must keep going until total profit reaches about $1,715, at which point $600 is exactly 35%. That is a clear rule with a delayed payout rather than a denial.</p><p>The Instant product has its own consistency test: no single day may exceed 15% of the profit in a payout cycle, stricter than the 35% on the evaluation products. It also has its own withdrawal rules, tied to the trailing limits, and the firm's rules page lists a floating loss limit for that account. A trader comparing the three products on split alone will miss that the instant account is the hardest of the three to withdraw from.</p><p>Payment methods are UPI for Indian traders, direct bank transfer, and crypto including Binance Pay, BTC and USDT on three networks. The firm says payouts are discretionary and subject to compliance checks, which is standard boilerplate and worth reading as such: the 80% split and the Friday cadence are the firm's stated policy, not a contractual guarantee in the terms.</p>",
+        "handover": "<p>What comes back from a Funded Friday pass is a funded account on the same platform, with the same daily and maximum limits as the evaluation product that produced it: 3% daily and 6% maximum on One Step, 5% and 8% on Two Step. The funded account adds the payout rules: 80/20, a 5% minimum profit, a 20% first-payout cap, the 35% best-day test and the Friday calendar. The account is simulated, and the firm describes payouts as performance fees from its own funds.</p><p>The handover is a dashboard account with the trade history intact. The weekend rule, the 30-day inactivity rule, the five-trade stacking limit and the stop-loss requirement all carry over, and the first funded trade starts the seven-day clock to the first request. The account is personal and cannot be shared, and the firm excludes residents of a long list of jurisdictions, including the United States, the United Kingdom is not listed but China, Russia, Iran and several others are.</p><p>Because the evaluation limits and the funded limits are the same, a pass transfers cleanly: the account a trader passes is the account they keep trading, unlike firms whose funded stage adds a daily limit or switches to an intraday drawdown. The change is in the payout tests rather than the risk limits, and the best-day rule is the one most traders meet for the first time after passing.</p>",
+        "fit": "<p>Funded Friday's three products differ by how much room the account gives and how hard the withdrawal is, not by target size alone.</p>",
+        "fits": [
+          {
+            "program": "One Step",
+            "profile": "A trader who can produce 10% in a short burst and stop for the day",
+            "why": "Three minimum days, a 10% target and a 6% floor, with a daily limit of half the total room. It rewards a concentrated method and punishes a slow grinder, because two full losing days end the account. Buy it when the edge is selective and the discipline to stop after a 2% day is already proven."
+          },
+          {
+            "program": "Two Step",
+            "profile": "A trader who needs to survive a bad week",
+            "why": "An 8% floor and a 5% daily limit give four daily losses of room instead of two, and the second phase starts from the initial balance. Two targets and three days per phase make it slower than One Step, and the lower relative daily limit makes it the more forgiving of the two evaluations."
+          },
+          {
+            "program": "Instant Funded",
+            "profile": "A trader who wants a funded account without a pass and trades intraday",
+            "why": "No evaluation and a 5% trailing maximum, but a 3% daily limit measured from the day's high and a 15% consistency test on withdrawals. It suits a scalper who is flat before the weekend and can keep every day under 15% of the cycle profit. It is the hardest of the three to withdraw from, not the easiest."
+          }
+        ],
+        "limits": "<p>This page will not call Funded Friday a weekly-payout account without the conditions. The first request is capped at 20% of account size, the minimum profit is 5%, the best-day rule can postpone a request, and the split is 80% rather than 90%. The Friday cadence is real, and the amount that can leave in one cycle is smaller than the marketing implies.</p><p>It will not present the three products as one rule set. One Step has a 3% daily limit against a 6% floor, Two Step 5% against 8%, and Instant has trailing limits with a 15% consistency rule. The firm's rules page also lists additional trailing variants, so the tab for the exact account is the document that governs rather than a summary.</p><p>It will not hide the weekend rule. Every position must be closed before Friday 23:00 UTC, which rules out swing trading and makes the account unsuitable for a method that needs to hold through gaps. That is a structural limitation, not a risk preference, and a trader who ignores it will lose an account to a rule rather than to a market.</p><p>Finally, it will not promise a payout. The firm describes payouts as discretionary and subject to compliance checks, and the best-day and cap rules can delay a request that has already been earned. The service can hand back a passed account and a clean record; the payout review is the firm's.</p>",
+        "history": "<p>Funded Friday is operated by Funded Friday LTD, a Saint Lucia corporation, and sells simulated trading challenges for evaluation purposes. Its public claims are a $2 million funding pool, weekly Friday payouts, an 80% split rising to 90% under some conditions, and no payout denials. The site has been running since at least 2023, and its terms are explicit that all trading is simulated and that fees are service fees rather than deposits.</p><p>The product line has changed through 2026. The trading-rules page carries a last-updated stamp of May 2025 on its rule data, and it lists several trailing-drawdown variants alongside the static limits, which suggests the rules were extended rather than rewritten. The firm has also run frequent promotions and a rotating set of account sizes, with instant funding capped at $50,000 and challenges up to $200,000. Reviews from earlier in the year may quote different daily limits or payout rules, so the live tabs are the only reliable source.</p><p>The firm restricts residents of a long list of jurisdictions: the United States, Cuba, Iran, Myanmar, North Korea, Sudan, China, Belarus, Republic of the Congo, Russia, Somalia, South Sudan, Venezuela, Yemen and any FATF, OFAC or EU/UN sanctions jurisdiction. That list is in the footer of every page and is one of the first things to check before buying.</p>",
+        "instruments": "<p>Funded Friday trades CFDs on forex, indices, metals, energies, crypto and stocks, with leverage of 1:100 on FX, indices and metals, 1:60 on energies and 1:20 on crypto in the evaluations. Instant accounts carry lower caps: 1:50 on FX and indices, 1:20 on metals and energy, 1:2 on crypto and 1:50 on stocks. The platform is MetaTrader 5, and there is no futures contract or exchange feed involved.</p><p>The instrument mix decides whether the daily limit is workable. A 3% daily limit on a $50,000 One Step is $1,500; on XAUUSD at 1:100 leverage, a one-lot position moves $100 per dollar of gold, so a $15 gold move at one lot is the whole daily budget. On EURUSD, one lot is $10 per pip, so 150 pips at one lot is the daily limit. The same dollar number is a routine session on one instrument and an ordinary stop on another, and the lot size has to be derived from the limit rather than from the account size.</p><p>The weekend rule interacts with the instrument list. Crypto trades through the weekend on most venues, but the account must be flat by Friday 23:00 UTC regardless, so the 24/7 nature of the asset does not extend to the account. Gold and index CFDs gap over the weekend, which is exactly the exposure the rule removes. The instruments are available; the holding period is not.</p>",
+        "why": "<p>We wrote this page because Funded Friday's marketing is about payouts and its rulebook is about drawdown, and the gap between the two is where accounts are lost. The three products look similar on a pricing page and behave differently: One Step's daily limit is half its total room, Two Step gives four daily losses, and Instant trails both limits and adds a 15% consistency test. A trader choosing on the split and the Friday cadence will pick the account that does not fit their method.</p><p>The service on this site is a completion of the evaluation to its target under the firm's rules for a flat $220 at any size, with retries covered. Funded Friday suits that because the pass conditions are arithmetic and published: a target, a static floor, a daily limit that resets at 00:00 UTC, and a profitable-day count. The weekend rule is the one constraint the service has to respect as strictly as the trader does.</p><p>If a limit changes, the firm's tab wins. The rules page has been extended rather than rewritten, and several trailing variants sit alongside the static numbers, so we re-read the exact product's tab before an order rather than relying on this snapshot.</p>"
+      },
+      "faq": [
+        {
+          "q": "What are Funded Friday's drawdown limits?",
+          "a": "One Step has a 6% static maximum loss and a 3% daily limit. Two Step has an 8% static maximum and a 5% daily limit. Instant Funded has a 5% maximum trailing from the all-time high and a 3% daily limit trailing from the day's high. The evaluations reset the daily limit at 00:00 UTC."
+        },
+        {
+          "q": "How much profit do I need to pass Funded Friday?",
+          "a": "One Step asks 10% of the initial balance. Two Step asks 10% in phase one and 8% in phase two, both measured from the initial balance. Both require three trading days per phase with at least 0.1% of profit each. Instant Funded has no target."
+        },
+        {
+          "q": "What is the Funded Friday profit split and payout schedule?",
+          "a": "80/20, with the first request seven days after the first funded trade and weekly payouts on Fridays afterwards. The first payout is capped at 20% of account size, the minimum profit before a request is 5% of account size, and the split applies to the approved amount."
+        },
+        {
+          "q": "What is the Funded Friday best-day rule?",
+          "a": "No single trading day may exceed 35% of the profit in a payout cycle. It applies to funded accounts and resets after each payout. A day above the limit does not close the account; it postpones the request until the rest of the profit brings the share below 35%."
+        },
+        {
+          "q": "Can I hold trades over the weekend at Funded Friday?",
+          "a": "No. All positions must be closed before the weekend, with the firm's example closing by Friday 23:00 UTC and resuming Sunday 23:00 UTC. A position held through the weekend is a rule breach regardless of its result, and it removes swing trading from the account entirely."
+        },
+        {
+          "q": "Which platform does Funded Friday use?",
+          "a": "MetaTrader 5. The evaluations allow 1:100 leverage on FX, indices and metals, 1:60 on energies and 1:20 on crypto. Instant accounts use lower caps: 1:50 on FX and indices, 1:20 on metals and energy and 1:2 on crypto."
+        },
+        {
+          "q": "What happens if my Funded Friday account is inactive?",
+          "a": "An account with no trade for 30 days is closed. The firm also limits stacking to five trades in the same direction on the same pair, allows two soft breaches before disabling the account, and requires a stop-loss on funded trades within three minutes of entry."
+        },
+        {
+          "q": "Is the Funded Friday Instant account easier than the evaluations?",
+          "a": "No. It has no target, but it carries a 5% maximum trailing from the all-time high, a 3% daily limit trailing from the day's high, and a 15% daily profit consistency rule on withdrawals, which is stricter than the 35% on the evaluation products."
+        },
+        {
+          "q": "Which countries are excluded from Funded Friday?",
+          "a": "The United States, Cuba, Iran, Myanmar, North Korea, Sudan, China, Belarus, Republic of the Congo, Russia, Somalia, South Sudan, Venezuela, Yemen, and any FATF, OFAC or EU/UN sanctions jurisdiction. The list is in the site footer and applies to residents and citizens."
+        },
+        {
+          "q": "Is the $220 pass available on all Funded Friday accounts?",
+          "a": "Yes, on One Step, Two Step and Instant. The fee is flat at $220 at any size. We confirm the product, size, daily limit and payout terms in writing before starting, because the three products have different risk limits and the rules page carries additional trailing variants."
+        }
+      ]
+    },
+    {
+      "slug": "iqcapital",
+      "name": "IQ Capital",
+      "short": "IQ Capital",
+      "display": "IQ Capital",
+      "aliases": [
+        "IQ Capital",
+        "IQCapital",
+        "iq capital prop firm",
+        "iqcapital prop firm"
+      ],
+      "market": "Futures",
+      "marketShort": "futures",
+      "site": "https://www.iqcapital.io/",
+      "platforms": "Tradovate, NinjaTrader, TradingView, Quantower and ATAS",
+      "sizes": [
+        25000,
+        50000,
+        100000
+      ],
+      "headlineProgram": "Core",
+      "headlineSize": 100000,
+      "assumedRR": 1.5,
+      "dollarMode": true,
+      "title": "We Pass Your IQ Capital Challenge — Flat $220",
+      "description": "IQ Capital's Core futures challenge caps loss per position, not per day: 1% in the challenge, 0.5% funded. We pass it for a flat $220 at any size.",
+      "lede": "IQ Capital sells futures challenges built around a per-position loss cap rather than a daily limit. Core and Flex differ in drawdown and duration, and the funded stage replaces the target with a 30% consistency rule.",
+      "programs": [
+        {
+          "name": "Core",
+          "market": "Futures",
+          "sizes": [
+            50000,
+            100000
+          ],
+          "usd": {
+            "target1": [
+              3000,
+              6000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              3000,
+              5000
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": null,
+          "consistency": "None in the challenge, 30% best day on funded",
+          "split": "90/10",
+          "payout": "After 10 active days, then every 10 days",
+          "notes": "The Max Position Loss plan: a single position may not lose more than 1% in the challenge or 0.5% once funded, with two soft breaches allowed before the third closes the account. No daily loss limit, no challenge consistency rule, unlimited duration on accounts bought after 22 October 2026, and an 8-day inactivity rule."
+        },
+        {
+          "name": "Flex",
+          "market": "Futures",
+          "sizes": [
+            25000,
+            50000,
+            100000
+          ],
+          "usd": {
+            "target1": [
+              1500,
+              3000,
+              6000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1000,
+              2000,
+              3000
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 1,
+          "consistency": "None in the challenge",
+          "split": "90/10",
+          "payout": "After the funded minimum days",
+          "notes": "The one-day-pass plan, sold at 25K, 50K and 100K. No consistency rule in the challenge, one minimum trading day, and an optional daily loss limit bought at checkout for $30."
+        }
+      ],
+      "copy": {
+        "intro": "<p>IQ Capital is a futures prop firm registered in Saint Lucia and operated under the Beyond IQ Capital name. It sells challenges on Tradovate, NinjaTrader, TradingView, Quantower and ATAS, and its prices are among the lowest in the sector after the discounts it runs continuously. The product line is the complication: Core, Flex, Rapid and Instant Funding are different rule sets sold under one brand, and the numbers on the pricing page do not always match the numbers in the help centre.</p><p>This page covers the two challenges whose rules are documented unambiguously in IQ Capital's own help centre: Core, built around a per-position loss cap, and Flex, the one-day-pass plan. Core is the more interesting product because it removes the daily loss limit entirely and replaces it with a 1% cap per position during the challenge and 0.5% once funded. That is a different risk shape from every other firm on this site, and it changes both the pass and the funded account.</p><p>Every figure here is read from IQ Capital's help-centre articles and pricing page on 6 December 2026. Where the firm's own pages disagree, the help-centre article for the exact product is used and the disagreement is named rather than smoothed over.</p>",
+        "programs": "<p>Core is sold at two sizes. The $50,000 account asks $3,000, allows $3,000 of maximum drawdown, and caps any single position at 1% of the account, which is $500. The $100,000 account asks $6,000, allows $5,000 of drawdown, and caps a position at 1%, which is $1,000. Both have no daily loss limit, no consistency rule in the challenge, a position cap of 5 or 10 minis, and a breach logic of two soft breaches before the third closes the account. A soft breach closes the offending position; the account survives. A hard breach closes everything.</p><p>Accounts bought after 22 October 2026 have no fixed duration: the challenge runs until it is passed or breached, provided at least one trade is executed every eight calendar days. Accounts bought before that date had a 30-day duration and a $19 extension fee, and the 100K maximum drawdown was $6,000 rather than $5,000. The rulebook keeps both versions alive, which is why a review from October may quote numbers that no longer apply to a new purchase.</p><p>Flex is the one-day-pass plan, sold at 25K, 50K and 100K with targets of $1,500, $3,000 and $6,000 against drawdowns of $1,000, $2,000 and $3,000. It has no consistency rule in the challenge and a one-day minimum, which is what the name promises. A daily loss limit is optional at checkout for $30, and the limits shown on the pricing page for the add-on are $650 at 25K, $1,300 at 50K and $1,800 at 100K. Without the add-on there is no daily line, as with Core.</p><p>Two other products are sold and are not covered by this page's tables. Rapid is a faster-payout line with an 80/20 split and its own drawdown; Instant Funding has no challenge at all. Their rules sit in separate help-centre articles and have changed more often than Core's, and the firm's pricing page shows only the Flex tab by default, which makes the other cards easy to misread. A trader buying one of those should read its article directly rather than rely on the comparison tables on third-party sites.</p><p>Common to both plans is the funded-stage change. The challenge has a fixed target; the funded account has none. Instead, a 30% best-day consistency rule governs payouts, and the Core funded account tightens the per-position cap from 1% to 0.5%. The account a trader passes is not the account they keep trading, and the difference is in the risk rules rather than the target.</p>",
+        "dollars": "<p>On a $100,000 Core challenge the target is $6,000 and the maximum drawdown is $5,000 below the balance, trailing at the end of the day. There is no daily limit. The position cap is 10 minis, and the per-position loss cap is 1%, which is $1,000. That last number is the one that governs the account: no single position may be allowed to lose more than $1,000, whatever the drawdown allows, and two soft breaches are tolerated before the third closes the account.</p><p>Translate to contracts. Ten NQ minis are $200 a point, so a $1,000 position cap is five points, and a 25-point stop requires a two-contract position. Five contracts make the cap a ten-point stop. The position cap of ten minis is therefore unusable with a normal futures stop: the per-position rule binds long before the position allowance does, and it binds at a fraction of it.</p><p>The 50K Core is the tighter ladder in one specific way. The target and the maximum are both $3,000, so the account has to earn 6% against a 6% floor with a $500 per-position cap. At five contracts, $100 a point, the cap is five points; at two contracts it is 25 points. A 50K trader using a 25-point NQ stop is trading two contracts, and the drawdown absorbs twelve such losses while the position cap allows 60 points of total room in a day.</p><p>Flex at 100K is the most conventional shape: $6,000 target, $3,000 drawdown, no daily limit, no per-position cap, one minimum day. The floor is 3% and the target 6%, so the account must earn twice what it can lose, and the fast pass is bought with a tight floor rather than a wide stop. At 25K the numbers are $1,500 against $1,000, which is the same 6% against 4%, and the optional daily limit of $650 is 65% of the total room.</p>",
+        "lost": "<p>IQ Capital accounts are lost to the per-position cap on Core and to the day-one pace on Flex. Four patterns account for most of them.</p>",
+        "lostCards": [
+          {
+            "h": "Treating the Core drawdown as the risk budget",
+            "p": "A $100,000 Core allows $5,000 of drawdown but caps any single position at $1,000. A trader who sizes a stop at 3% has risked $3,000, which is inside the drawdown and far outside the per-position rule. The position is closed automatically as a soft breach, and two such trades in the challenge bring the account to the third-breach threshold without the drawdown ever being touched."
+          },
+          {
+            "h": "Ignoring the funded per-position cut",
+            "p": "The Core position cap is 1% in the challenge and 0.5% once funded. A $100,000 account that was allowed $1,000 per position during the pass is allowed $500 after it. A pass built on $1,000 positions produces a funded account on which every one of those trades would be a soft breach, and the third ends it."
+          },
+          {
+            "h": "Buying Flex for a one-day pass and trading like a two-step",
+            "p": "Flex asks 6% with a one-day minimum, which is achievable in a single session only if the trader takes risk that the floor cannot absorb twice. The 25K floor is $1,000 and the optional daily limit is $650. A trader who uses the daily add-on has two bad positions before the day ends; without it, the $1,000 floor is the only stop and the pass has to be earned in one run."
+          },
+          {
+            "h": "Letting the eight-day inactivity rule close the account",
+            "p": "Core requires at least one trade every eight calendar days. An account bought for a patient pass and left alone for a fortnight is revoked, not paused, and the challenge fee is gone. The firm's older accounts also required a manual 30-day extension for $19, so a trader working from an older guide may be watching for the wrong rule entirely."
+          }
+        ],
+        "rules": "<p>Four rules decide IQ Capital accounts, and the first is unlike anything else on this site.</p><p><strong>Loss is capped per position, not per day.</strong> On Core, a single position may not lose more than 1% of the account in the challenge or 0.5% once funded. The breach logic is two soft breaches (the position is closed automatically and the account survives) followed by a hard breach on the third, which closes the account. There is no daily loss limit at all, so the account can lose several per-position caps in a day as long as each position stays inside its own limit. That is a very different discipline from a daily line: the trader controls risk trade by trade rather than session by session.</p><p><strong>The challenge has no time limit and an inactivity clock.</strong> Accounts bought after 22 October 2026 have no fixed duration and must be traded at least once every eight calendar days. Accounts bought before that date had a 30-day duration, a $19 extension and a different 100K drawdown. The two versions are documented side by side in the help centre, and the purchase date decides which one a trader is on.</p><p><strong>The funded stage replaces the target with a consistency rule.</strong> There is no fixed profit target once funded; instead, a 30% best-day rule governs payouts, measured against profit. The funded account also tightens Core's per-position cap to 0.5% and keeps the EOD trailing drawdown. A trader who passes on a handful of large positions meets a funded account that allows half the position risk and a consistency test that penalises exactly the pattern that produced the pass.</p><p><strong>Payouts run on a ten-day cycle.</strong> The firm's rules describe requests every 10 days after 10 active trading days, up to 50% of profit per request, capped by account size, with a 90% split on Core. A 15-second holding rule applies: at least half of trades and half of profit must come from positions held longer than 15 seconds, or a payout can be refused. Futures accounts are intraday only, positions are closed automatically at 4:45pm ET, and overnight and weekend holding is prohibited.</p>",
+        "equity": "<p>Two traders, same $100,000 Core, same $6,000 target. The first risks $1,000 a position, exactly the cap, and accepts that three soft breaches close the account. The second risks $400 and has room to be wrong twice inside one position's allowance. The second is not slower; they are the only one whose funded account, capped at $500 a position, will still accept the trades that passed it.</p>",
+        "process": "<p>The challenge is arithmetic with an unusual cap. The order of operations matters because Core's rules tighten at funding and its inactivity clock runs from the first day.</p>",
+        "processSteps": [
+          "Confirm the plan and size: Core caps each position at 1% of the account, Flex has no per-position cap but a tight drawdown and a one-day minimum.",
+          "Read the drawdown and the per-position number together. On a 100K Core the floor is $5,000 and the position cap is $1,000, so four full position losses can occur in a single day without a daily breach.",
+          "Convert the position cap into points for the instrument: $1,000 on NQ is five points at ten contracts, ten points at five, and 25 points at two.",
+          "Choose the contract count that keeps an ordinary stop inside the per-position cap, and treat the 10-mini limit as irrelevant until then.",
+          "Keep the account active: at least one trade every eight calendar days on a post-October Core account.",
+          "Stop at the target, close everything before 4:45pm ET, and leave no overnight position.",
+          "Hand back a clean account with the target reached and the trade history intact."
+        ],
+        "worked": "<p>Take the $100,000 Core. Target $6,000, drawdown $5,000, position cap $1,000, ten minis, no daily limit. At two NQ contracts, $40 a point, a 25-point stop costs $1,000 and is exactly the per-position cap; a 20-point stop is $800 and leaves room. The target takes 300 points of NQ at two contracts, or 30 points a day across ten days. The drawdown absorbs five full position losses; the third consecutive position that exceeds the cap closes the account.</p><p>At four contracts, $80 a point, a 12.5-point stop is the cap and a 20-point stop costs $1,600, which is a soft breach before it is a loss. At ten contracts, $200 a point, the cap is five points, which is a single tick cluster on NQ. The position allowance is a marketing number on this account; the per-position cap makes it unreachable for any normal trade.</p><p>Now compare with Flex at 100K. Target $6,000, drawdown $3,000, no per-position cap, one minimum day. At four contracts, $80 a point, a 25-point stop is $2,000, two thirds of the floor; at two contracts it is $1,000, a third. The one-day pass is possible at two contracts with a 30-point day, but the floor allows three such losses before the account ends, and the minimum day is a floor rather than a target. Flex is a sprint with a thin margin; Core is a grind with a per-trade leash.</p><p>The funded arithmetic is the part that surprises. Core at 100K passed with $1,000 positions becomes a funded account with a $500 per-position cap. Two contracts on NQ with a 25-point stop is $1,000, which is now a soft breach every time. The same trade at one contract is $500 and legal. A trader who passed at two contracts has to halve the clip to keep the account, and the 30% best-day rule then applies to whatever the smaller clip produces.</p>",
+        "sizing": "<p>IQ Capital is the clearest case on this site for sizing from a per-position cap rather than from the account's drawdown. On Core, the $1,000 cap at 100K is a fifth of the total room, and the third breach closes the account regardless of the drawdown. A trader who sizes from the $5,000 floor will breach the position rule repeatedly while believing they are trading conservatively.</p><p>The table below reads the Core limits across a range of risk per position, with the position cap expressed as a share of the account. At 1% risk a position is exactly at the challenge cap, and two more breaches close the account; at 0.5% a position is half the cap, which is the funded limit and the safe working level; at 0.25% it is a quarter. The drawdown column shows how many full positions the floor absorbs, but the breach column is the one that decides the account.</p><p>Flex inverts the exercise because it has no per-position cap. Its constraints are the drawdown ($1,000 at 25K, $2,000 at 50K, $3,000 at 100K) and, if bought, the daily limit ($650, $1,300, $1,800). At 0.25% risk on a 50K account a loss is $125 and the $2,000 floor absorbs sixteen; the optional $1,300 daily limit absorbs ten. The one-day minimum makes the pace possible, but the floor is what decides whether a fast attempt survives a bad open.</p>",
+        "payout": "<p>IQ Capital's payout policy is a ten-day cycle with a consistency gate. Requests run every 10 days after 10 active trading days, up to 50% of profit per request and capped by account size, with a 90% split on Core. The funded stage has no fixed target; a 30% best-day rule governs whether a request is approved, measured against profit since the previous request.</p><p>The holding rule is unusual and easy to fail. At least half of trades and half of profit must come from positions held longer than 15 seconds, or a payout can be refused. A scalper who closes most trades in five seconds is outside the rule no matter how consistent the profit is. That single condition rules out a style the firm's low fees otherwise attract, and it is buried in the trading-rules collection rather than the pricing page.</p><p>Futures accounts are intraday only. Positions are closed automatically at 4:45pm ET and overnight and weekend holding is prohibited. There is no swing route on the futures products at all, which also means the drawdown is an intraday affair: the account is flat every evening, and the EOD trailing floor is set from a closing balance that never includes overnight exposure.</p><p>Payment processing is described as within 48 hours, with an average of about three hours, by bank transfer or crypto. The 90% split applies to the approved amount, the remainder stays on the account, and the firm reserves the right to withhold a payout for a rule breach found during review. The 15-second rule, the 30% consistency test and the per-position cap are the three that most often appear in that review.</p>",
+        "handover": "<p>What comes back from an IQ Capital pass is a funded account on the same platform and size, with the rules that will govern it: the EOD trailing drawdown of the plan, a 30% best-day consistency rule and, on Core, a per-position cap halved from 1% to 0.5%. The challenge target disappears; payouts become available on the ten-day cycle once 10 active days are recorded.</p><p>The handover is a dashboard account with the trade history intact. The intraday-only rule, the 4:45pm ET close, the 15-second holding condition and the prohibition on hedging and copy trading all carry over. The account is personal and cannot be shared, and the firm's breach logic applies to the funded stage as well: two soft breaches before a hard one.</p><p>Because the funded rules differ from the challenge rules on the most important dimension, a pass transfers the account but not the strategy that produced it. A trader who passed Core at the 1% position cap has to trade the funded account at half that size, which changes the pace at which the 30% consistency rule can be satisfied. The handover is a clean account and a clean record; the resizing is the trader's job.</p>",
+        "fit": "<p>IQ Capital's two documented challenges are a per-trade leash and a one-day sprint. The right one depends on how the trader loses money, not on which target looks shorter.</p>",
+        "fits": [
+          {
+            "program": "Core",
+            "profile": "A trader who loses in small pieces and wants no daily stop",
+            "why": "A 1% per-position cap in the challenge and 0.5% funded, with no daily loss limit and an unlimited duration. It suits a trader whose edge is a series of tight-stop positions and who can stop after two soft breaches. It does not suit anyone who needs the position size the 10-mini allowance implies."
+          },
+          {
+            "program": "Flex",
+            "profile": "A trader who wants to pass in a day and trades a tight, high-frequency method",
+            "why": "One minimum trading day, no consistency rule in the challenge, and a drawdown of 3% to 4% by size. The optional daily limit is worth buying at 25K and 50K, where it is most of the account's room. It rewards a single strong session and punishes a slow, patient pass."
+          }
+        ],
+        "limits": "<p>This page will not describe IQ Capital as one product at several prices. Core caps loss per position and has no daily limit; Flex has no per-position cap, a one-day minimum and an optional daily limit; Rapid and Instant are different rule sets again with their own help-centre articles. The numbers on the pricing page and the numbers in the help centre do not always agree, and the help-centre article for the exact product is the one this page follows.</p><p>It will not promise that the challenge rules carry over. The funded account has no fixed target, a 30% best-day rule and, on Core, half the per-position allowance. A pass built on the challenge's 1% cap produces a funded account on which the same trade is a breach, and the resizing is not optional.</p><p>It will not hide the holding rule or the intraday-only restriction. At least half of trades and profit must come from positions held longer than 15 seconds, and futures positions are closed at 4:45pm ET with no overnight or weekend holding. Both are account rules rather than preferences, and both exclude otherwise profitable styles.</p><p>Finally, it will not quote a discounted price as the cost. IQ Capital runs continuous promotions, and the list price is the only number that does not change week to week. The figures here are list prices or the firm's own card values read on 6 December 2026.</p>",
+        "history": "<p>IQ Capital is owned and operated by Beyond IQ Capital Ltd, a Saint Lucia company, with Payora Group Limited in Cyprus as its paying agent. It sells futures, CFD and crypto challenges and describes all trading as simulated. The firm is registered for 2026 and has grown quickly on very low promotional pricing and a 90% split, and its marketing leans on payout proof and speed rather than on rule simplicity.</p><p>The product line has changed repeatedly. Core was rebuilt around a Max Position Loss and a separate Core-DLL variant was added for traders who want a daily limit. The duration rule changed on 22 October 2026 from a 30-day window with a $19 extension to an unlimited challenge with an eight-day inactivity rule, and the 100K drawdown was reduced from $6,000 to $5,000 for accounts bought after that date. Flex and Rapid were added as faster alternatives, and the pricing page's default tab shows Flex rather than the plan the brand is known for.</p><p>That version history is the most important thing to know when reading about the firm. A review from before late October 2026 describes a 30-day challenge with a different drawdown at 100K, and a review that quotes the pricing page may be reading the Flex tab while believing it is Core. The help-centre article for the exact product, with its purchase-date footnotes, is the only reliable source.</p>",
+        "instruments": "<p>IQ Capital's futures products trade CME contracts: NQ, MNQ, ES, MES, YM, MYM, RTY, M2K, CL, MCL, GC, MGC and the rest of the mini and micro complex. Platforms include Tradovate, NinjaTrader, TradingView, Quantower and ATAS, and the platform choice does not change the rules, which are enforced on the firm's dashboard.</p><p>The per-position cap is the number that connects the instrument to the account. On a 100K Core with a $1,000 cap, one NQ contract is $20 a point and the cap is 50 points, two contracts are $40 a point and the cap is 25, five contracts are $100 a point and the cap is 10, and ten contracts are $200 a point and the cap is 5. The same account supports a 50-point stop on one contract and a five-point stop on ten, and a strategy built for one is not transferable to the other without resizing.</p><p>The intraday-only rule interacts with the instrument list as well. Positions are closed at 4:45pm ET, so the account cannot hold the overnight session on any contract, and the EOD trailing drawdown is marked from a flat book. That removes gap risk from the account and removes the strategy that depends on it, which matters for anyone arriving from a CFD firm where overnight holding is the norm.</p>",
+        "why": "<p>We wrote this page because IQ Capital's Core plan is genuinely unusual and badly documented. A per-position loss cap instead of a daily limit changes how a pass has to be built, and the funded account halves that cap while removing the target entirely. A trader who reads only the pricing card sees a 6% target and a 3% or 6% drawdown and misses the rule that actually closes accounts.</p><p>The service on this site is a completion of the challenge to its target under the firm's rules for a flat $220 at any size, with retries covered. IQ Capital suits that because the pass conditions are arithmetic, but the per-position rule and the eight-day inactivity clock have to be respected as strictly as the drawdown, and the funded resizing is part of the handover rather than an afterthought.</p><p>If a limit or a version changes, the firm's help centre wins. The rules were revised in late October 2026 and the purchase date decides which set applies, so we re-read the exact article before an order rather than relying on this snapshot.</p>"
+      },
+      "faq": [
+        {
+          "q": "What is IQ Capital's Core challenge?",
+          "a": "A futures challenge with no daily loss limit, where a single position may not lose more than 1% in the challenge or 0.5% once funded. Two soft breaches close the offending position and the account survives; the third is a hard breach that closes the account. The 50K asks $3,000 against a $3,000 drawdown and the 100K asks $6,000 against $5,000."
+        },
+        {
+          "q": "Does IQ Capital have a daily loss limit?",
+          "a": "Not on Core or on Flex by default. Flex offers an optional daily limit at checkout for $30, with limits of $650 at 25K, $1,300 at 50K and $1,800 at 100K. Core uses a per-position cap instead. A separate Core-DLL variant exists with a daily limit."
+        },
+        {
+          "q": "How does the IQ Capital per-position loss cap work?",
+          "a": "A position that loses more than 1% of the account in the challenge (0.5% once funded) is closed automatically as a soft breach. Two soft breaches are tolerated and the third closes the account. On a $100,000 account the cap is $1,000 in the challenge and $500 when funded."
+        },
+        {
+          "q": "What are the IQ Capital profit targets and drawdowns?",
+          "a": "Core: $3,000 on 50K with a $3,000 drawdown, and $6,000 on 100K with a $5,000 drawdown. Flex: $1,500/$3,000/$6,000 at 25K/50K/100K against $1,000/$2,000/$3,000. Both use an end-of-day trailing drawdown."
+        },
+        {
+          "q": "How long does an IQ Capital challenge last?",
+          "a": "Accounts bought after 22 October 2026 have no fixed duration and require at least one trade every eight calendar days. Accounts bought before that date had a 30-day duration, a $19 extension fee, and a $6,000 drawdown on the 100K rather than $5,000."
+        },
+        {
+          "q": "What is the IQ Capital profit split and payout cycle?",
+          "a": "90/10 on Core, with requests every 10 days after 10 active trading days, up to 50% of profit per request and capped by account size. A 30% best-day consistency rule applies on the funded account, and the funded stage has no fixed profit target."
+        },
+        {
+          "q": "Can I hold futures positions overnight at IQ Capital?",
+          "a": "No. Futures accounts are intraday only and positions are closed automatically at 4:45pm ET. Overnight and weekend holding is prohibited, and the EOD trailing drawdown is marked from a flat book."
+        },
+        {
+          "q": "What is the IQ Capital 15-second rule?",
+          "a": "At least half of trades and half of profit must come from positions held longer than 15 seconds, or a payout can be refused. It applies at the payout stage and rules out very fast scalping even when the account is profitable."
+        },
+        {
+          "q": "Which platforms does IQ Capital support for futures?",
+          "a": "Tradovate, NinjaTrader, TradingView, Quantower and ATAS. The platform does not change the rules, which are enforced on the firm's dashboard, and the account is the same whichever connection is chosen."
+        },
+        {
+          "q": "Is the $220 pass available on IQ Capital Core and Flex?",
+          "a": "Yes, on both documented futures challenges at any size. We confirm the plan, size, target, drawdown and per-position cap in writing before starting, because Core and Flex are different rule sets and the firm's rules changed in late October 2026."
+        }
+      ]
     }
   ]
 }
