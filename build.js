@@ -489,8 +489,11 @@ function dollarTable(firm) {
 function ladderSvg(firm) {
   const p = headline(firm);
   const size = firm.headlineSize;
-  const S = 17;
   const baseY = 175;
+  // Scale to the program's largest percentage so a 12% floor still fits the canvas;
+  // 17px per point is the ceiling, not a fixed rate.
+  const span = Math.max(p.max, p.target1 || 0, p.daily || 0, 1);
+  const S = Math.min(17, (baseY - 40) / span);
   const yOf = (pct) => Math.round(baseY - pct * S);
 
   const lines = [];
@@ -525,7 +528,7 @@ function ladderSvg(firm) {
 
   return `<figure class="figure">
       <div class="figure-head">
-        <p class="figure-kicker">Figure 1 ${DASH} ${esc(p.name)} at ${usd(size)}</p>
+        <p class="figure-kicker">Figure 2 ${DASH} ${esc(p.name)} at ${usd(size)}</p>
         <p>Every line the rulebook turns on, drawn to one scale. The shaded band is what a single session is allowed to take. Touching the bottom line ends the account, whatever the balance was the day before.</p>
       </div>
       <svg class="fig-svg" viewBox="0 0 700 320" role="img" aria-label="Drawdown ladder for ${esc(
@@ -567,7 +570,7 @@ function equitySvg(firm) {
 
   return `<figure class="figure">
       <div class="figure-head">
-        <p class="figure-kicker">Figure 2 ${DASH} one target, two habits</p>
+        <p class="figure-kicker">Figure 5 ${DASH} one target, two habits</p>
         <p>Illustration, not a track record. The upper path risks small and accepts losing days; the lower one oversizes the first three decisions and never reaches the fourth.</p>
       </div>
       <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Two illustrative ${esc(firm.short)} equity paths: one reaching the profit target, one breaching the daily loss line">
@@ -591,6 +594,271 @@ function equitySvg(firm) {
         <text x="${xOf(breach.length - 1) - 6}" y="${yOf(-(daily + 0.4)) + 20}" text-anchor="end" class="fig-label">breach, day 5</text>
       </svg>
       <figcaption class="figure-note">Sessions run left to right. The same market, the same entries, one difference in position size.</figcaption>
+    </figure>`;
+}
+
+// Four further artifacts, each computed from the same program records the tables use.
+// They are illustrations of arithmetic, not forecasts, and every caption says so.
+const shortUsd = (n) =>
+  n >= 1000 ? '$' + (Math.round(n / 100) / 10).toLocaleString('en-US') + 'k' : usd(n);
+
+// Programs ask for a target and allow a loss budget. Drawn to one scale, the two bars
+// show whether a program's target is shorter or longer than the room it gives to lose.
+function programBarsSvg(firm) {
+  const all = firm.programs.filter((p) => p.target1 != null);
+  const progs = all.slice(0, 6);
+  const maxScale = Math.max(1, ...progs.map((p) => Math.max(p.target1, p.max))) + 1;
+  const W = 700;
+  const left = 205;
+  const right = 615;
+  const rowH = 54;
+  const top = 46;
+  const H = top + progs.length * rowH + 8;
+  const scale = (right - left) / maxScale;
+  const rows = progs
+    .map((p, i) => {
+      const y = top + i * rowH;
+      const tw = p.target1 * scale;
+      const mw = p.max * scale;
+      return (
+        `<text x="${left - 12}" y="${y + 14}" text-anchor="end" class="fig-label">${esc(p.name)}</text>` +
+        `<rect x="${left}" y="${y}" width="${tw}" height="13" rx="2" fill="#16624a"/>` +
+        `<text x="${left + tw + 7}" y="${y + 11}" class="fig-value">${p.target1}% target</text>` +
+        `<rect x="${left}" y="${y + 18}" width="${mw}" height="13" rx="2" fill="#9c2b2b" opacity="0.85"/>` +
+        `<text x="${left + mw + 7}" y="${y + 29}" class="fig-value">${p.max}% max loss</text>`
+      );
+    })
+    .join('\n        ');
+  const note =
+    all.length > 6 ? ' The six largest lines are drawn; the table above lists every program.' : '';
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 1 ${DASH} what each ${esc(firm.short)} program asks against what it allows</p>
+        <p>Phase-one target and maximum loss drawn to one scale. The longer the green bar relative to the red one beneath it, the less room the program leaves for the losing weeks every evaluation contains.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart comparing profit targets with maximum loss for ${esc(
+    firm.short
+  )} programs">
+        <line x1="${left}" y1="${top - 8}" x2="${left}" y2="${H - 12}" stroke="#c9c2b6" stroke-width="1.4"/>
+        ${rows}
+      </svg>
+      <figcaption class="figure-note">Percentages of the starting balance. A program whose target bar is longer than its loss bar is asking for more than it will ever let the account give back, so the pass has to be built without ever being down by the difference.${note}</figcaption>
+    </figure>`;
+}
+
+// The same limits, read down the sizes the firm actually sells. Percentages do not change
+// with size, so the lines are straight, but the dollars involved do not look straight to
+// anyone deciding which account they can afford to lose.
+function sizeScaleSvg(firm) {
+  const p = headline(firm);
+  const sizes = (p.sizes || firm.sizes).slice(0, 8);
+  const series = [
+    { label: 'Profit target', colour: '#16624a', pct: p.target1 },
+    { label: 'Daily loss', colour: '#a8621a', pct: p.daily },
+    { label: 'Maximum loss', colour: '#9c2b2b', pct: p.max }
+  ].filter((s) => s.pct != null);
+  const yMax = Math.max(
+    ...sizes.map((z) => Math.max(...series.map((s) => (z * s.pct) / 100)))
+  );
+  const X0 = 88;
+  const X1 = 640;
+  const Y0 = 268;
+  const Y1 = 62;
+  const xOf = (i) =>
+    sizes.length === 1 ? Math.round((X0 + X1) / 2) : Math.round(X0 + (i * (X1 - X0)) / (sizes.length - 1));
+  const yOf = (v) => Math.round(Y0 - (v / yMax) * (Y0 - Y1));
+  const grid = [0, 0.25, 0.5, 0.75, 1]
+    .map((f) => {
+      const y = yOf(yMax * f);
+      return (
+        `<line x1="${X0}" x2="${X1}" y1="${y}" y2="${y}" stroke="#e4ddd1" stroke-width="1"/>` +
+        `<text x="${X0 - 10}" y="${y + 4}" text-anchor="end" class="fig-label">${shortUsd(
+          yMax * f
+        )}</text>`
+      );
+    })
+    .join('\n        ');
+  const paths = series
+    .map((s) => {
+      const pts = sizes.map((z, i) => xOf(i) + ',' + yOf((z * s.pct) / 100)).join(' ');
+      const dots = sizes
+        .map(
+          (z, i) =>
+            `<circle cx="${xOf(i)}" cy="${yOf(
+              (z * s.pct) / 100
+            )}" r="3.2" fill="${s.colour}"/>`
+        )
+        .join('');
+      const last = sizes.length - 1;
+      return (
+        `<polyline points="${pts}" fill="none" stroke="${s.colour}" stroke-width="2.4" stroke-linejoin="round"/>` +
+        dots +
+        `<text x="${xOf(last) + 10}" y="${yOf(
+          (sizes[last] * s.pct) / 100
+        ) + 4}" class="fig-label">${usd((sizes[last] * s.pct) / 100)}</text>`
+      );
+    })
+    .join('\n        ');
+  const legend = series
+    .map(
+      (s, i) =>
+        `<circle cx="${92 + i * 190}" cy="34" r="5" fill="${s.colour}"/>` +
+        `<text x="${102 + i * 190}" y="38" class="fig-label">${esc(s.label)} ${s.pct}%</text>`
+    )
+    .join('\n        ');
+  const sizeLabels = sizes
+    .map(
+      (z, i) =>
+        `<text x="${xOf(i)}" y="${Y0 + 22}" text-anchor="middle" class="fig-label">${shortUsd(
+          z
+        )}</text>`
+    )
+    .join('\n        ');
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 3 ${DASH} the same percentages across ${esc(
+    firm.short
+  )}'s account sizes</p>
+        <p>The rulebook does not change with the size of the account; the money does. Read the gap between the green and red lines at the size you are considering, not at the smallest one the firm advertises.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Line chart of ${esc(
+        p.name
+      )} target, daily loss and maximum loss in dollars across published account sizes">
+        ${legend}
+        ${grid}
+        ${paths}
+        ${sizeLabels}
+      </svg>
+      <figcaption class="figure-note">Dollars at each published size for ${esc(
+        p.name
+      )}, converted from the percentages above. The largest account on the page also carries the largest single-day number, which is why the fee is flat and the loss is not.</figcaption>
+    </figure>`;
+}
+
+// Static and trailing floors over the same run of profits. The point is the moment the
+// trailing floor catches up and stops: a trader who does not notice it behaves as though
+// the room is still growing when it has already frozen.
+function floorSvg(firm) {
+  const p = headline(firm);
+  const m = p.max;
+  const equity = [0, 1.2, 0.4, 2.1, 3.0, 2.4, 4.2, 5.0, 4.1, 5.8, 6.6, 7.4];
+  let peak = 0;
+  const trail = equity.map((v) => {
+    peak = Math.max(peak, v);
+    return Math.min(peak - m, 0);
+  });
+  const yMax = Math.max(8, m + 4);
+  const X0 = 78;
+  const X1 = 640;
+  const Y0 = 250;
+  const Y1 = 62;
+  const xOf = (i) => Math.round(X0 + (i * (X1 - X0)) / (equity.length - 1));
+  const yOf = (v) => Math.round(Y0 - (v / yMax) * (Y0 - Y1));
+  const eqPts = equity.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
+  const trPts = trail.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
+  const trailing = /trailing/i.test(p.maxType);
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 4 ${DASH} the floor under a ${esc(p.name)} account</p>
+        <p>The green path is an illustrative run of profits. The red line is a static floor at ${m}% below the start. The amber line is what the same floor does when it trails the peak instead.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Static and trailing ${m} percent drawdown floors under an illustrative ${esc(
+        firm.short
+      )} equity curve">
+        <line x1="${X0}" x2="${X1}" y1="${yOf(0)}" y2="${yOf(
+    0
+  )}" stroke="#c9c2b6" stroke-width="1.4"/>
+        <text x="${X0 - 8}" y="${yOf(0) + 4}" text-anchor="end" class="fig-label">start</text>
+        <line x1="${X0}" x2="${X1}" y1="${yOf(-m)}" y2="${yOf(
+    -m
+  )}" stroke="#9c2b2b" stroke-width="2.2"/>
+        <text x="${X0 - 8}" y="${yOf(-m) + 4}" text-anchor="end" class="fig-label">static ${DASH}${m}%</text>
+        <polyline points="${trPts}" fill="none" stroke="#a8621a" stroke-width="2.2" stroke-dasharray="7 4"/>
+        <polyline points="${eqPts}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
+        <text x="${X1}" y="${yOf(trail[trail.length - 1]) - 10}" text-anchor="end" class="fig-label">trailing floor, locked</text>
+      </svg>
+      <figcaption class="figure-note">${esc(firm.name)} documents ${esc(
+    p.name
+  )} as ${esc(p.maxType)}. ${trailing ? 'Once the trailing floor reaches the starting balance it stops moving, so the second half of the evaluation is played against a fixed line even though the first half was not.' : 'A static floor never follows profit upward, so the room shown at the start is the room that exists at the end.'} The paths are illustrative; the floor arithmetic is not.</figcaption>
+    </figure>`;
+}
+
+// How many consecutive losers each risk level can absorb. The same numbers as the risk
+// table, drawn so the difference between the daily line and the account's end is visible.
+function streakSvg(firm) {
+  const p = headline(firm);
+  const risks = [0.25, 0.5, 1, 1.5];
+  const daily = p.daily;
+  const toDaily = risks.map((r) => (daily == null ? null : Math.ceil(daily / r)));
+  const toMax = risks.map((r) => Math.ceil(p.max / r));
+  const values = toMax.concat(toDaily.filter((v) => v != null));
+  const yMax = Math.max(1, ...values);
+  const W = 700;
+  const H = 320;
+  const X0 = 88;
+  const X1 = 636;
+  const Y0 = 266;
+  const Y1 = 62;
+  const group = (X1 - X0) / risks.length;
+  const barW = 26;
+  const yOf = (v) => Math.round(Y0 - (v / yMax) * (Y0 - Y1));
+  const grid = [0, 0.5, 1]
+    .map((f) => {
+      const y = yOf(yMax * f);
+      return (
+        `<line x1="${X0}" x2="${X1}" y1="${y}" y2="${y}" stroke="#e4ddd1" stroke-width="1"/>` +
+        `<text x="${X0 - 10}" y="${y + 4}" text-anchor="end" class="fig-label">${Math.round(
+          yMax * f
+        )}</text>`
+      );
+    })
+    .join('\n        ');
+  const bars = risks
+    .map((r, i) => {
+      const cx = X0 + group * i + group / 2;
+      const md = toDaily[i];
+      const mm = toMax[i];
+      const maxBar =
+        `<rect x="${cx + 4}" y="${yOf(mm)}" width="${barW}" height="${Y0 - yOf(
+          mm
+        )}" rx="2" fill="#9c2b2b" opacity="0.85"/>` +
+        `<text x="${cx + 4 + barW / 2}" y="${yOf(mm) - 6}" text-anchor="middle" class="fig-value">${mm}</text>`;
+      const dayBar =
+        md == null
+          ? ''
+          : `<rect x="${cx - barW - 4}" y="${yOf(md)}" width="${barW}" height="${Y0 - yOf(
+              md
+            )}" rx="2" fill="#a8621a"/>` +
+            `<text x="${cx - 4 - barW / 2}" y="${yOf(md) - 6}" text-anchor="middle" class="fig-value">${md}</text>`;
+      return (
+        maxBar +
+        dayBar +
+        `<text x="${cx}" y="${Y0 + 22}" text-anchor="middle" class="fig-label">${r}% risk</text>`
+      );
+    })
+    .join('\n        ');
+  const legend =
+    (daily == null ? '' : `<rect x="92" y="30" width="12" height="12" rx="2" fill="#a8621a"/><text x="110" y="41" class="fig-label">losses to the daily line</text>`) +
+    `<rect x="${daily == null ? 92 : 300}" y="30" width="12" height="12" rx="2" fill="#9c2b2b"/><text x="${
+      daily == null ? 110 : 318
+    }" y="41" class="fig-label">losses to the maximum loss</text>`;
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 6 ${DASH} consecutive losers at four position sizes</p>
+        <p>Each bar is the number of losses in a row, at the stated risk per position, that reaches the relevant line. It is a worst-case ordering, not a forecast: losses do not arrive one after another neatly.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of consecutive losing trades needed to reach the daily and maximum loss limits at four risk levels on ${esc(
+        firm.short
+      )}">
+        ${legend}
+        ${grid}
+        ${bars}
+      </svg>
+      <figcaption class="figure-note">Read from the same ${esc(
+        p.name
+      )} limits as the table above: ${p.max}% maximum${daily == null ? '' : ` and ${daily}% daily`}. At 1% risk a run of ${Math.ceil(
+    p.max / 1
+  )} losses ends the account; at 0.25% the same run is four times as long. Position size, not the market, decides which number is reachable.</figcaption>
     </figure>`;
 }
 
@@ -838,6 +1106,7 @@ function firmPage(firm, firms) {
     <h2>1. What ${esc(firm.name)} actually sells</h2>
     ${c.programs}
     ${programMatrix(firm)}
+    ${programBarsSvg(firm)}
     ${c.more || ''}
     <p class="figure-note">Read from ${esc(firm.name)}'s own program and rule pages on 6 December 2026. Targets and loss limits are percentages of the account balance.</p>
   </div>
@@ -849,6 +1118,7 @@ function firmPage(firm, firms) {
     ${ladderSvg(firm)}
     ${c.dollars}
     ${dollarTable(firm)}
+    ${sizeScaleSvg(firm)}
     <p class="figure-note">The daily and maximum figures are independent: the daily line resets, the maximum does not.</p>
   </div>
 </section>
@@ -865,6 +1135,7 @@ function firmPage(firm, firms) {
   <div class="wrap">
     <h2>4. The four ${esc(firm.short)} rules that get misread</h2>
     ${c.rules}
+    ${floorSvg(firm)}
   </div>
 </section>
 
@@ -897,6 +1168,7 @@ function firmPage(firm, firms) {
     <h2>8. The sizing arithmetic on a ${esc(firm.short)} account</h2>
     ${c.sizing}
     ${riskTable(firm)}
+    ${streakSvg(firm)}
     <p class="figure-note">Winners needed assumes a fixed ${
       firm.assumedRR || 1.5
     }R target per position and does not compound. Consecutive losses are a worst-case ordering, not a probability.</p>
