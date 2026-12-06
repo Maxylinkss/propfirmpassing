@@ -545,9 +545,7 @@ function ladderSvg(firm) {
           .join('\n        ')}
         <line x1="215" y1="26" x2="215" y2="292" stroke="#c9c2b6" stroke-width="1.5"/>
       </svg>
-      <figcaption class="figure-note">Percentages converted at the account size shown, rounded to the dollar. On this program the daily line keeps ${
-        p.daily != null ? p.daily : p.max
-      }% between the trader and the end of the account.</figcaption>
+      <figcaption class="figure-note">Percentages converted at the account size shown, rounded to the dollar. ${p.daily != null ? `One session can consume ${Math.round((p.daily / p.max) * 100)}% of the account's entire loss budget on this program: ${p.daily}% against a ${p.max}% maximum.` : `This program has no daily line. The only limit is the ${p.max}% maximum, and one bad session can take all of it.`}</figcaption>
     </figure>`;
 }
 
@@ -582,16 +580,14 @@ function equitySvg(firm) {
   )}" stroke="#a8621a" stroke-width="1.5" stroke-dasharray="6 5"/>
         <text x="70" y="${yOf(target) - 8}" class="fig-label">target ${target}%</text>
         <text x="70" y="${yOf(0) - 8}" class="fig-label">start</text>
-        <text x="70" y="${yOf(-daily) + 18}" class="fig-label">daily line ${
-    daily * -1
-  }%</text>
+        <text x="70" y="${yOf(-daily) + 18}" class="fig-label">daily line ${daily}%</text>
         <polyline points="${toPoints(
           pass
         )}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
         <polyline points="${toPoints(
           breach
         )}" fill="none" stroke="#9c2b2b" stroke-width="2.6" stroke-linejoin="round"/>
-        <text x="${xOf(pass.length - 1) + 8}" y="${yOf(target) + 4}" class="fig-label">+${target}%, day 14</text>
+        <text x="${xOf(pass.length - 1) + 8}" y="${yOf(target) - 10}" class="fig-label">+${target}%, day 14</text>
         <text x="${xOf(breach.length - 1) - 6}" y="${yOf(-(daily + 0.4)) + 20}" text-anchor="end" class="fig-label">breach, day 5</text>
       </svg>
       <figcaption class="figure-note">Sessions run left to right. The same market, the same entries, one difference in position size.</figcaption>
