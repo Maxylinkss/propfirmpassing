@@ -39,11 +39,11 @@ const SITE = {
   title: 'Prop Firm Passing Service: Flat $220, Any Firm, Any Size',
   description:
     'Prop firm passing service: your evaluation traded to target for a flat $220 at any account size. Free 7-day demo test, retries covered, firm rules checked first.',
-  lastReviewed: '2026-10-28',
+  lastReviewed: '2026-12-05',
   // Date the document itself last changed, which is not the date the figures were
   // read: a structural edit should refresh the sitemap entry without claiming the
   // prices were re-checked. Used only for sitemap lastmod.
-  updated: '2026-11-10',
+  updated: '2026-12-06',
   // The one outbound link to the sibling site. It lives here rather than in
   // content/index.html because every layout() page carries the same footer, so the
   // homepage and 404.html cannot drift apart.
@@ -95,7 +95,22 @@ const VPS = {
 // is gone, and Bing still lists one of its posts. Matching the whole prefix means an old
 // post address that no list here remembers still lands on the page that replaced it
 // instead of a 404.
-const REDIRECTS = ['prices.html', 'rules.html', 'methodology.html', 'blog/*'];
+const REDIRECTS = [
+  'prices.html',
+  'rules.html',
+  'methodology.html',
+  'blog/*',
+  // Pages that existed in the earlier build and were dropped without a redirect.
+  // Bing still lists them, so each one 404ed on a crawled, indexed address until
+  // this list covered it. The splat form matters: Bing knows /about/ and /about.html
+  // as separate URLs, and a rule for only the .html one leaves the trailing-slash
+  // form a 404 on a crawled address.
+  'about*',
+  'privacy*',
+  'disclaimer*',
+  'videos*',
+  'propfirmpeak*'
+];
 
 // ---------------------------------------------------------------- data loading
 
@@ -209,7 +224,19 @@ function schema(snapshot, faq) {
   };
 }
 
-function layout({ title, desc, body, canonical, robots = 'index, follow', schemaData }) {
+function layout({
+  title,
+  desc,
+  body,
+  canonical,
+  robots = 'index, follow',
+  schemaData,
+  // Sub-pages sit one level down from the homepage, so their header and footer links
+  // have to resolve from /firm/ rather than /firm/#order. linkBase prefixes every
+  // in-page anchor; navItems replaces the homepage section list.
+  linkBase = '',
+  navItems
+}) {
   const tgBtn = (label, cls = 'btn btn-tg') =>
     `<a class="${cls}" href="${TELEGRAM.url}" target="_blank" rel="noopener">${TG_ICON}<span>${esc(
       label
@@ -245,14 +272,20 @@ ${schemaData ? `<script type="application/ld+json">\n${JSON.stringify(schemaData
       )}</span></span>
     </a>
     <nav class="site-nav" aria-label="Sections">
-      <a class="nav-order" href="#order">Order — $220</a>
-      <a href="#demo">Demo test</a>
-      <a href="#cost">Prices</a>
-      <a href="#firms">Firm terms</a>
-      <a href="#rules">Rules</a>
-      <a href="#verify">Checks</a>
-      <a href="#proof">Evidence</a>
-      <a href="#faq">FAQ</a>
+      ${(
+        navItems || [
+          { href: linkBase + '#order', label: 'Order — $220', cls: 'nav-order' },
+          { href: linkBase + '#demo', label: 'Demo test' },
+          { href: linkBase + '#cost', label: 'Prices' },
+          { href: linkBase + '#firms', label: 'Firm terms' },
+          { href: linkBase + '#rules', label: 'Rules' },
+          { href: linkBase + '#verify', label: 'Checks' },
+          { href: linkBase + '#proof', label: 'Evidence' },
+          { href: linkBase + '#faq', label: 'FAQ' }
+        ]
+      )
+        .map((i) => `<a${i.cls ? ` class="${i.cls}"` : ''} href="${esc(i.href)}">${esc(i.label)}</a>`)
+        .join('\n      ')}
       ${tgBtn('Order', 'btn btn-tg btn-sm')}
     </nav>
   </div>
@@ -277,7 +310,9 @@ ${body}
   </div>
   <div class="wrap">
     <p class="meta">Figures in the tables were read from each provider's own pricing page or each firm's own documentation on the dates shown, and they change without notice — confirm against the source before acting on them. Nothing here is financial advice, and nothing here is a promise about a funded payout, which is governed by rules the evaluation does not test.</p>
-    <p class="meta">Page last reviewed ${esc(SITE.lastReviewed)} · <a href="#demo">How the seven-day demo and the pass work</a></p>
+    <p class="meta">Page last reviewed ${esc(SITE.lastReviewed)} · <a href="${esc(
+      linkBase
+    )}#demo">How the seven-day demo and the pass work</a></p>
   </div>
 </footer>
 <a class="tg-float" href="${TELEGRAM.url}" target="_blank" rel="noopener" aria-label="Message us on Telegram ${esc(
@@ -382,6 +417,497 @@ function page404() {
   });
 }
 
+// ------------------------------------------------------------------ firm pages
+
+// One page per firm, generated from data/firms.json. Everything firm-specific lives in
+// the data file; every figure in the artifacts is computed from those numbers, so a
+// table cannot drift away from the paragraph that describes it.
+const FIRMS_FILE = path.join(DATA_DIR, 'firms.json');
+const loadFirms = () => JSON.parse(fs.readFileSync(FIRMS_FILE, 'utf8'));
+
+const usd = (n) => '$' + Math.round(Number(n)).toLocaleString('en-US');
+const pctDollars = (size, pct) => (pct == null ? null : (size * pct) / 100);
+const DASH = '\u2014';
+const MIDDOT = ' \u00b7 ';
+
+const headline = (firm) => firm.programs.find((p) => p.name === firm.headlineProgram) || firm.programs[0];
+
+function programMatrix(firm) {
+  const rows = firm.programs.map((p) => ({
+    cells: [
+      p.name,
+      p.market,
+      p.target1 == null ? 'No evaluation' : p.target1 + '%',
+      p.target2 == null ? DASH : p.target2 + '%',
+      p.daily == null ? 'None' : p.daily + '%',
+      p.max + '% ' + p.maxType,
+      p.split
+    ]
+  }));
+  return table({
+    columns: [
+      'Program',
+      'Market',
+      'Phase 1 target',
+      'Phase 2 target',
+      'Daily loss',
+      'Maximum loss',
+      'Profit split'
+    ],
+    rows
+  });
+}
+
+function dollarTable(firm) {
+  const rows = [];
+  for (const p of firm.programs) {
+    for (const size of firm.sizes) {
+      rows.push({
+        cells: [
+          p.name + MIDDOT + usd(size),
+          p.target1 == null ? DASH : usd(pctDollars(size, p.target1)),
+          p.daily == null ? 'None' : usd(pctDollars(size, p.daily)),
+          usd(pctDollars(size, p.max))
+        ]
+      });
+    }
+  }
+  return table({
+    columns: [
+      'Program and account size',
+      'Target in dollars',
+      'Daily loss in dollars',
+      'Maximum loss in dollars'
+    ],
+    rows
+  });
+}
+
+// The ladder is the page's signature artifact: the four lines the rulebook actually
+// turns on, drawn to one scale so the distance between them is visible rather than
+// described. Scale is 17px per percentage point.
+function ladderSvg(firm) {
+  const p = headline(firm);
+  const size = firm.headlineSize;
+  const S = 17;
+  const baseY = 175;
+  const yOf = (pct) => Math.round(baseY - pct * S);
+
+  const lines = [];
+  if (p.target1 != null) {
+    lines.push({
+      y: yOf(p.target1),
+      colour: '#16624a',
+      label: 'Profit target ' + p.target1 + '%',
+      value: usd(pctDollars(size, p.target1)),
+      dash: ''
+    });
+  }
+  lines.push({ y: baseY, colour: '#24352e', label: 'Starting balance', value: usd(size), dash: '' });
+  if (p.daily != null) {
+    lines.push({
+      y: yOf(-p.daily),
+      colour: '#a8621a',
+      label: 'Daily loss line ' + p.daily + '%',
+      value: usd(pctDollars(size, p.daily)),
+      dash: ' stroke-dasharray="8 5"'
+    });
+  }
+  lines.push({
+    y: yOf(-p.max),
+    colour: '#9c2b2b',
+    label: 'Maximum loss ' + p.max + '%',
+    value: usd(pctDollars(size, p.max)),
+    dash: ''
+  });
+
+  const bandBottom = p.daily != null ? yOf(-p.daily) : yOf(-p.max);
+
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 1 ${DASH} ${esc(p.name)} at ${usd(size)}</p>
+        <p>Every line the rulebook turns on, drawn to one scale. The shaded band is what a single session is allowed to take. Touching the bottom line ends the account, whatever the balance was the day before.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 700 320" role="img" aria-label="Drawdown ladder for ${esc(
+        p.name
+      )} at ${usd(size)}: target, starting balance, daily loss line and maximum loss">
+        <rect x="215" y="${baseY}" width="415" height="${Math.max(
+    0,
+    bandBottom - baseY
+  )}" fill="#f0e9de"/>
+        ${lines
+          .map(
+            (l) =>
+              `<line x1="215" x2="630" y1="${l.y}" y2="${l.y}" stroke="${l.colour}" stroke-width="2.2"${l.dash}/>` +
+              `<text x="205" y="${l.y + 4}" text-anchor="end" class="fig-label">${esc(l.label)}</text>` +
+              `<text x="638" y="${l.y + 4}" class="fig-value">${esc(l.value)}</text>`
+          )
+          .join('\n        ')}
+        <line x1="215" y1="26" x2="215" y2="292" stroke="#c9c2b6" stroke-width="1.5"/>
+      </svg>
+      <figcaption class="figure-note">Percentages converted at the account size shown, rounded to the dollar. On this program the daily line keeps ${
+        p.daily != null ? p.daily : p.max
+      }% between the trader and the end of the account.</figcaption>
+    </figure>`;
+}
+
+// Two paths through the same limits. Illustrative by construction, and labelled as
+// such: the point is the shape of the decision, not a forecast of any account.
+function equitySvg(firm) {
+  const p = headline(firm);
+  const target = p.target1 == null ? 6 : p.target1;
+  const daily = p.daily == null ? p.max : p.daily;
+
+  const pass = [0, 0.4, -0.2, 0.5, 1.1, 0.6, 1.9, 2.4, 1.8, 3.1, 3.8, 4.6, 5.2, target];
+  const breach = [0, -0.5, -1.7, -1.1, -2.8, -(daily + 0.4)];
+
+  const S = 15;
+  const baseY = 215;
+  const xOf = (i) => 70 + i * 40;
+  const yOf = (v) => Math.round(baseY - v * S);
+  const toPoints = (series) => series.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
+
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 2 ${DASH} one target, two habits</p>
+        <p>Illustration, not a track record. The upper path risks small and accepts losing days; the lower one oversizes the first three decisions and never reaches the fourth.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Two illustrative equity paths: one reaching the profit target, one breaching the daily loss line">
+        <line x1="60" y1="${yOf(0)}" x2="640" y2="${yOf(0)}" stroke="#c9c2b6" stroke-width="1.5"/>
+        <line x1="60" y1="${yOf(target)}" x2="640" y2="${yOf(
+    target
+  )}" stroke="#16624a" stroke-width="1.5" stroke-dasharray="6 5"/>
+        <line x1="60" y1="${yOf(-daily)}" x2="640" y2="${yOf(
+    -daily
+  )}" stroke="#a8621a" stroke-width="1.5" stroke-dasharray="6 5"/>
+        <text x="70" y="${yOf(target) - 8}" class="fig-label">target ${target}%</text>
+        <text x="70" y="${yOf(0) - 8}" class="fig-label">start</text>
+        <text x="70" y="${yOf(-daily) + 18}" class="fig-label">daily line ${
+    daily * -1
+  }%</text>
+        <polyline points="${toPoints(
+          pass
+        )}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
+        <polyline points="${toPoints(
+          breach
+        )}" fill="none" stroke="#9c2b2b" stroke-width="2.6" stroke-linejoin="round"/>
+        <text x="${xOf(pass.length - 1) + 8}" y="${yOf(target) + 4}" class="fig-label">+${target}%, day 14</text>
+        <text x="${xOf(breach.length - 1) - 6}" y="${yOf(-(daily + 0.4)) + 20}" text-anchor="end" class="fig-label">breach, day 5</text>
+      </svg>
+      <figcaption class="figure-note">Sessions run left to right. The same market, the same entries, one difference in position size.</figcaption>
+    </figure>`;
+}
+
+function processFlow(firm) {
+  const steps = firm.copy.processSteps
+    .map(
+      (s, i) =>
+        `<div class="flow-item"><span class="flow-num">${String(i + 1).padStart(
+          2,
+          '0'
+        )}</span><p>${esc(s)}</p></div>`
+    )
+    .join('\n        ');
+  return `<div class="flow">\n        ${steps}\n      </div>`;
+}
+
+function riskTable(firm) {
+  const p = headline(firm);
+  const target = p.target1 == null ? 6 : p.target1;
+  const daily = p.daily == null ? p.max : p.daily;
+  const rr = firm.assumedRR || 1.5;
+  const rows = [0.25, 0.5, 0.75, 1, 1.5].map((risk) => {
+    const win = risk * rr;
+    return {
+      cells: [
+        risk.toFixed(2) + '%',
+        win.toFixed(2) + '%',
+        String(Math.ceil(target / win)),
+        p.daily == null ? 'No daily line' : String(Math.ceil(daily / risk)),
+        String(Math.ceil(p.max / risk))
+      ]
+    };
+  });
+  return table({
+    columns: [
+      'Risk per position',
+      'Gain per winner at ' + rr + 'R',
+      'Winners needed for ' + target + '%',
+      'Consecutive losses to breach the daily line',
+      'Consecutive losses to end the account'
+    ],
+    rows
+  });
+}
+
+function fitsCards(firm) {
+  const cards = firm.copy.fits
+    .map(
+      (f) =>
+        `<div class="card"><h3>${esc(f.program)}</h3><p><strong>For:</strong> ${esc(
+          f.profile
+        )}</p><p>${esc(f.why)}</p></div>`
+    )
+    .join('\n        ');
+  return `<div class="card-grid">\n        ${cards}\n      </div>`;
+}
+
+function lostCards(firm) {
+  const cards = firm.copy.lostCards
+    .map((c) => `<div class="card"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`)
+    .join('\n        ');
+  return `<div class="card-grid">\n        ${cards}\n      </div>`;
+}
+
+function firmsIndex(firms, current) {
+  const links = firms
+    .filter((f) => f.slug !== current)
+    .map(
+      (f) =>
+        `<a class="firm-link" href="/${esc(f.slug)}/"><strong>${esc(
+          f.name
+        )}</strong><span>${esc(f.market)}${MIDDOT}up to ${usd(
+          Math.max(...f.sizes)
+        )}</span></a>`
+    )
+    .join('\n        ');
+  if (!links) return '';
+  return `<div class="firm-grid">\n        ${links}\n      </div>`;
+}
+
+function firmSchema(firm) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': SITE.url + '/#organization',
+        name: SITE.name,
+        url: SITE.url + '/',
+        sameAs: [TELEGRAM.url]
+      },
+      {
+        '@type': 'Service',
+        '@id': SITE.url + '/' + firm.slug + '/#service',
+        name: firm.name + ' evaluation passing service',
+        serviceType: 'Prop firm evaluation passing',
+        description:
+          'Completion of a ' +
+          firm.name +
+          ' evaluation to its profit target under the firm\'s own rules, for a flat fee at any account size.',
+        url: SITE.url + '/' + firm.slug + '/',
+        areaServed: 'Worldwide',
+        provider: { '@id': SITE.url + '/#organization' },
+        offers: {
+          '@type': 'Offer',
+          price: '220',
+          priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+          url: TELEGRAM.url
+        }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+          { '@type': 'ListItem', position: 2, name: 'Firms', item: SITE.url + '/#firms' },
+          { '@type': 'ListItem', position: 3, name: firm.name, item: SITE.url + '/' + firm.slug + '/' }
+        ]
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: firm.faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a }
+        }))
+      }
+    ]
+  };
+}
+
+function firmPage(firm, firms) {
+  const p = headline(firm);
+  const size = firm.headlineSize;
+  const c = firm.copy;
+  const tg = `<a class="btn btn-tg" href="${TELEGRAM.url}" target="_blank" rel="noopener">${TG_ICON}<span>Order the ${esc(
+    firm.name
+  )} pass ${DASH} $220</span></a>`;
+
+  const body = `
+<section class="intro">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/#firms">Firms</a> / ${esc(firm.name)}</p>
+    <p class="eyebrow">${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
+    <h1>We pass your ${esc(firm.short)} challenge</h1>
+    <p class="lede">${esc(firm.lede)}</p>
+    <div class="cta-row">${tg}<a class="btn btn-ghost" href="/#demo">How the free demo works</a></div>
+    <p class="micro">Flat $220 at any account size${MIDDOT}retries covered${MIDDOT}rules re-read on the day you order${MIDDOT}your account, your name, your payout.</p>
+  </div>
+</section>
+
+<section class="section" id="programs">
+  <div class="wrap">
+    <h2>1. What ${esc(firm.name)} actually sells</h2>
+    ${c.programs}
+    ${programMatrix(firm)}
+    <p class="figure-note">Read from ${esc(firm.name)}'s own program and rule pages on 6 December 2026. Targets and loss limits are percentages of the account balance.</p>
+  </div>
+</section>
+
+<section class="section alt" id="dollars">
+  <div class="wrap">
+    <h2>2. What those percentages cost in dollars</h2>
+    ${ladderSvg(firm)}
+    ${c.dollars}
+    ${dollarTable(firm)}
+    <p class="figure-note">The daily and maximum figures are independent: the daily line resets, the maximum does not.</p>
+  </div>
+</section>
+
+<section class="section" id="lost">
+  <div class="wrap">
+    <h2>3. Where ${esc(firm.name)} challenges are actually lost</h2>
+    ${c.lost}
+    ${lostCards(firm)}
+  </div>
+</section>
+
+<section class="section alt" id="rules">
+  <div class="wrap">
+    <h2>4. The four rules that get misread</h2>
+    ${c.rules}
+  </div>
+</section>
+
+<section class="section" id="paths">
+  <div class="wrap">
+    <h2>5. Two paths through the same rulebook</h2>
+    ${equitySvg(firm)}
+    ${c.equity}
+  </div>
+</section>
+
+<section class="section alt" id="process">
+  <div class="wrap">
+    <h2>6. The pass, step by step</h2>
+    ${c.process}
+    ${processFlow(firm)}
+  </div>
+</section>
+
+<section class="section" id="worked">
+  <div class="wrap">
+    <h2>7. What the same target costs at three account sizes</h2>
+    ${c.worked}
+  </div>
+</section>
+
+<section class="section alt" id="sizing">
+  <div class="wrap">
+    <h2>8. The sizing arithmetic, worked out</h2>
+    ${c.sizing}
+    ${riskTable(firm)}
+    <p class="figure-note">Winners needed assumes a fixed ${
+      firm.assumedRR || 1.5
+    }R target per position and does not compound. Consecutive losses are a worst-case ordering, not a probability.</p>
+  </div>
+</section>
+
+<section class="section" id="payout">
+  <div class="wrap">
+    <h2>9. Payouts, splits, and the change once you are funded</h2>
+    ${c.payout}
+  </div>
+</section>
+
+<section class="section alt" id="handover">
+  <div class="wrap">
+    <h2>10. What you get back at target</h2>
+    ${c.handover}
+  </div>
+</section>
+
+<section class="section" id="fit">
+  <div class="wrap">
+    <h2>11. Which ${esc(firm.name)} program to buy</h2>
+    ${c.fit}
+    ${fitsCards(firm)}
+  </div>
+</section>
+
+<section class="section alt" id="limits">
+  <div class="wrap">
+    <h2>12. What this page will not do</h2>
+    ${c.limits}
+  </div>
+</section>
+
+<section class="section" id="firm">
+  <div class="wrap">
+    <h2>13. The firm, the platform, the instruments</h2>
+    ${c.history}
+    ${c.instruments}
+    <p class="figure-note">Official source: <a href="${esc(
+      firm.site
+    )}" rel="nofollow noopener" target="_blank">${esc(firm.site)}</a>. We link to it because the rulebook there governs, not this page.</p>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="wrap">
+    <h2>14. Why we wrote this page</h2>
+    ${c.why}
+    <div class="cta-row">${tg}<a class="btn btn-ghost" href="/">The service, the price and the demo</a></div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <h2>15. Questions we get about ${esc(firm.name)}</h2>
+    ${faqBlock({ items: firm.faq })}
+  </div>
+</section>
+
+${
+    firmsIndex(firms, firm.slug)
+      ? `<section class="section" id="others">
+  <div class="wrap">
+    <h2>Other firms we pass</h2>
+    ${firmsIndex(firms, firm.slug)}
+    <p class="figure-note">Each page carries that firm's own rules and arithmetic. The price is the same on all of them.</p>
+  </div>
+</section>`
+      : ''
+  }
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Order the ${esc(firm.name)} pass ${DASH} flat $220, any account size</h2>
+    <p class="lede">Message the Telegram handle with the program and size you are considering. We confirm the current rules before you buy anything.</p>
+    <div class="cta-row">${tg}</div>
+  </div>
+</section>
+`;
+
+  return layout({
+    title: firm.title,
+    desc: firm.description,
+    canonical: SITE.url + '/' + firm.slug + '/',
+    body,
+    linkBase: '/',
+    schemaData: firmSchema(firm),
+    navItems: [
+      { href: '/#firms', label: 'All firms' },
+      { href: '/#cost', label: 'Price' },
+      { href: '/#steps', label: 'How it works' },
+      { href: '/#proof', label: 'Evidence' },
+      { href: '/#faq', label: 'FAQ' },
+      { href: '/', label: 'Order ' + DASH + ' $220', cls: 'nav-order' }
+    ]
+  });
+}
+
 // ---------------------------------------------------------------------- write
 
 function write(file, content) {
@@ -406,6 +932,7 @@ const countWords = (html) =>
 function build() {
   const { snapshot, file } = latestSnapshot();
   const faq = loadFaq();
+  const { firms } = loadFirms();
 
   const tokens = {
     '{{PRICES_CHECKED}}': esc(snapshot.passingServices.checked),
@@ -416,6 +943,8 @@ function build() {
     '{{SNAPSHOT_LABEL}}': esc(snapshot.label),
     '{{FAQ_COUNT}}': String(faq.items.length),
     '{{FAQ}}': faqBlock(faq),
+    '{{FIRM_GRID}}': firmsIndex(firms, null),
+    '{{FIRM_COUNT}}': String(firms.length),
     '{{TELEGRAM_URL}}': TELEGRAM.url,
     '{{TG_ICON}}': TG_ICON
   };
@@ -440,6 +969,12 @@ function build() {
   const written = [];
   written.push(write('index.html', html));
   written.push(write('404.html', page404()));
+
+  // One page per firm, from data/firms.json. The sitemap entry is written in the same
+  // loop, so a firm cannot be published without also being submitted.
+  for (const firm of firms) {
+    written.push(write(firm.slug + '/index.html', firmPage(firm, firms)));
+  }
 
   // Netlify reads _redirects from the publish directory, and the build wipes that
   // directory, so the file is generated here rather than committed. A 301 is the
@@ -480,11 +1015,24 @@ function build() {
   written.push(write('CNAME', SITE.domain + '\n'));
   written.push('robots.txt');
 
+  // Every indexable URL the build produces, from one list, so a new page cannot be
+  // published without also being submitted.
+  const sitemapEntries =
+    `  <url><loc>${SITE.url}/</loc><lastmod>${SITE.updated}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n` +
+    firms
+      .map(
+        (f) =>
+          `  <url><loc>${SITE.url}/${f.slug}/</loc><lastmod>${
+            f.updated || SITE.updated
+          }</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>`
+      )
+      .join('\n');
+
   fs.writeFileSync(
     path.join(OUT, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${SITE.url}/</loc><lastmod>${SITE.updated}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+${sitemapEntries}
 </urlset>
 `
   );
@@ -500,6 +1048,14 @@ function build() {
     `VPS page: /vps/ — ${(fs.statSync(path.join(OUT, 'vps', 'index.html')).size / 1024).toFixed(1)} KB html, ` +
       `${VPS.plans.length} plans from $${VPS.plans[0].price}`
   );
+  for (const firm of firms) {
+    const page = fs.readFileSync(path.join(OUT, firm.slug, 'index.html'), 'utf8');
+    console.log(
+      `Firm page: /${firm.slug}/ — ${countWords(page)} words, ${(
+        fs.statSync(path.join(OUT, firm.slug, 'index.html')).size / 1024
+      ).toFixed(1)} KB`
+    );
+  }
   return { written, html };
 }
 
