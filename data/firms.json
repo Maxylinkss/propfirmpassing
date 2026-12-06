@@ -2412,6 +2412,386 @@
           "a": "The fee is one-time, and the program pages do not describe a refund. At the $5,000 tier the fees were $34 for StartTrader, $44 for SwiftTrader and $49 for ProTrader at the time of reading. Budget the fee as a cost."
         }
       ]
+    },
+    {
+      "slug": "clickfunded",
+      "name": "Clickfunded",
+      "short": "Clickfunded",
+      "display": "Click Funded",
+      "aliases": [
+        "Clickfunded",
+        "Click Funded",
+        "click funded prop firm",
+        "clickfunded prop firm"
+      ],
+      "market": "Forex, indices, stocks, crypto and metals",
+      "marketShort": "CFD",
+      "site": "https://www.clickfunded.com/",
+      "platforms": "TradeLocker, Platform 5 and MetaTrader",
+      "sizes": [
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "1-Step Evaluation",
+      "headlineSize": 100000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Clickfunded Challenge — Flat $220",
+      "description": "Clickfunded's 1-Step asks 6% with a 3% maximum loss that equals its daily limit. We pass the evaluation for a flat $220 at any account size.",
+      "lede": "Clickfunded sells speed: a 6% target, two minimum days, and a 1-Step account whose entire loss budget is the same 3% as its daily line. The pass is quick or it does not happen, and the arithmetic below is why.",
+      "programs": [
+        {
+          "name": "1-Step Evaluation",
+          "market": "CFD",
+          "target1": 6,
+          "target2": null,
+          "daily": 3,
+          "max": 3,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "50% per trade",
+          "split": "80/20, or 100% with the option",
+          "payout": "Every 14 days, 5 qualifying days",
+          "notes": "One phase, a 6% target, and a 3% maximum loss that is identical to the daily limit. Two trading days minimum, and no single trade may produce more than 50% of the target."
+        },
+        {
+          "name": "2-Step Evaluation",
+          "market": "CFD",
+          "target1": 6,
+          "target2": 5,
+          "daily": 3,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "Not stated in the terms for the evaluation",
+          "split": "90/10, or 100% with the option",
+          "payout": "Every 14 days, 5 qualifying days",
+          "notes": "Two phases asking 6% then 5%, with a 3% daily limit and an 8% overall floor. Three days per phase. The Extended Drawdown option adds 2% to the maximum loss during the evaluation only."
+        },
+        {
+          "name": "Instant Funded",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 4,
+          "maxType": "trailing from the highest balance",
+          "minDays": null,
+          "consistency": "None stated for rewards",
+          "split": "90/10",
+          "payout": "Requests between the 1st and 10th of the month",
+          "notes": "No evaluation. A 3% daily limit measured from the highest equity reached that day and a 4% maximum measured from the highest balance ever reached. One Instant account per trader, and a 1% buffer must stay above the starting balance."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Clickfunded is a young firm built around one claim: that an evaluation should take days, not weeks. The 1-Step product asks 6% on two minimum trading days, which is as fast as this industry gets without selling an instant account. The price of that speed is an unusual risk shape, and most of this page is about it.</p><p>The firm sells three routes: a 1-Step evaluation, a 2-Step evaluation and Instant Funded. The rules below are read from Clickfunded's own terms and pricing pages on 6 December 2026. Where the terms and the marketing pages disagree, we say so rather than pick the friendlier number.</p>",
+        "programs": "<p>Start with the 1-Step, because it is the product the firm leads with and the one whose risk arithmetic is least like its competitors. The target is 6% of the initial balance. The daily loss limit is 3%. The maximum total loss is also 3%. That last equality is the whole story: there is no second day of room. A trader who loses 3% on the first session has not used a third of the budget, they have used all of it, and the evaluation is over. Most firms pair a 3% daily line with a 6% or 8% overall floor precisely so a bad day can be survived. Clickfunded's 1-Step does not.</p><p>The 2-Step is a different animal with the same daily number. It asks 6% in phase one and 5% in phase two, against a 3% daily limit and an 8% overall floor, with three minimum trading days in each phase. Eight per cent is a normal budget for a two-phase product, and it makes the 2-Step the more forgiving route even though it takes longer. An optional Extended Drawdown purchase adds 2% to the maximum during the evaluation only, taking the floor to 10%, and it cannot be applied to a funded account.</p><p>Instant Funded has no target at all. It carries a 3% daily limit measured from the highest equity reached during the day, a 4% maximum measured from the highest balance ever reached, and a 1% buffer that must remain above the starting balance before any reward can be requested. The maximum therefore trails: it follows the account upward and never comes back down. Only one Instant account may be active at a time, and the firm's terms say a second account does not become tradable until the first has breached its limits.</p><p>Sizes differ by product. The 1-Step is sold at $25,000, $50,000, $100,000 and $200,000; the 2-Step adds a $300,000 tier; the Instant line uses its own ladder of $45,000, $90,000, $180,000 and $260,000. Maximum allocation across accounts is $400,000, reached by merging eligible funded accounts of the same type and size.</p><p>One more rule shapes the 1-Step specifically: no single trade may produce more than 50% of the profit target during the evaluation. On a $100,000 account that is $3,000, half of the $6,000 target. A trader who catches a clean 3% move in one position has produced half the target in one trade, which is allowed, but the same trade on a 4% move would exceed the cap and the excess would not count. The 2-Step does not carry that restriction; its terms say the trader is free to generate as much profit as desired during the evaluation, with no daily profit limit.</p>",
+        "dollars": "<p>Percentages hide the shape of the 1-Step. On a $100,000 account the target is $6,000 and the maximum loss is $3,000, and the daily line is also $3,000. The account has to earn twice what it is allowed to lose, and it is allowed to lose all of that in a single session. On the $25,000 tier the same figures are a $1,500 target and a $750 maximum, which is one moderately sized losing trade on gold if the position is not sized against the number.</p><p>Compare that with the 2-Step at the same size. The first phase asks $6,000 against an $8,000 floor, and the daily line is $3,000. Here a bad day costs $3,000 of an $8,000 budget, leaving $5,000 and a second phase to trade. The target is the same; the room around it is nearly three times larger. That is why the 2-Step exists and why the cheaper 1-Step is not automatically the better buy.</p><p>The Instant account's dollars move with the balance rather than staying fixed. A 4% maximum on $100,000 is $4,000 below the highest balance ever reached, so a trader who runs the account to $110,000 is defending a floor at $106,000, not $96,000. The daily 3% is measured from the day's high instead, which means a morning spike upward can tighten the afternoon's floor without any trade being closed.</p>",
+        "lost": "<p>Four mistakes account for most failed Clickfunded evaluations, and three of them come from reading the daily number as if it were a fraction of the total budget.</p>",
+        "lostCards": [
+          {
+            "h": "Treating the 1-Step maximum like a two-step floor",
+            "p": "A trader arrives from a firm with a 3% daily and an 8% maximum, loses 2.8% on the first day, and stops for the day expecting to resume tomorrow. On the Clickfunded 1-Step there is no tomorrow: the 3% maximum has been spent to within 0.2%, and the next ordinary losing trade ends the evaluation. The daily line and the overall line are the same number, so the only correct response to a 2.5% day is to stop for the week, not the day."
+          },
+          {
+            "h": "Building the pass on one large trade",
+            "p": "The 50% per-trade cap on the 1-Step is not a suggestion. On a $100,000 account, $3,000 is the most any single trade can contribute to the $6,000 target, and profit beyond that is discarded rather than banked. A trader who risks 2% to make 4% in one position has produced a trade whose excess does not count, while the risk taken to produce it counted in full. The cap quietly penalises exactly the trade selection that fast evaluations encourage."
+          },
+          {
+            "h": "Ignoring the active-day rule once funded",
+            "p": "Every reward cycle requires five active trading days, and a day only counts if it produces at least 0.15% of the initial balance in profit. On a $100,000 account that is $150. A trader who spends a fortnight making 0.1% a day, or who makes the money in two large sessions and then waits, has no qualifying cycle at all. The rule converts a good fortnight into an ineligible one without any loss being suffered."
+          },
+          {
+            "h": "Reading the Instant floor as fixed",
+            "p": "The Instant account's 4% maximum trails the highest balance ever reached, and its 3% daily limit trails the highest equity reached that day. Both reference points move upward and neither moves down. A trader who is $5,000 up on a $100,000 Instant account is defending a floor $4,000 below that peak, which is $1,000 above the starting balance. Giving back the day's gain can breach the daily line before the overall floor is anywhere near."
+          }
+        ],
+        "rules": "<p>Four rules in Clickfunded's terms decide more accounts than any market call.</p><p><strong>The daily limit is a percentage of the initial capital, not of equity.</strong> The terms state it explicitly for the evaluations: 3% of the initial simulated capital, not of the balance at the start of the day and not of equity including open positions. A trader who is 4% up on the week still has a $3,000 daily allowance on a $100,000 account, and profits in the account do not enlarge it. The Instant product is the exception, and it moves the reference point to the highest equity reached during the day.</p><p><strong>There is a separate floating-loss cap.</strong> Beyond the daily and overall limits, open positions may not carry an unrealised loss above 3% of the current balance at any moment. This is a rule about what is open, not about what is closed, and it applies to funded accounts as well. A position held through a news release can breach it without a single trade being closed, which is why the terms describe the breach as occurring through open positions or market fluctuations.</p><p><strong>The profit-per-trade cap differs by product and by stage.</strong> During a 1-Step evaluation, one trade may contribute at most 50% of the target. On a funded account, one trade may produce at most 40% of that account's reward cap: on a $100,000 account with a $4,000 cap, $1,600. Exceeding it is a violation, though the terms allow the first two breaches as warnings. The 2-Step evaluation has no daily profit limit, but its funded accounts carry the same 40% cap.</p><p><strong>The consistency rule sits in the middle of the product.</strong> Clickfunded's pricing page lists a 50% trade consistency requirement on the 1-Step. The Fast Pass option removes both the minimum trading days and that consistency rule, completing the evaluation in a single day, which tells you how much of the product's difficulty the firm itself believes lives in that rule. The 2-Step terms do not state a consistency requirement for the evaluation phases, only a 40% consistency rule for the Pre-Live stage that precedes a live allocation.</p>",
+        "equity": "<p>Two traders, same 6% target, same 3% maximum, same $100,000 account. The first risks 0.5% a trade and accepts that the target will take three weeks. The second risks 2% because the target is only three good trades away. The second trader is not taking more risk for a faster pass; they are taking a risk the maximum cannot survive, because two losses and a third position are the entire budget.</p>",
+        "process": "<p>The pass itself is mechanical once the rulebook is fixed. What matters is the order of operations, because a Clickfunded evaluation can be ended by a rule before it is ended by the market.</p>",
+        "processSteps": [
+          "Confirm the product, the size and the current fee in writing, including whether the activation fee applies and whether the account is 1-Step, 2-Step or Instant.",
+          "Read the loss limits off the terms for that exact product: 3% daily on all three, a 3% overall floor on the 1-Step, 8% on the 2-Step and a 4% trailing maximum on the Instant.",
+          "Set position size from the daily limit rather than the target. On a $100,000 1-Step, 0.25% risk is $250 and twelve consecutive losses reach the 3% line.",
+          "Plan the trading days before the first trade: two for the 1-Step, three per phase for the 2-Step, and enough qualifying days to satisfy the five-day reward cycle later.",
+          "Keep every trade under the profit cap. On the 1-Step, no single trade may contribute more than half the target, so scale out rather than let one position carry the evaluation.",
+          "Stop at the target and stop trading. Clickfunded reviews the account after the target is reached, and trades placed during the review still count against the rules.",
+          "Hand back a clean account: no open positions, no pending orders, and a statement showing the pass before the funded account is issued."
+        ],
+        "worked": "<p>Take the $100,000 1-Step, the size the firm prices at €149.99 with a €199.99 activation fee. The target is $6,000. The maximum loss is $3,000 and the daily limit is $3,000. The evaluation needs two active days, so the fastest legitimate pass is two sessions, and the arithmetic of getting there without touching the floor is narrow.</p><p>At 0.5% risk per position, a loser costs $500 and a winner at 1.5R brings $750. Reaching $6,000 takes eight net winners. The 3% maximum is six losses. An ordinary 45% win rate over a fortnight produces roughly nine winners and eleven losers: the winners bring $6,750, the losers cost $5,500, and the account is $1,250 up after two weeks. That is a fifth of the target, and it has been produced while never being more than $2,500 from the floor. A single additional losing trade at the wrong moment ends it.</p><p>At 1% risk, a loser costs $1,000 and the maximum is three losses. The target takes four net winners. The numbers look like progress until the sequence is priced: two consecutive losses is $2,000, a third ends the account, and three consecutive losses happen in most fortnightly samples at a 45% win rate. The trader has not been unlucky; they have sized a 3% budget as though it were an 8% one.</p><p>Now the same $100,000 on the 2-Step. Phase one asks $6,000 against an $8,000 floor with a $3,000 daily line. At 0.5% risk the target takes eight net winners, and the floor absorbs sixteen losses. At 1% risk it takes four net winners and the floor absorbs eight losses. The daily line is three losses at 1%, which is tight, but a bad day costs $3,000 of an $8,000 budget rather than all of a $3,000 one. Phase two asks a further $5,000 from wherever phase one finished, with the same 8% overall floor measured from the initial balance, so profit banked in phase one is room that phase two cannot lose.</p><p>The instant account is a different calculation because there is no target. A $100,000 Instant with a 4% trailing maximum starts with $4,000 of room. If the account reaches $104,000, the floor reaches $100,000 and the room is still $4,000, but the starting balance is now the line. At $110,000 the floor is $106,000, and a $4,000 give-back from the peak ends it even though the account is still $6,000 in profit. The daily 3% is measured from the day's high, so a $3,000 intraday reversal from a spike is a breach even if the day closes green.</p>",
+        "sizing": "<p>Clickfunded's limits are simple enough to size against directly, which is rare and useful. On the 1-Step, the daily and overall numbers are identical, so the sizing question collapses: any risk level that can produce three losses in a day can end the evaluation in a day. On the 2-Step, the daily line is the binding constraint and the 8% floor is the reserve.</p><p>At 0.25% risk on a $100,000 account, a loss is $250, twelve consecutive losses reach the 3% daily line and twelve reach the 3% maximum on the 1-Step. That is the only risk level at which the two numbers do not diverge. At 0.5%, six losses reach both. At 1%, three. The table below reads the same limits across a normal range of position sizes.</p><p>The Instant product inverts the exercise. Its daily limit trails the day's high and its maximum trails the highest balance, so the correct sizing reference is the distance from the peak, not the distance from the start. A trader who is $8,000 up on a $100,000 Instant has $4,000 of room from a $108,000 peak, and the same 1% risk that was safe at the start is now a third of the remaining budget.</p>",
+        "payout": "<p>Passing is one event; getting paid is a cycle with its own arithmetic. Clickfunded pays on a 14-day cycle, and a reward request can be made once the account is funded, above its initial balance, and has completed five active trading days in the cycle. An active day requires at least 0.15% of the initial balance in profit, so on a $100,000 account a day needs $150 of realised profit to count.</p><p>The withdrawal is capped twice. A trader may request up to 60% of eligible profit, and the request is also limited by a reward cap that depends on account size: $2,000 on a $25,000 account, $3,000 on $50,000, $4,000 on $100,000, $6,000 on $200,000, and $8,000 on $300,000 for the 2-Step line. The instant ladder has its own caps: $3,000 on $45,000, $4,000 on $90,000, $6,000 on $180,000 and $8,000 on $260,000. The terms give a worked example: on a $100,000 account with $7,000 of profit, the maximum request is 60% of the $4,000 cap, or $2,400, and the rest stays on the account as a buffer.</p><p>That buffer is not lost. It remains part of the balance, can absorb drawdown, and can be withdrawn in a later request once the conditions are met again. The effect is that a profitable account pays out in instalments rather than in one transfer, and the speed of the payout depends on how far above the cap the profit has run.</p><p>The split depends on the product. The 1-Step defaults to 80/20, the 2-Step to 90/10, and the Instant to 90/10. A 100% reward option is sold separately and is available on the evaluation products but not on Instant. Requests are processed within one to two business days, the minimum reward is $100 on funded accounts and $500 on Instant, and Instant requests are only accepted between the 1st and 10th of each month. The 2-Step activation fee is refundable once, after the first reward payout on the first evaluation that reaches it; the 1-Step and Instant fees are not.</p>",
+        "handover": "<p>What comes back after a pass is the account itself, with its balance, its open history and its rulebook intact. Clickfunded's funded accounts carry the same loss limits as the evaluation that produced them: 3% daily on all three products, a 3% overall floor on 1-Step funded accounts, 8% on 2-Step funded accounts and 4% trailing on Instant. The 40% profit-per-trade cap applies from the first funded trade.</p><p>The practical handover is therefore a set of constraints rather than a fresh start. A pass on the 1-Step hands back an account with $3,000 of total room on $100,000, which is the same account that was passed, not a looser one. A trader who built the pass on 0.5% risk can keep trading it; a trader who built it on 1% risk will find the funded account ends on the same three-loss sequence that nearly ended the evaluation.</p><p>The account is personal, cannot be shared, and is subject to the firm's monitoring: daily statements, a 24-hour window to report anomalies, and closure for any breach of the loss limits. Merging is available for funded accounts of the same type and size, up to the $400,000 allocation ceiling, but not during an evaluation.</p>",
+        "fit": "<p>The choice between Clickfunded's products is not a choice between difficulty levels. It is a choice between two different risk shapes, and the right one depends on how the trader loses money rather than how they make it.</p>",
+        "fits": [
+          {
+            "program": "1-Step Evaluation",
+            "profile": "A trader who can produce 6% in a short burst and stop",
+            "why": "Two minimum days, a 6% target and no daily-profit restriction beyond the per-trade cap. It rewards a concentrated, high-quality setup and punishes a slow grind, because the 3% maximum leaves no room for a second bad day. Buy it when the edge is selective and the discipline to stop is already proven."
+          },
+          {
+            "program": "2-Step Evaluation",
+            "profile": "A trader who needs room to be wrong",
+            "why": "The 8% floor and the two phases turn a bad day into a setback rather than an ending. The target is the same 6% in phase one plus 5% in phase two, and the daily line is still 3%, so the trade-off is time and a second phase in exchange for a budget that can absorb a normal losing week."
+          },
+          {
+            "program": "Extended Drawdown option",
+            "profile": "A 2-Step buyer who expects one deep excursion",
+            "why": "Adds 2% to the maximum loss during the evaluation, taking the floor to 10% on a $100,000 account. It applies only to the evaluation and not to the funded account, so it buys the pass rather than the payout. Worth it when the strategy has a known worst-case run that the standard floor would clip."
+          },
+          {
+            "program": "Instant Funded",
+            "profile": "A trader with a funded-style record who does not want a test",
+            "why": "No target and no evaluation, but a 4% trailing maximum from the highest balance and a 3% daily limit from the day's high. The account is suited to a trader who already manages a trailing floor and can leave a monthly payout window alone. The 1% buffer and the one-account rule make it a poor fit for anyone who wants to scale quickly."
+          },
+          {
+            "program": "Fast Pass option",
+            "profile": "A 1-Step buyer with a single high-conviction session",
+            "why": "Removes the two-day minimum and the 50% consistency rule, allowing the evaluation to complete in one day. It does not change the 3% maximum or the 50% per-trade cap, so it shortens the calendar without widening the risk. Buy it only when the setup is genuinely one-session."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not promise a payout. A pass ends at the evaluation. The funded account carries its own 3% daily limit, its own overall floor, a 40% profit-per-trade cap, five active days per reward cycle and a reward cap that varies by size, and none of those are tested by the challenge we pass for you.</p><p>It will not present the fee as fixed in dollars. Clickfunded prices in euros: the 1-Step tiers are listed at €49.99, €79.99, €149.99 and €259.99 on the pricing page we read, with a €199.99 activation fee, and the euro amount a card is charged depends on the day and the issuer. The activation fee is refundable only on the 2-Step, only once, and only after the first reward payout clears.</p><p>It will not pretend the rulebook is settled. Clickfunded is a young firm, its terms run to more than a dozen sections, and some figures appear differently in different places: the Instant ladder is written as $45,000/$90,000/$180,000/$260,000 in one clause and $45,000/$95,000 in another, and the 95,000 line looks like a typo we cannot resolve. We quote the figures that appear consistently and flag the ones that do not. Where a number matters to your order, we re-read the terms on the day and tell you if it has moved.</p>",
+        "history": "<p>Clickfunded is one of the newer names in the sector, and its site reads like a product built by people who watched the established firms and picked the parts they thought were slow. The pitch is speed: a 6% target, two minimum days, a Fast Pass that removes even that, and a reward split the firm advertises as up to 100%. The marketing leans on figures such as 2,000 active traders, $500,000 reserved for rewards and a $400,000 maximum allocation, all of which are the firm's own claims rather than audited numbers.</p><p>The pricing is in euros, the support is advertised in 20 languages, and the review page shows a 4.7 out of 5 average, which places the firm's centre of gravity in Europe. The product set is narrow by the standards of the older firms: two evaluations and an instant line, no futures, no multi-phase ladder, no separate swing product. That narrowness is useful for a page like this one, because there are only three rulebooks to read and they are short.</p><p>The firm's own terms are the most detailed document it publishes, and they are where the real product lives. They describe the per-trade profit cap, the floating-loss limit, the five-active-day reward cycle and the reward caps in more detail than the marketing pages do. A trader who reads only the homepage will think the product is a 6% target with a 3% stop; a trader who reads the terms will see that the 3% is both the daily line and the entire budget, which changes the way the account has to be traded.</p><p>For this page the history matters in one respect: a firm this young changes its terms quickly. The Instant ladder is already inconsistent between clauses, and the 1-Step's consistency rule is described as 50% on the pricing page while the terms discuss a Trade Value Score cap in different language. We do not average those documents into a figure that would be true of none of them. We quote the specific page and re-check it before an order.</p>",
+        "instruments": "<p>Clickfunded's evaluation accounts trade CFDs across forex, indices, stocks, crypto and metals. The platforms listed on the site are TradeLocker, Platform 5 and MetaTrader, and the marketing pages show familiar instruments from each class: major and minor currency pairs, the S&P 500, NASDAQ, DAX, CAC and FTSE indices, single stocks such as Apple, Tesla and Nvidia, and crypto including bitcoin, ether, solana and XRP.</p><p>The terms do not publish a leverage figure for the evaluation products. The Instant product is specified at 1:5, which is unusually low for this sector and consistent with a 4% trailing maximum: at 1:5, a 1% adverse move consumes 5% of the margin committed, and the account's room is measured in single-digit percentages. Traders arriving from 1:100 or 1:200 environments should price that difference before buying the instant account.</p><p>News trading is listed as allowed on the 1-Step pricing card, and there is no blanket weekend restriction in the terms we read. The terms reserve the right to treat strategies that rely on pricing errors as prohibited, and the Pre-Live stage applies a 40% consistency rule before any live allocation. The practical reading is that Clickfunded's restrictions sit in the funded and pre-live stages rather than in the evaluation itself, which is the opposite of the pattern at several older firms.</p>",
+        "why": "<p>We wrote this page because Clickfunded's 1-Step is widely described as a fast, cheap evaluation, and the description hides the one number that decides it. A 3% maximum loss that is also the daily limit is not a small version of an 8% floor; it is a different product, and the traders who fail it are usually the ones who treated it as though the daily line were a fraction of the budget.</p><p>The page exists to put the three rulebooks beside each other: the 3% 1-Step, the 8% 2-Step and the 4% trailing Instant. The figures come from Clickfunded's own terms and pricing pages, the dates are stated, and the arithmetic is shown rather than asserted. If the terms change, the page is wrong until it is re-read, which is why we re-read them before every order.</p>"
+      },
+      "faq": [
+        {
+          "q": "Is Clickfunded's 1-Step maximum loss really the same as its daily loss?",
+          "a": "Yes. The terms set the daily limit at 3% of the initial capital and the maximum total loss at 3% of the initial capital. There is no separate overall floor with more room, so a single 3% day ends the evaluation. The 2-Step is different: 3% daily against an 8% overall floor."
+        },
+        {
+          "q": "How many trading days does a Clickfunded pass take?",
+          "a": "The 1-Step requires two active trading days, and the Fast Pass option removes that minimum entirely. The 2-Step requires three active days in each phase. An active day must include at least one executed trade."
+        },
+        {
+          "q": "What is the profit-per-trade cap on Clickfunded?",
+          "a": "During a 1-Step evaluation, no single trade may contribute more than 50% of the target, which is $3,000 on a $100,000 account with a $6,000 target. On funded accounts the cap is 40% of the account's reward cap: $1,600 on a $100,000 account with a $4,000 cap. The 2-Step evaluation has no daily profit limit."
+        },
+        {
+          "q": "How often does Clickfunded pay, and how much can be withdrawn?",
+          "a": "Rewards can be requested every 14 days, subject to five active trading days in the cycle at 0.15% profit or more per day. A request can be up to 60% of eligible profit and is also capped by account size: $4,000 on a $100,000 account, for example. Instant Funded requests are only accepted between the 1st and 10th of the month."
+        },
+        {
+          "q": "What split does Clickfunded pay?",
+          "a": "The 1-Step defaults to 80/20, the 2-Step to 90/10, and the Instant to 90/10. A 100% reward option is sold separately and is available on the evaluation products but not on Instant Funded."
+        },
+        {
+          "q": "Is the Clickfunded activation fee refundable?",
+          "a": "Only on the 2-Step, and only once. The terms say the activation fee is returned after the first reward payout on the first 2-Step evaluation that reaches it. The 1-Step and Instant activation fees are not refundable."
+        },
+        {
+          "q": "What is the Clickfunded Instant Funded drawdown?",
+          "a": "A 3% daily limit measured from the highest equity reached during the day, and a 4% maximum loss measured from the highest balance ever reached. A 1% buffer must remain above the starting balance before a reward request, and only one Instant account may be active at a time."
+        },
+        {
+          "q": "Which platforms and markets does Clickfunded offer?",
+          "a": "TradeLocker, Platform 5 and MetaTrader, trading CFDs on forex, indices, stocks, crypto and metals. Instant accounts run at 1:5 leverage; the evaluation pages we read do not publish a leverage figure."
+        },
+        {
+          "q": "Do these Clickfunded figures still match the firm?",
+          "a": "They were read from Clickfunded's terms and pricing pages on 6 December 2026. The firm is young and has already published an inconsistent Instant size in one clause, so we re-read the relevant page before every order and tell you if a figure has changed."
+        }
+      ]
+    },
+    {
+      "slug": "hyrotrader",
+      "name": "HyroTrader",
+      "short": "HyroTrader",
+      "display": "HyroTrader",
+      "aliases": [
+        "HyroTrader",
+        "Hyro Trader",
+        "hyrotrader prop firm",
+        "HyroTrader crypto prop firm"
+      ],
+      "market": "Crypto perpetual futures",
+      "marketShort": "Crypto",
+      "site": "https://www.hyrotrader.com/",
+      "platforms": "Bybit and BloFin demo accounts, the Hyro platform, Tealstreet and Tiger.com",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "One-Step",
+      "headlineSize": 100000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your HyroTrader Challenge — Flat $220",
+      "description": "HyroTrader's crypto challenges use static loss limits and a 40% per-day profit rule. We pass the evaluation for a flat $220 at any size.",
+      "lede": "HyroTrader runs crypto perpetuals only, with static loss limits, no time limit, and a rule that stops one good day from carrying the whole target. The rules are simple; the arithmetic around a 5% payout cap is not.",
+      "programs": [
+        {
+          "name": "Hyro Core",
+          "market": "Crypto",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "static",
+          "minDays": 4,
+          "consistency": "40% per day",
+          "split": "80%",
+          "payout": "On request, up to 5% of the starting balance",
+          "notes": "The cheapest entry, from $9. One phase, a 10% target, a 3% daily limit and a 5% static floor, with four minimum trading days. The fee is kept once the challenge is activated and is not refunded with a payout."
+        },
+        {
+          "name": "One-Step",
+          "market": "Crypto",
+          "target1": 10,
+          "target2": null,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "40% per day",
+          "split": "80%, up to 90%",
+          "payout": "On request, up to 5% of the starting balance",
+          "notes": "One phase, a 10% target, a 4% daily limit and an 8% static floor, with three minimum trading days. The challenge deposit is refunded with the first payout."
+        },
+        {
+          "name": "Two-Step",
+          "market": "Crypto",
+          "target1": 10,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 4,
+          "consistency": "40% per day",
+          "split": "80%, up to 90%",
+          "payout": "On request, up to 5% of the starting balance",
+          "notes": "Two phases asking 10% then 5%, with a 5% daily limit and a 10% static floor, four minimum days per phase. The widest room of the three challenges and the slowest route."
+        },
+        {
+          "name": "Hyro Instant",
+          "market": "Crypto",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80%, up to 90%",
+          "payout": "On request after three qualifying days, then normally within 24 hours",
+          "notes": "No evaluation. Funded after identity verification, with a 3% daily limit and a 5% static floor. Three qualifying trading days are required before the first payout only. A single trade that loses more than 2% of the initial balance, including fees, earns one warning; a second ends the account."
+        }
+      ],
+      "copy": {
+        "intro": "<p>HyroTrader is a crypto-only prop firm: USDT perpetual futures, static loss limits, no deadline, and payouts on request rather than on a calendar. It has been running since 2023 from Dubai, and its rulebook is shorter than most firms in the sector because it only has one market to govern.</p><p>The product line is four challenges, but only three are sold today: Hyro Core, One-Step and Two-Step. Hyro Instant is the no-evaluation route, and Zero-Step is a retired product whose existing accounts keep its rules. The figures below are from HyroTrader's trading rules and FAQ pages, read on 6 December 2026, and the arithmetic is ours.</p>",
+        "programs": "<p>The three sold challenges differ mainly in how much room they give around the same 10% target. Hyro Core is the cheapest and tightest: a 3% daily limit, a 5% static maximum, four minimum trading days, and a fee that starts at $9 and is not refunded. One-Step asks the same 10% but pairs it with a 4% daily limit and an 8% floor, over three minimum days, and returns the deposit with the first payout. Two-Step splits the target into 10% then 5%, widens the daily limit to 5% and the floor to 10%, and requires four days in each phase.</p><p>All three carry the same profit distribution rule: no single trading day may count for more than 40% of the profit target during the evaluation. Profit above that cap stays in the account but does not count toward the target, while losing days count in full. On a 10% target the effective cap is 4% of the starting balance per day, so a $100,000 One-Step account needs at least three qualifying days even though its minimum is also three. The rule is designed to stop a single lucky session from producing a pass.</p><p>Hyro Instant has no target and no evaluation. The account is issued after identity verification with a 3% daily limit and a 5% static floor, and the only minimum is three qualifying trading days before the first payout. Zero-Step, which is no longer sold, used a 3% daily limit, a 5% floor, one minimum day and a 50% per-trade cap instead of the 40% per-day rule; existing accounts keep those terms, and anyone buying today cannot.</p><p>The sizes differ by product. Hyro Core runs from $2,500 to $100,000, One-Step and Two-Step from $5,000 to $200,000, and Hyro Instant from $5,000 to $100,000. Every challenge is a demo account on live exchange data, and the funded account is simulated too: HyroTrader is explicit that there is no real-capital stage at any point.</p>",
+        "dollars": "<p>The static limits convert cleanly, which is the point of them. On a $100,000 One-Step the target is $10,000, the daily limit is $4,000 and the floor is $8,000 below the start. The daily limit is a fixed dollar amount based on the initial balance, so profits do not enlarge it and losses do not shrink it; what changes is the equity level from which the day is measured.</p><p>Hyro Core is tighter in a way the percentages understate. A 10% target against a 5% floor means the account must earn twice what it can lose, and the 3% daily line is 60% of the entire budget in a single session. On a $10,000 Core account the target is $1,000 and the floor is $500; one $300 day is more than half the room gone.</p><p>Two-Step is the widest: a 10% first target and a 5% second against a 10% floor, with a 5% daily line. On $100,000 that is $10,000 then $5,000, a $10,000 floor and a $5,000 daily allowance. The floor is measured from the initial balance, so profit banked in phase one is not room that phase two can lose.</p><p>Instant has no target, so its numbers are purely defensive: on $100,000, a $3,000 daily limit and a $5,000 floor. The payout cap adds a third number that does not appear in the rule table: each payout covers profit up to 5% of the starting balance, which is $5,000 on a $100,000 account and $250 on a $5,000 one.</p>",
+        "lost": "<p>Most failed HyroTrader challenges are not lost to a bad market call. They are lost to four misreadings of a rulebook that looks simpler than it is.</p>",
+        "lostCards": [
+          {
+            "h": "Reading the daily limit as a trailing number",
+            "p": "At 00:00 UTC HyroTrader takes account equity, including open positions, and the day's floor is that figure minus a fixed dollar amount based on the initial balance. The floor does not follow profits upward during the day, but it does follow the day's opening equity upward from one day to the next. A trader who finishes a strong day and assumes the extra profit creates extra room is right about the percent and wrong about the dollars: the limit is fixed at 3%, 4% or 5% of the starting balance, whatever the balance has become."
+          },
+          {
+            "h": "Building the target on one day",
+            "p": "The 40% per-day rule means no single day may count for more than 40% of the target. On a 10% target that is 4% of the starting balance in one session, and profit above it does not count. A trader who makes 7% on a $100,000 One-Step in one day has produced $7,000, of which only $4,000 counts toward the $10,000 target, and the remaining $3,000 is stranded in the balance. The pass still needs another 6% or so, and the day that produced the windfall cannot be repeated."
+          },
+          {
+            "h": "Assuming any traded day counts as a trading day",
+            "p": "A day only counts if a closed trade had a position value of at least 5% of the starting balance and a gain or loss, before fees, of at least 1% of that position value. On a $100,000 account that means a position of at least $5,000 whose result was at least $50. A scalper taking many small positions can reach the profit target without producing a single qualifying day, and then wonder why the review will not start."
+          },
+          {
+            "h": "Forgetting the payout cap",
+            "p": "HyroTrader pays on request, but each payout covers profit only up to 5% of the starting balance. On a $10,000 account that is $500 per payout, whatever the account has earned. A trader who runs a small account to 30% profit cannot withdraw it in one request, and profit above the cap is cleared when the payout resets the account, not carried forward. The cap is the reason a small Hyro account is a slow payout vehicle even when the trading is good."
+          }
+        ],
+        "rules": "<p>Four rules decide most HyroTrader accounts.</p><p><strong>Every loss limit is static.</strong> The firm says it plainly: daily and maximum limits are fixed percentages of the starting balance, and a winning day never tightens them. The daily limit is measured from the day's opening equity at 00:00 UTC, but the size of the limit itself does not move. That combination is unusual: many firms with a static maximum still trail the daily line from the highest equity, and many with a static daily line trail the maximum. HyroTrader does neither, which makes both numbers predictable.</p><p><strong>The 40% per-day rule is a distribution rule, not a risk rule.</strong> No single day may count for more than 40% of the profit target during the evaluation. The cap does not close the account or void the profit; it simply discounts the day's contribution. Losing days, by contrast, count in full. The rule is the reason the minimum trading day requirement and the profit target interact: on a 10% target, a trader needs at least three days contributing 4%, 4% and 2% to reach it, regardless of the stated minimum.</p><p><strong>The trading-day definition is specific.</strong> A day counts only when a closed trade had a position value of at least 5% of the starting balance and a result of at least 1% of that position value, before fees. Smaller trades count toward the target but not toward the day count. The firm publishes the definition because the two requirements can diverge, especially for high-frequency strategies.</p><p><strong>Prohibited actions are listed rather than inferred.</strong> Spot trading, USDC perpetuals, COIN-M futures and options are prohibited. Martingale is prohibited. Hedging across multiple accounts is prohibited. Holding more than 5% of the initial balance, including leverage, in low-cap coins is prohibited. Requesting additional demo funds or adjusting balances is prohibited, as is combining spot and margin trading in the same account, and strategies that only profit from news-driven pricing errors. News trading itself is allowed, and weekend holding is allowed.</p>",
+        "equity": "<p>Two traders, same 10% target, same 8% floor, same $100,000 One-Step. The first makes 4% on each of three days and passes on the third. The second makes 8% in one session, sees only 4% count, and then has to find another 6% while the market that produced the windfall has gone. The second trader took more risk and made more money, and is further from a funded account.</p>",
+        "process": "<p>The pass is a sequence of rules as much as a sequence of trades, and the order matters because a HyroTrader evaluation can be failed by a balance adjustment or an unqualified day as easily as by a loss.</p>",
+        "processSteps": [
+          "Confirm the product and size in writing, including whether the challenge is Core, One-Step, Two-Step or Instant and whether the fee is refundable on that product.",
+          "Read the limits for that exact product: 3%/5% on Hyro Core, 4%/8% on One-Step, 5%/10% on Two-Step and 3%/5% on Instant, all static.",
+          "Set position size from the daily dollar limit, not the target. On a $100,000 One-Step, 4% is $4,000 and a 0.25% risk per trade is $250.",
+          "Plan for the 40% per-day cap: on a 10% target no day can count for more than 4% of the starting balance, so the pass needs at least three contributing days.",
+          "Make each minimum day qualify: a closed position of at least 5% of the starting balance whose result is at least 1% of that position value, before fees.",
+          "Avoid the prohibited list entirely: no spot, no USDC perpetuals, no COIN-M futures or options, no martingale, no hedging across accounts and no low-cap exposure above 5% of the initial balance.",
+          "Stop at the target and leave the account untouched during the review, which usually takes a few hours and up to two business days before the funded account is issued."
+        ],
+        "worked": "<p>Take the $100,000 One-Step: a $10,000 target, a $4,000 daily limit, an $8,000 floor and three minimum days. The 40% rule caps any one day at $4,000 of target, so the fastest legitimate pass is three days of roughly $4,000, $4,000 and $2,000, and the arithmetic has to produce that without ever losing $4,000 in a session.</p><p>At 0.5% risk per position, a loser costs $500 and a winner at 1.5R brings $750. Reaching $10,000 takes fourteen net winners. The 8% floor is sixteen losses and the 4% daily line is eight. Over three days, fourteen net winners at a 45% win rate requires roughly thirty-one trades, ten or eleven a day, which is a realistic crypto schedule and a demanding one for a trader who normally takes three setups a week.</p><p>At 1% risk, a loser costs $1,000, the target takes seven net winners, and the daily line is four losses. The pass becomes a three-day sprint with a four-loss daily tolerance. In crypto, where a perpetual can move 4% in an hour, four losses is not a large allowance, and the floor is eight losses across the whole evaluation.</p><p>Now apply the 40% rule to the fast version. A trader who makes $6,000 on day one at 1% risk has produced 6% of the account, of which only $4,000 counts toward the target. The remaining $2,000 sits in the balance and does not reduce the $6,000 still needed. The trader is now $2,000 richer and no closer to a pass than a trader who made $4,000, and the day's risk was sized as though the whole $6,000 would count.</p><p>Hyro Core is the tighter version of the same exercise. A $10,000 Core account has a $1,000 target, a $300 daily limit and a $500 floor. At 0.5% risk a loser costs $50, the target takes fourteen net winners and the floor is ten losses; the daily line is six. The 40% cap limits any day to $400 of target, so the pass needs three contributing days even though the stated minimum is four. The fee starts at $9, which is the reason traders buy it, and the floor is the reason most of them fail it.</p>",
+        "sizing": "<p>HyroTrader's limits are static, so the sizing arithmetic is stable from the first day to the last: the daily line is a fixed dollar amount, the floor is a fixed dollar amount, and neither moves when the account profits. That makes the risk table unusually literal. What changes is the daily reference point, because the limit is applied to the day's opening equity at 00:00 UTC rather than to the starting balance.</p><p>On a $100,000 Two-Step, the 5% daily limit is $5,000 and the 10% floor is $10,000. At 0.25% risk a loss is $250, twenty losses reach the daily line and forty reach the floor. At 1% a loss is $1,000, five reach the daily line and ten reach the floor. The distance between the two numbers is what a two-phase product buys: a bad day can be survived twice over before the account ends.</p><p>Crypto sizing adds a second constraint the rulebook states explicitly: no more than 5% of the initial balance, including leverage, may sit in low-cap coins. On a $100,000 account that is $5,000 of notional exposure, which at 1:10 leverage is $500 of margin. A position that satisfies the loss limit can still breach the exposure rule if it is concentrated in a small-cap perpetual, so the two limits have to be checked together.</p>",
+        "payout": "<p>HyroTrader pays on request, which is the firm's main selling point, but the request is capped in a way that matters more on small accounts than on large ones. Each payout covers profit up to 5% of the starting balance. On a $100,000 account that is $5,000; on a $10,000 account it is $500; on a $2,500 Core account it is $125. Payouts are made in USDT or USDC and usually arrive within 24 hours, according to the firm.</p><p>The split starts at 80% and can rise to 90% on One-Step and Two-Step at the firm's discretion, based on long-term consistency and risk management. Hyro Core is fixed at 80%; Instant, One-Step and Two-Step start at 80% and can rise to 90% at the firm's discretion. The deposit is treated differently by product: One-Step and Two-Step return the challenge deposit with the first payout, while Hyro Core keeps its fee once the challenge is activated. The firm's own comparison puts that plainly, and it changes the break-even calculation for a trader choosing between Core and One-Step.</p><p>The first payout on Hyro Instant requires three qualifying trading days; after that there is no minimum. On the evaluation products, the review starts automatically once the target is reached and usually takes a few hours, up to two business days, after which identity checks and a signed agreement precede the funded account. Each payout resets the account to its starting balance, profit above the 5% cap is not carried forward, and the minimum request is $25 after the split. There is no monthly fee on any product, which is unusual in a sector where funded accounts often carry one.</p>",
+        "handover": "<p>A passed HyroTrader account hands back the same loss limits that governed the evaluation, and removes the target and the minimum days. The funded account has no profit target and no minimum trading duration, but the static daily and maximum limits remain, and the firm adds a requirement to close at least one trade every 30 days plus two exposure limits that it describes in its FAQ rather than its headline rules.</p><p>The practical consequence is that a pass built on a particular risk level is a pass built on a risk level the funded account will accept, because the limits do not change. A One-Step passed at 1% risk hands back an account with a 4% daily line and an 8% floor, which is the same room. That continuity is rarer than it should be: several firms tighten the funded account, and HyroTrader's own materials say the loss limits carry over unchanged.</p><p>What does change is the payout arithmetic. The 5% cap on each payout means the funded account's value is a function of how many requests can be made, not only of how much profit it generates, and the 80% split applies to each request. After each payment the account resets to its starting balance, so profit left above the cap is not banked. A trader who passes a $5,000 account has a $250 payout cap and a $200 net payout at 80%, which is worth knowing before treating the smallest size as a cheap route to income.</p>",
+        "fit": "<p>The choice between HyroTrader's products is mostly a choice between a cheap attempt and a refundable one, with the loss limits moving in the opposite direction to the price.</p>",
+        "fits": [
+          {
+            "program": "Hyro Core",
+            "profile": "A trader testing the firm with the smallest possible outlay",
+            "why": "From $9, four minimum days and a 5% floor. It is the cheapest way to see whether the platform, the execution and the review process suit you, and the fee is kept rather than refunded. The 5% floor against a 10% target is the tightest ratio on the site, so treat it as a trial rather than a funding route."
+          },
+          {
+            "program": "One-Step",
+            "profile": "A trader who wants one phase, three days and a refundable deposit",
+            "why": "A 10% target, a 4% daily limit and an 8% static floor, with three minimum days. The deposit comes back with the first payout, which makes it cheaper than Core for anyone who expects to reach a payout. The 40% per-day rule still requires at least three contributing days."
+          },
+          {
+            "program": "Two-Step",
+            "profile": "A trader who needs the widest room and does not mind a second phase",
+            "why": "A 5% daily limit and a 10% floor on $100,000, with 10% then 5% targets and four days per phase. It is the slowest route and the most forgiving of a bad session. The refundable deposit applies here too, and the floor is measured from the initial balance across both phases."
+          },
+          {
+            "program": "Hyro Instant",
+            "profile": "A trader with a funded record who does not want an evaluation",
+            "why": "No target, a 3% daily limit and a 5% floor, with three qualifying days before the first payout. The split starts at 80% and can rise to 90% at the firm's discretion and the payout cap is 5% of the starting balance. It suits someone who already manages a static floor and wants to begin earning immediately; it is a poor fit for anyone who needs a large first withdrawal."
+          },
+          {
+            "program": "Two-Step at $200,000",
+            "profile": "A trader scaling after a proven pass",
+            "why": "The largest size on the site, with a $20,000 first target, a $10,000 daily limit and a $20,000 floor. The payout cap rises to $10,000 per request at 5% of the starting balance, which is the point at which the payout arithmetic starts to look like a business rather than a test."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not promise a payout. A pass ends at the evaluation. The funded account has no target, but it keeps the static loss limits, adds an inactivity rule and two exposure limits, and pays through a 5% cap per request at an 80% or 90% split. None of that is tested by the challenge we pass for you.</p><p>It will not quote a price it has not seen. HyroTrader's evaluation page advertises Hyro Core from $9 and refundable deposits on One-Step and Two-Step, but the exact price for each size is set at checkout and changes with promotions. We confirm the current price and the refund terms in writing before an order, rather than publishing a figure that may already be stale.</p><p>It will not pretend crypto is a CFD with different tickers. Funding, execution and payouts are in USDT or USDC; the platforms are Bybit and BloFin demo accounts, the Hyro platform, Tealstreet and Tiger.com; and the prohibited list is specific to crypto, including spot, USDC perpetuals, COIN-M futures and options. A trader who has only traded forex will find the product familiar in shape and unfamiliar in plumbing.</p>",
+        "history": "<p>HyroTrader launched in 2023 and operates from Dubai. Its differentiator is not the target or the split but the combination of static limits, crypto-only instruments and payouts on request: a trader who passes can ask for profit without waiting for a monthly window, subject to the 5% cap on each payment. The firm's own comparison pages describe that as the core of the product, alongside exchange prices on more than 700 contracts.</p><p>The product has changed shape more than once. Zero-Step, the one-phase challenge with a single minimum day and a 50% per-trade cap, is no longer sold, and existing accounts keep its rules. The current line is Core, One-Step, Two-Step and Instant, and the relaunch in 2026 moved minimum days and limits: One-Step went from four minimum days to three, and its maximum loss from 6% to 8% for accounts bought after 5 November 2026, while accounts bought earlier keep the old figures. The firm publishes that grandfathering rather than applying the new rules retroactively, which is the right way to do it and a reason to check the purchase date on any guide that quotes 6%.</p><p>The corporate structure is split. The challenges are operated by HYRO TECHNOLOGIES FZ-LLC in RAKEZ, Ras Al Khaimah, and funded accounts are provided by HYROTRADER TECHNOLOGIES LTD in the British Virgin Islands. Card payments for EEA and UK customers are handled by Hyro Finance in Bratislava. All trading is on simulated accounts, and the firm states that it is not a broker and does not accept deposits for trading.</p><p>For this page the history matters because the rules have moved recently. A guide published before November 2026 quotes different One-Step limits, and a guide that averages the old and new figures would be wrong on both. We quote the rules for accounts bought now, date the reading, and flag the grandfathering where it exists.</p>",
+        "instruments": "<p>HyroTrader is crypto-only. The instruments are USDT perpetual futures on major and minor pairs, traded through a Bybit or BloFin demo account that the trader connects, through the firm's own Hyro platform, or through the Tealstreet and Tiger.com terminals. Tokenised stocks and metals are available on Bybit and the Hyro platform alongside crypto, but the challenge itself is built around perpetual futures.</p><p>Because the market is 24/7, there is no closing bell and no weekend gap in the traditional sense, though liquidity thins at the weekend and the firm allows weekend holding. The daily limit resets at 00:00 UTC, which is the only clock that matters for the rulebook: a position held across that boundary is measured against the new day's opening equity, and a position opened before midnight and closed after it is counted in the day it closes.</p><p>The prohibited list is worth reading before the first trade rather than after a warning: no spot, no USDC perpetuals, no COIN-M futures, no options, no martingale, no hedging across accounts, and no more than 5% of the initial balance, including leverage, in low-cap coins. News trading is allowed but a strategy that only profits from news-driven pricing errors is not. Stop-losses are optional, which the firm notes alongside a warning that leverage can reach the limit in one move.</p>",
+        "why": "<p>We wrote this page because HyroTrader's rules are simple enough to be summarised in a table and subtle enough that the table hides the two rules that decide most accounts: the 40% per-day cap and the trading-day definition. A trader who reads only the target and the loss limits will size for a 10% sprint and discover that the pass needs at least three contributing days, each with a qualifying position.</p><p>The page also exists because the firm's figures have moved. One-Step's maximum loss went from 6% to 8% in November 2026, and Zero-Step is gone from sale while its accounts keep trading. A guide that does not date its reading is a guide that will be wrong within a quarter, so every figure here is dated and every rule is attributed to the page it came from.</p>"
+      },
+      "faq": [
+        {
+          "q": "Is HyroTrader's drawdown static or trailing?",
+          "a": "Static. Every challenge uses a fixed daily limit and a fixed maximum loss, both percentages of the starting balance. The daily limit is measured from account equity at 00:00 UTC, but the limit itself does not trail profits. A winning day does not tighten either number."
+        },
+        {
+          "q": "What is HyroTrader's 40% rule?",
+          "a": "No single trading day may count for more than 40% of the profit target during the evaluation. On a 10% target that is 4% of the starting balance per day. Profit above the cap stays in the account but does not count toward the target, while losing days count in full."
+        },
+        {
+          "q": "How many trading days does a HyroTrader pass take?",
+          "a": "Hyro Core requires four, One-Step three, and Two-Step four in each phase. A day only counts if a closed trade had a position value of at least 5% of the starting balance and a result of at least 1% of that position value, before fees."
+        },
+        {
+          "q": "How much can one HyroTrader payout be?",
+          "a": "Each payout covers profit up to 5% of the starting balance. On a $100,000 account that is $5,000; on a $10,000 account $500; on a $2,500 Core account $125. Payouts are made in USDT or USDC and usually arrive within 24 hours. The account resets to its starting balance after each payout, and profit above the cap is not carried forward. The minimum request is $25 after the split."
+        },
+        {
+          "q": "What profit split does HyroTrader pay?",
+          "a": "80% as standard, rising to 90% on One-Step and Two-Step at the firm's discretion based on consistency and risk management. Hyro Core and Hyro Instant are fixed at 80%. The One-Step and Two-Step deposit is refunded with the first payout; the Core fee is not."
+        },
+        {
+          "q": "Does HyroTrader have a time limit?",
+          "a": "No. The challenges have no deadline, and the funded account has no profit target and no minimum trading days. The funded account must close at least one trade every 30 days."
+        },
+        {
+          "q": "What can I trade at HyroTrader?",
+          "a": "USDT perpetual futures on crypto, through Bybit or BloFin demo accounts, the Hyro platform, Tealstreet or Tiger.com. Spot, USDC perpetuals, COIN-M futures and options are prohibited, as are martingale and hedging across accounts."
+        },
+        {
+          "q": "What changed at HyroTrader in 2026?",
+          "a": "Zero-Step is no longer sold, though existing accounts keep its rules. One-Step moved from four minimum days to three, and its maximum loss from 6% to 8% for accounts bought after 5 November 2026; earlier accounts keep 6%. Hyro Core, Two-Step and Instant make up the rest of the current line."
+        },
+        {
+          "q": "Are these HyroTrader figures still current?",
+          "a": "They were read from HyroTrader's trading rules and FAQ pages on 6 December 2026. The firm has changed limits twice in 2026, so we re-read the relevant page before every order and tell you if a figure has moved."
+        }
+      ]
     }
   ]
 }
