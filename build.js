@@ -838,6 +838,7 @@ function firmPage(firm, firms) {
     <h2>1. What ${esc(firm.name)} actually sells</h2>
     ${c.programs}
     ${programMatrix(firm)}
+    ${c.more || ''}
     <p class="figure-note">Read from ${esc(firm.name)}'s own program and rule pages on 6 December 2026. Targets and loss limits are percentages of the account balance.</p>
   </div>
 </section>
