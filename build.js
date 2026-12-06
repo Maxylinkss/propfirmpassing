@@ -557,13 +557,17 @@ function ladderSvg(firm) {
 function equitySvg(firm) {
   const p = headline(firm);
   const target = p.target1 == null ? 6 : p.target1;
-  const daily = p.daily == null ? p.max : p.daily;
+  const hasDaily = p.daily != null;
+  const daily = hasDaily ? p.daily : p.max;
 
   const pass = [0, 0.4, -0.2, 0.5, 1.1, 0.6, 1.9, 2.4, 1.8, 3.1, 3.8, 4.6, 5.2, target];
   const breach = [0, -0.5, -1.7, -1.1, -2.8, -(daily + 0.4)];
 
-  const S = 15;
-  const baseY = 215;
+  // Scale to whichever is larger, the target above the start or the limit below it, so
+  // neither end of the illustration can fall outside the canvas.
+  const H = 340;
+  const baseY = 235;
+  const S = Math.min(15, (baseY - 50) / Math.max(target, 1), (H - 45 - baseY) / Math.max(daily, 1));
   const xOf = (i) => 70 + i * 40;
   const yOf = (v) => Math.round(baseY - v * S);
   const toPoints = (series) => series.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
@@ -573,17 +577,27 @@ function equitySvg(firm) {
         <p class="figure-kicker">Figure 5 ${DASH} one target, two habits</p>
         <p>Illustration, not a track record. The upper path risks small and accepts losing days; the lower one oversizes the first three decisions and never reaches the fourth.</p>
       </div>
-      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Two illustrative ${esc(firm.short)} equity paths: one reaching the profit target, one breaching the daily loss line">
+      <svg class="fig-svg" viewBox="0 0 700 ${H}" role="img" aria-label="Two illustrative ${esc(
+        firm.short
+      )} equity paths: one reaching the profit target, one breaching the ${
+        hasDaily ? 'daily loss line' : 'maximum loss'
+      }">
         <line x1="60" y1="${yOf(0)}" x2="640" y2="${yOf(0)}" stroke="#c9c2b6" stroke-width="1.5"/>
         <line x1="60" y1="${yOf(target)}" x2="640" y2="${yOf(
     target
   )}" stroke="#16624a" stroke-width="1.5" stroke-dasharray="6 5"/>
-        <line x1="60" y1="${yOf(-daily)}" x2="640" y2="${yOf(
-    -daily
-  )}" stroke="#a8621a" stroke-width="1.5" stroke-dasharray="6 5"/>
+        ${
+          hasDaily
+            ? `<line x1="60" y1="${yOf(-daily)}" x2="640" y2="${yOf(
+                -daily
+              )}" stroke="#a8621a" stroke-width="1.5" stroke-dasharray="6 5"/>`
+            : ''
+        }
         <text x="70" y="${yOf(target) - 8}" class="fig-label">target ${target}%</text>
         <text x="70" y="${yOf(0) - 8}" class="fig-label">start</text>
-        <text x="70" y="${yOf(-daily) + 18}" class="fig-label">daily line ${daily}%</text>
+        <text x="70" y="${yOf(-daily) + 18}" class="fig-label">${
+          hasDaily ? 'daily line ' + daily + '%' : 'maximum loss ' + daily + '%'
+        }</text>
         <polyline points="${toPoints(
           pass
         )}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
@@ -678,6 +692,7 @@ function sizeScaleSvg(firm) {
       );
     })
     .join('\n        ');
+  const labelled = new Set();
   const paths = series
     .map((s) => {
       const pts = sizes.map((z, i) => xOf(i) + ',' + yOf((z * s.pct) / 100)).join(' ');
@@ -690,12 +705,18 @@ function sizeScaleSvg(firm) {
         )
         .join('');
       const last = sizes.length - 1;
+      const lastValue = Math.round((sizes[last] * s.pct) / 100);
+      // When two lines end at the same dollar figure, one label is enough.
+      const label = labelled.has(lastValue)
+        ? ''
+        : `<text x="${xOf(last) + 10}" y="${yOf(
+            lastValue
+          ) + 4}" class="fig-label">${usd(lastValue)}</text>`;
+      labelled.add(lastValue);
       return (
         `<polyline points="${pts}" fill="none" stroke="${s.colour}" stroke-width="2.4" stroke-linejoin="round"/>` +
         dots +
-        `<text x="${xOf(last) + 10}" y="${yOf(
-          (sizes[last] * s.pct) / 100
-        ) + 4}" class="fig-label">${usd((sizes[last] * s.pct) / 100)}</text>`
+        label
       );
     })
     .join('\n        ');
@@ -747,13 +768,16 @@ function floorSvg(firm) {
     peak = Math.max(peak, v);
     return Math.min(peak - m, 0);
   });
-  const yMax = Math.max(8, m + 4);
+  // The canvas has to hold the floor as well as the equity, so the scale runs from
+  // just below -max up to the highest path value rather than from zero.
+  const vMax = Math.max(8, m + 2, ...equity);
+  const vMin = -m - 1;
   const X0 = 78;
   const X1 = 640;
   const Y0 = 250;
   const Y1 = 62;
   const xOf = (i) => Math.round(X0 + (i * (X1 - X0)) / (equity.length - 1));
-  const yOf = (v) => Math.round(Y0 - (v / yMax) * (Y0 - Y1));
+  const yOf = (v) => Math.round(Y0 - ((v - vMin) / (vMax - vMin)) * (Y0 - Y1));
   const eqPts = equity.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
   const trPts = trail.map((v, i) => xOf(i) + ',' + yOf(v)).join(' ');
   const trailing = /trailing/i.test(p.maxType);
@@ -772,10 +796,10 @@ function floorSvg(firm) {
         <line x1="${X0}" x2="${X1}" y1="${yOf(-m)}" y2="${yOf(
     -m
   )}" stroke="#9c2b2b" stroke-width="2.2"/>
-        <text x="${X0 + 8}" y="${yOf(-m) - 7}" class="fig-label">static ${DASH}${m}%</text>
+        <text x="${X0 + 8}" y="${yOf(-m) + 16}" class="fig-label">static ${DASH}${m}%</text>
         <polyline points="${trPts}" fill="none" stroke="#a8621a" stroke-width="2.2" stroke-dasharray="7 4"/>
         <polyline points="${eqPts}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
-        <text x="${X1}" y="${yOf(trail[trail.length - 1]) - 10}" text-anchor="end" class="fig-label">trailing floor, locked</text>
+        <text x="${X1}" y="${yOf(trail[trail.length - 1]) - 10}" text-anchor="end" class="fig-label">trailing floor</text>
       </svg>
       <figcaption class="figure-note">${esc(firm.name)} documents ${esc(
     p.name
