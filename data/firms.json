@@ -561,6 +561,221 @@
           "a": "They were read from Maven's own plan pages, pricing page, FAQ and terms on 6 December 2026. The firm publishes rules per product and has changed them more than once, so before an order we re-read the plan you are buying and tell you if anything has moved."
         }
       ]
+    },
+    {
+      "slug": "equityedge",
+      "name": "Equity Edge",
+      "short": "Equity Edge",
+      "display": "Equity Edge",
+      "aliases": [
+        "Equity Edge",
+        "equityedge",
+        "equity edge prop firm",
+        "Equity Edge prop"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://equityedge.io/",
+      "platforms": "MetaTrader 5 and Match Trader",
+      "sizes": [
+        2500,
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "headlineProgram": "1-Step Legacy",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Equity Edge Prop Firm Challenge — Flat $220",
+      "description": "We pass Equity Edge prop firm challenges for a flat $220 at any account size, from $2,500 to $100,000, on the Legacy, Swift or Flagship line. Rules re-read before we start.",
+      "lede": "We pass Equity Edge challenges, also written equityedge. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $2,500 to $100,000.",
+      "programs": [
+        {
+          "name": "1-Step Legacy",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 4,
+          "max": 6,
+          "maxType": "intraday trailing, no lock",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "A 10% target on a 6% floor that recalculates on every new high and never locks. The hardest of the six for anyone who gives profit back."
+        },
+        {
+          "name": "1-Step Swift",
+          "market": "CFD",
+          "target1": 8,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "intraday trailing, no lock",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "The cheapest one-phase route: 8% on a 5% trailing floor and a 3% daily line. Small target, small margin."
+        },
+        {
+          "name": "1-Step Flagship",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 4,
+          "max": 6,
+          "maxType": "intraday trailing, no lock",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "Same limits as Legacy at a higher fee, bought for the account sizes and the funded terms attached to the line rather than for the numbers."
+        },
+        {
+          "name": "2-Step Legacy",
+          "market": "CFD",
+          "target1": 10,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "The widest allowance on the site: a 10% static floor with a 5% daily limit and targets of 10% then 5%."
+        },
+        {
+          "name": "2-Step Swift",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "An 8% static floor with 8% then 5% targets. The middle of the range and the one most first-time buyers should read first."
+        },
+        {
+          "name": "2-Step Flagship",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 4,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80% (90% on demand)",
+          "payout": "Every 14 calendar days",
+          "notes": "A 10% static floor for the same 8%/5% targets, at the cost of an extra required trading day per phase."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Equity Edge is a CFD prop firm on MetaTrader 5 and Match Trader, selling accounts from $2,500 to $100,000 across three lines, each available as a one-step or a two-step. Traders reach it under both spellings, Equity Edge and equityedge, usually looking for the firm or for somebody to pass its challenge. This page is the second: we pass Equity Edge evaluations for a flat $220, at any size.</p>",
+        "programs": "<p>Most firms sell an easy plan and a hard plan. Equity Edge sells three lines, Legacy, Swift and Flagship, and the difference between them is not difficulty but drawdown mechanics and funded terms. The one-step products all trail. The two-step products are all static. That single split matters more than the price list does.</p><p>On the one-step side, Legacy asks 10% with a 4% daily line against a 6% floor; Swift asks 8% with 3% and a 5% floor; Flagship repeats Legacy's numbers at a higher fee. All three trail intraday, recalculating on every tick from your highest balance or equity, with no lock point at any stage. A profit that is not banked is not profit on these accounts, it is a wider distance to the floor that has already moved up underneath it.</p><p>On the two-step side the floors are fixed at the starting balance. Swift sits at 8% with a 4% daily limit, Legacy at 10% with 5%, and Flagship at 10% for the same 8% then 5% targets but with three required trading days per phase instead of two. Nothing these accounts do can move the floor. The target sequence moves, the floor does not.</p><p>The fee ordering follows the same logic: Swift is cheapest, Legacy in the middle, Flagship dearest, and the extra money buys funded terms and account sizes rather than easier numbers. A trader who buys Flagship expecting an easier pass has bought the same rulebook at a higher price.</p><p>The Flagship line deserves a sentence of its own, because it is the easiest to buy for the wrong reason. On the one-step side it repeats Legacy's numbers exactly, the same 10% target and the same 6% floor, and charges more for them. On the two-step side it takes an extra required trading day per phase and widens the floor to 10% for the same 8% then 5% targets. What the extra fee buys is account size and funded terms attached to that line, not a softer rulebook. A trader comparing the three lines on price per dollar of target will conclude Flagship is bad value, and on the numbers alone that conclusion is correct.</p>",
+        "dollars": "<p>At $50,000 the percentages turn into numbers small enough that a single decision can be the whole day.</p><p>On the 1-Step Legacy the target is $5,000 and the daily line is $2,000, measured as 4% of the starting balance or of the equity at 22:00 London time, whichever is higher. The floor starts $3,000 below the balance and follows your highest equity, recalculating tick by tick. That means a 2% gain moves the floor up by $1,000 and cuts the remaining room from $3,000 to $2,000 while the target is still $4,000 away.</p><p>The 2-Step Legacy inverts it. A $10,000 static floor, a 5% daily line at $2,500, and targets of $5,000 then $2,500. The floor cannot move, so the account can lose as much as phase one asks it to earn without any rule tightening in the middle.</p><p>That contrast is the whole decision at this firm. The one-step accounts cost less and give less room, and their room shrinks as you progress. The two-step accounts give the same floor whether you are up or down, and take an extra phase to finish.</p>",
+        "lost": "<p>Equity Edge accounts fail in four ways, and the first two are the reason a trader should choose the line before choosing the size.</p>",
+        "lostCards": [
+          {
+            "h": "Giving back profit on a floor with no lock",
+            "p": "The one-step floors recalculate from your highest equity on every tick and never lock. There is no point at which the floor stops following you. A trader who builds 4% and gives it back has not merely lost the gain, they have spent part of the distance between the current balance and a floor that is now higher than it was that morning."
+          },
+          {
+            "h": "Expecting the daily limit to reset with profit",
+            "p": "The daily figure is a percentage of the starting balance or of equity at 22:00 London, whichever is higher. It resets at 22:00 London rather than at midnight UTC, which is a different clock from most firms and the reason a European trader can be caught by a limit that appears to reset mid-evening. Trading through the reset without checking which side of it a position sits on is the mistake."
+          },
+          {
+            "h": "Trading the two-minute news window",
+            "p": "Equity Edge restricts opening or closing positions within two minutes either side of a high-impact release, and stop-loss and take-profit fills count. In the evaluation that is a breach; on a funded account the profits from those trades are deducted at payout. A method built on the first minute after a release fails here twice, once for the account and once for the payout."
+          },
+          {
+            "h": "Assuming the review is automatic",
+            "p": "Reaching the target does not end the evaluation. Equity Edge runs a manual risk review over the whole evaluation period, concluding within three working days, and pays attention to prohibited strategies. A pass built on trades held for seconds, or on patterns the terms prohibit, can be reviewed and refused after the target is hit."
+          }
+        ],
+        "rules": "<p>Five rules decide how an Equity Edge account has to be run.</p><p><strong>The one-step floors trail intraday with no lock.</strong> Recalculation happens on every new high, not at the end of the day, which is stricter than the end-of-day trailing used by many competitors. A trader who is up 3% at lunchtime has a floor that has already moved; if the position reverses in the afternoon, the room available is the room above the new floor, not above the one from the morning.</p><p><strong>The two-step floors are static and always were.</strong> Ten percent or eight percent below the starting balance, fixed, regardless of what the account earns. That makes the two-step products the natural choice for a trader whose edge involves giving profit back, which is most discretionary traders.</p><p><strong>The daily limit uses the higher of balance or equity at 22:00 London.</strong> The clock is London time and the measurement is the more generous of the two values, so a trader who has realised profit into the close starts the next day with a larger allowance than one who is carrying an unrealised gain. It is a small detail that decides a surprising number of breaches.</p><p><strong>Two minutes either side of high-impact news is closed.</strong> Opening or closing inside the window breaches the evaluation, and closing includes stop-loss and take-profit fills. On a funded account the same window applies, with profits from inside it deducted rather than the account ended.</p><p><strong>Every pass faces a manual review.</strong> Up to three working days, over the whole evaluation, with prohibited strategies and the two-minute rule both in scope. It is the part of the process no passing service can shortcut, and it is why we trade the plan rather than the target.</p>",
+        "equity": "<p>Two paths to the same 10% target on the 1-Step Legacy. The difference is not the entries, it is whether the trader banks profit while the floor is climbing underneath them.</p><p>On a floor that recalculates on every tick and never locks, the shape of the equity curve is the risk control. The upper path takes 0.4% risk and holds most of what it makes; the lower path risks 1.2% and round-trips a 4% gain, which leaves it further from the target with a floor that has already moved up to the peak it gave back.</p>",
+        "process": "<p>Seven steps, and the first one is choosing a line rather than a size, because the drawdown mechanics differ by line at this firm.</p>",
+        "processSteps": [
+          "You message on Telegram with the line and plan you are considering: Legacy, Swift or Flagship, one-step or two-step.",
+          "We re-read that plan's rules on the day, since the daily limit clock and the floor type both change between lines.",
+          "We tell you whether the line fits how you trade, and which of the six we would buy instead.",
+          "You buy the evaluation in your own name, on MetaTrader 5 or Match Trader.",
+          "You can watch the method on a free seven-day demo before paying anything.",
+          "You send the credentials. We trade to target and stop for the day rather than trade through the 22:00 London reset.",
+          "At target the account goes to manual review, and you get it back with the statement once that clears."
+        ],
+        "worked": "<p>A $50,000 1-Step Legacy, worked through in dollars, because a 6% trailing floor on a 10% target behaves unlike the static accounts most traders have used before.</p><p>Target $5,000. Daily line $2,000. Floor $3,000 below the highest equity, recalculated on every tick, with no lock. At 0.4% risk a loss costs $200 and a winner at 1.5R brings $300, so the target takes seventeen net winners. Ten consecutive losses reach the daily line, and fifteen from a peak end the account.</p><p>The important number is not fifteen. It is that the floor moves with every new high, so the account can be 3% up and fifteen losses from the start while being only nine losses from the current floor. That compression is what catches traders who think in distance from the starting balance rather than distance from the peak.</p><p>At 1.2% risk a loss costs $600 and a winner brings $900: six net winners for the target, three losses for the daily line, five from a peak for the account. On a static floor five losses from a peak is survivable because the peak does not matter. On this floor the peak is the reference point.</p><p>The 2-Step Legacy at the same size changes the arithmetic and the psychology together. Targets $5,000 then $2,500 against a fixed $10,000 floor, with a $2,500 daily line. The first phase can now lose twice what it has to earn, and nothing about the account tightens when it does.</p>",
+        "sizing": "<p>Sizing at Equity Edge starts with the line, not with the percentage, because the same risk per position produces a different failure mode on a trailing floor and on a static one.</p><p>On the one-step Legacy, 0.4% risk means fifteen losses from a peak end the account, and the peak moves constantly. That is a sizing that survives an ordinary losing sequence but not a strategy that gives back most of what it earns. On the two-step Legacy, 0.4% risk means twenty-five losses from the start, and the peak is irrelevant.</p><p>The daily limit then caps the size from above. Four percent of $50,000 is $2,000, which is ten losses at 0.4% and three at 1.2%. Any size that puts three losing positions between the trader and a breach is not a plan, it is a sequence that has already happened somewhere in the last month.</p><p>The two required trading days per phase (three on Flagship) set the floor underneath the sizing: the account must produce enough per day to earn a target within a timeframe the trader will actually hold, without the position size that gets there quickly being the one that also breaches the daily line.</p>",
+        "payout": "<p>Equity Edge sells two payout arrangements, and which one applies changes what the same funded account is worth.</p><p>The standard arrangement is a payout request every fourteenth calendar day from the first trade on the funded account, at an 80% split, with a $125 minimum. Miss the fourteenth day and the next window is another fourteen days away, so the cadence is not a rolling one: it is a calendar the trader has to be present for.</p><p>The on-demand arrangement pays at 90% with no fourteen-day wait. That is the version worth pricing when comparing this firm with others, because the difference between 80% every fortnight and 90% on request is larger than the difference between most firms' headline splits.</p><p>Two funded-side rules decide the rest. The two-minute news window applies with profits inside it deducted at payout, and a two-minute trade rule plus the prohibited-strategies list are both in scope at the payout review. On Instant accounts a consistency score of 15% applies before any request: no single winning day may exceed 15% of net profit since the last payout.</p><p>The evaluation fee is not refunded at this firm. That is unusual enough to be worth stating plainly: a trader who passes has paid the fee and will not see it returned on the first payout, so the cost of the challenge is a cost regardless of the outcome.</p>",
+        "handover": "<p>What comes back at target is a statement covering every closed position, the rule references we worked to quoted from that plan's own page, and the credentials with two-factor authentication reset to your device.</p><p>Two notes are specific to this firm. The first records the highest equity reached and the floor underneath it at each point on the one-step plans, because on a floor that recalculates on every tick that gap is the number that was actually being managed. The second records any trade opened or closed inside a two-minute high-impact window, since that is the detail the manual review examines and the one most likely to turn a completed target into a refused pass.</p><p>The account then goes through Equity Edge's own review, which takes up to three working days. We do not represent that review, hasten it, or guarantee its outcome: it is the firm's assessment of the whole evaluation period, and the honest position is that a passing service can trade the rulebook but cannot adjudicate it.</p><p>We also stop at the evaluation. The payout calendar, the split tier, the consistency score on instant accounts and the deduction rules at payout are all funded-side terms, and none of them are exercised by the challenge we pass for you.</p>",
+        "fit": "<p>Which Equity Edge plan to buy is decided by whether you give profit back, and by whether you need the account finished quickly. In plain terms:</p>",
+        "fits": [
+          {
+            "profile": "Gives profit back, wants room",
+            "program": "2-Step Legacy",
+            "why": "A 10% static floor with a 5% daily line and targets of 10% then 5%. The widest allowance on the site and the one that does not punish a round trip."
+          },
+          {
+            "profile": "Wants the cheapest credible route",
+            "program": "2-Step Swift",
+            "why": "An 8% static floor with 8% then 5% targets. The middle of the range, priced accordingly, and the plan most first-time buyers should start with."
+          },
+          {
+            "profile": "Banks profit, wants one phase",
+            "program": "1-Step Legacy",
+            "why": "A 10% target on a 6% floor that trails on every tick. Only sensible if the trading already takes profit rather than holding for a bigger number."
+          },
+          {
+            "profile": "Needs the largest size",
+            "program": "2-Step Flagship",
+            "why": "A 10% static floor at the top account sizes, at the cost of a third required trading day per phase and a higher fee for the same targets as Swift."
+          },
+          {
+            "profile": "Wants funded without an evaluation",
+            "program": "Instant",
+            "why": "No target, a 3% daily line and a 5% trailing floor at a 90% split, with a 15% consistency score before any payout. The split is the best on the site and the consistency rule is the price of it."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not present the six evaluation plans as one product with different prices. Three trail and three are static, the daily clock is 22:00 London on all of them, and the funded terms change by line. A trader who buys Flagship expecting an easier pass has bought Legacy's numbers at a higher fee.</p><p>It will not claim the review is a formality. Equity Edge conducts a manual risk review of the whole evaluation, within three working days, with prohibited strategies and the two-minute rule in scope. A target reached is a target reached; a pass approved is a different event, and we say so before the account is bought rather than after it is refused.</p><p>And it will not hide the fee position. Evaluation fees at this firm are not refunded, so the challenge is a cost whatever happens. That is a fact a buyer should weigh before choosing a line, not a detail to discover at the first payout.</p><p>One further point on the review, because it is the term most likely to matter after a target is reached. Equity Edge reviews the whole evaluation period, not the final balance, and prohibited strategies are part of that review. Anything that looks like latency exploitation, one-sided hedging across accounts, or trades opened and closed inside seconds is a reason to refuse a pass that the balance sheet says was earned. Our own trading on these accounts is deliberately unremarkable for that reason: the aim is a pass the firm will approve, not a statement that wins an argument.</p>",
+        "more": "<h3>The Instant line</h3><p>Equity Edge also sells an Instant account with no evaluation: a 3% daily limit, a 5% floor trailing your highest equity, and a 90% split that is the best rate on the site. Two conditions sit in front of the first payout. There is a 15% consistency score, meaning no single winning day may exceed 15% of net profit since the last request, and the funded-side rules on the two-minute news window and prohibited strategies apply from the first trade rather than from a later phase. For a trader who wants funded status immediately and trades evenly across days, it is the cleanest product here. For one who makes their money in two big sessions a month, the consistency score is the whole problem.</p>",
+        "history": "<p>Equity Edge positions itself on two promises: cheap evaluations and quick payouts. Accounts start at $15 for a $2,500 Swift one-step, the split scales from 80% to 90%, and the payout page advertises a fourteen-day cycle as standard with an on-demand tier above it.</p><p>The product structure explains the pricing strategy. Three lines, each sold as a one-step or a two-step, give six entry points between roughly $15 and $550 depending on size and line, and the top accounts are reserved for the more expensive lines: $200,000 is exclusive to Instant and Flagship, $300,000 to Instant. A firm that prices this way is selling many small evaluations rather than a few large ones.</p><p>For this page the practical consequence is that the rulebook is published per plan and the funded terms change by line, so the numbers in the table above are dated to the day and re-read at order. The fee being non-refundable makes that discipline more valuable than usual: there is no rebate at the end to soften a plan that was chosen badly at the start.</p>",
+        "instruments": "<p>Equity Edge runs on MetaTrader 5 and Match Trader, covering forex, indices, metals and commodities as CFDs. The daily limit is expressed as a percentage of the starting balance or of equity at 22:00 London, whichever is higher, which makes the London close the moment that matters for a position held overnight.</p><p>The two platforms are not identical in feel, and a trader who switches after buying cannot go back: the choice is made at purchase. For a passing service the platform matters less than the rulebook, but it matters for the handover, because a statement exported from Match Trader looks different from one exported from MetaTrader 5 and the review reads the platform's own record.</p><p>Our own trading on Equity Edge stays in the majors, sized so that a losing sequence of fifteen is not reachable inside a normal month on the one-step plans, and smaller on the trailing lines than on the static ones for the same reason: the floor moves there, so the margin that matters is the margin above the current peak rather than above the starting balance.</p>",
+        "why": "<p>The summaries of Equity Edge online list six plans and a price table. What they do not explain is that the line, not the size, decides whether an account survives: three of the six have floors that recalculate on every tick and never lock, and three have floors that never move at all. That is the single most useful thing a buyer can know, and it is not on the homepage.</p><p>There is a second reason. The daily limit resets at 22:00 London and is measured from the higher of balance or equity, which is a different clock and a different reference point from most of this market. A trader carrying habits from a midnight-UTC firm is being set up to breach on the first evening they hold a position through the close, and the mistake will look like a market event rather than a clock one.</p><p>If you want the same treatment applied to another firm, the <a href=\"/maven/\">Maven Trading page</a> covers a range built on profitable-day requirements and a withdrawal cap, and the <a href=\"/firms/\">firm index</a> lists every page published so far. We write them this way because a passing service that cannot quote your plan's daily number in dollars, and the clock it resets on, is guessing.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass an Equity Edge challenge for me?",
+          "a": "That is what this page is for. You buy the evaluation in your own name, we trade it to target under the plan's rules for a flat $220, and you get the account back at target once the firm's manual review clears, with the statement."
+        },
+        {
+          "q": "Which Equity Edge plan gives the best chance of passing?",
+          "a": "The 2-Step Legacy for most traders: a 10% static floor with a 5% daily limit and a 10% then 5% target sequence. Its three one-step plans all trail on every tick with no lock, which punishes any strategy that gives profit back."
+        },
+        {
+          "q": "When does the Equity Edge daily loss limit reset?",
+          "a": "At 22:00 London time, measured from the higher of your starting balance or your equity at that moment. It is not midnight UTC, which is what most firms use, and it is the clock most traders are caught by."
+        },
+        {
+          "q": "Is the Equity Edge evaluation fee refunded?",
+          "a": "No. Fees at this firm are not refunded, so the challenge is a cost regardless of the outcome. That is one of the reasons the line you choose matters more here than at a firm where the fee comes back on the first payout."
+        },
+        {
+          "q": "How does the Equity Edge payout schedule work?",
+          "a": "The standard arrangement is a request every fourteenth calendar day from the first funded trade at an 80% split, with a $125 minimum, and missing that day means waiting another fourteen. The on-demand tier pays at 90% without the wait."
+        },
+        {
+          "q": "Do these Equity Edge figures still match the firm?",
+          "a": "They were read from Equity Edge's own trading rules, plan and payout pages on 6 December 2026. The firm publishes rules per plan and the funded terms change by line, so before an order we re-read the plan you are buying and tell you if anything has moved."
+        }
+      ]
     }
   ]
 }
