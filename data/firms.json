@@ -2064,7 +2064,7 @@
       "assumedRR": 1.5,
       "title": "We Pass Your Vanquish Challenge — Flat $220",
       "description": "We pass Vanquish options challenges for a flat $220 at any size: Basic Options, Advanced Options, Rapid Express or Rapid Elite. Rules and payouts re-read first.",
-  "lede": "We pass Vanquish challenges, also searched as Vanquish Trader: four options-only plans on long calls and puts or Level 4 spreads, with a monthly fee rather than a one-time one. You buy the evaluation in your own name, we trade it to target inside the firm's loss limit, and you get the account back with the statement. Flat $220 at any size, from $10,000 to $150,000.",
+      "lede": "We pass Vanquish challenges, also searched as Vanquish Trader: four options-only plans on long calls and puts or Level 4 spreads, with a monthly fee rather than a one-time one. You buy the evaluation in your own name, we trade it to target inside the firm's loss limit, and you get the account back with the statement. Flat $220 at any size, from $10,000 to $150,000.",
       "programs": [
         {
           "name": "Basic Options",
@@ -2194,10 +2194,10 @@
         "history": "<p>Vanquish is an options-only, sim-to-fund prop firm. Every plan has two stages, an evaluation and a funded Performance Account, and all trading is simulated using live market data on DXtrade. The firm's public material describes itself as the options prop firm rather than a multi-asset one, and the permissions on each plan reflect that: long calls and puts on the standard plans, Level 4 structures on Advanced.</p><p>The plans are billed monthly and come in five sizes from $10,000 to $150,000. The funded account pays 100% of profits with a $250 minimum, and the fee continues while the account is active. The buffer that locks the trailing floor at 5.75% above the starting balance is the detail that separates a funded Vanquish account from the evaluation.</p><p>The firm's rules are laid out in a dedicated plan comparison, a terms page and a set of help-centre articles. This page follows that set and repeats the purchase-date warning that applies to any firm whose plans change: check the terms attached to the account, not only the current marketing page. The 5.75% buffer is the number to carry into that check, because it is the point where the trailing floor stops following the account and the funded stage starts behaving like a static one. Below the buffer, the plan is a trailing plan; above it, the same account is a static one at breakeven, and the change happens without a new purchase or a new agreement.</p>",
         "instruments": "<p>Vanquish trades options only: long calls and puts on the Basic and Rapid plans, with spreads, credit structures and covered calls added on Advanced. The platform is DXtrade on web, iOS and Android, and every account is simulated. Overnight positions must be closed by 3:59 p.m. ET, which is a stricter holding rule than any CFD firm on this site.</p><p>There is no daily loss limit on any plan, so position sizing is the only defence. The loss limit trails, intraday or at end of day depending on the plan, and it locks only after the account is 5.75% above its starting balance. Until then, every new equity high pulls the floor up behind the position.</p><p>Consistency is checked at the pass and again at each payout. The measure is the best single trade on Basic Options, the best day on Advanced and Rapid Elite, and nothing on Rapid Express. That is the closest thing the firm has to a daily rule, and it is why a single large winner is not automatically a pass.</p>",
         "why": "<p>We wrote this page because Vanquish is searched by name and because its four plans are easy to confuse. They share a target range and a 100% split, but they differ in trailing type, consistency measure and payout rhythm, and the monthly fee changes the economics of every one of them. A single page that puts the numbers side by side is more useful than another review that lists the same four names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the plan or the number of phases, and it does not change if the first attempt fails. You buy the evaluation, we trade it, you keep the account. That is the entire transaction, and it is the same whether the plan costs $79 a month or $1,499.</p>"
-  },
-  "faq": [
-    {
-      "q": "Can you pass a Vanquish challenge for me?",
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Vanquish challenge for me?",
           "a": "Yes. You buy the evaluation in your own name, we trade it to target inside the firm's loss limit for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
         },
         {
@@ -2227,6 +2227,189 @@
         {
           "q": "Does the Vanquish monthly fee continue after I pass?",
           "a": "Yes. The monthly fee continues while the funded account is active, at the same rate as the evaluation. It is charged whether or not a payout is requested, which is why the 100% profit split is not the whole economics of the account."
+        }
+      ]
+    },
+    {
+      "slug": "fintokei",
+      "name": "Fintokei",
+      "short": "Fintokei",
+      "display": "Fintokei",
+      "aliases": [
+        "Fintokei",
+        "Fintokei prop firm",
+        "fintokei challenge"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://www.fintokei.com/",
+      "platforms": "MetaTrader 4, MetaTrader 5, cTrader and TradingView",
+      "sizes": [
+        5000,
+        10000,
+        20000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "ProTrader",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Fintokei Challenge — Flat $220",
+      "description": "We pass Fintokei challenges for a flat $220 at any size: StartTrader, SwiftTrader or ProTrader. Equity-based daily limits and open-risk caps re-read first.",
+      "lede": "We pass Fintokei challenges, the Czech firm with a $5,000 entry account and a 3% open-risk rule that most traders never read. Three programs, three different jobs: StartTrader to learn the format, SwiftTrader to reach a payout fast, ProTrader for room to trade properly. Flat $220 at any size, from $5,000 to $200,000.",
+      "programs": [
+        {
+          "name": "StartTrader",
+          "market": "CFD",
+          "target1": 3,
+          "target2": null,
+          "daily": 2,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None from 21 Oct 2026",
+          "split": "80%",
+          "payout": "On demand once the minimum profit is met",
+          "notes": "One phase, a 3% target, a 2% equity-based daily limit and an 8% static floor. Bought as a single phase since 21 October 2026; older accounts ran three phases."
+        },
+        {
+          "name": "SwiftTrader",
+          "market": "CFD",
+          "target1": 6,
+          "target2": null,
+          "daily": 2,
+          "max": 3,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "40% per payout cycle",
+          "split": "90%",
+          "payout": "Instant, once 3% profit is available",
+          "notes": "The fastest payout line: a 6% target on a 3% floor, a 2% daily limit, a 3% daily profit cap and a 3% profit requirement before a payout can be requested."
+        },
+        {
+          "name": "ProTrader",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 6,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "40% per payout cycle",
+          "split": "80%",
+          "payout": "On demand, instant processing",
+          "notes": "Two phases, 8% then 6%, with a 5% daily limit and a 10% static floor. The only line with a time limit that does not expire."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Fintokei is a Czech prop firm with three programs and a rule that does most of the work of separating it from the crowd: a 3% cap on risk across open trades. That cap is not a drawdown limit, and breaching it does not close the account, which is exactly why it gets ignored until it starts affecting consistency and payouts.</p><p>Everything below was read from the firm's program pages and help centre on 6 December 2026. The programs changed in late 2026, and StartTrader's structure changed on 21 October, so the purchase date again decides which rules apply.</p>",
+        "programs": "<p>StartTrader is the entry product: a $5,000 account, a 3% target, a 2% daily limit and an 8% static floor, with a minimum of three trading days and a maximum of 60. Accounts bought from 21 October 2026 are single-phase, pay 80%, and lose the old consistency rule and instant payouts. Accounts bought before that date ran three phases with targets of 2%, 3% and 6%, a 3% daily limit and a 6% floor. Two different products share one name, so the purchase date matters.</p><p>SwiftTrader is the payout product. A single 6% target, a 3% static floor and a 2% daily limit, with a 3% profit requirement before a payout can be requested and a 3% daily profit cap. The split is 90%, the highest on the site. The small floor is the trade: a 3% maximum on the whole account is less room than most firms give for a single day.</p><p>ProTrader is the two-phase product and the one most traders should compare against a standard challenge elsewhere. 8% then 6%, a 5% daily limit and a 10% static floor, with a minimum of three trading days per phase and no maximum time limit. The daily limit is measured on equity at midnight UTC, and the floor is fixed from the starting balance.</p><p>All three share a 3% maximum risk on open trades, and all three use an equity-based daily snapshot rather than a balance-based one. The snapshot is taken every day at midnight UTC and does not include the profit or loss of positions still open, which means an open position can be losing money without appearing in the snapshot, and then count against the account once it is closed.</p><p>That snapshot has a practical consequence for anyone who holds positions overnight. The dashboard's daily loss number is computed from realised equity at midnight, so an open position that is down 2% does not appear in it until the trade is closed. The account can therefore look compliant at 00:01 UTC and breach on the next tick after the close. Sizing should assume the realised figure, not the displayed one.</p>",
+        "dollars": "<p>At $50,000 the numbers are clear enough. ProTrader's 5% daily limit is $2,500 and its 10% floor is $5,000. SwiftTrader's 2% daily limit is $1,000 and its 3% floor is $1,500. StartTrader's 2% daily limit is $1,000 and its 8% floor is $4,000, which is an unusual combination: a tight daily allowance and a wide total budget.</p><p>The 3% open-risk cap is $1,500 on a $50,000 account, across every open position combined. That is the number to watch on a multi-position method. Three trades each risking 1% are exactly at the cap, and a fourth would breach it even if all four are small by the standards of the floor.</p><p>SwiftTrader's 3% daily profit cap is the mirror image. On $50,000 it is $1,500 of profit a day, and profit beyond that does not count. A trader who makes 4% in a session has made 3% as far as the account is concerned. Combined with the 3% profit requirement before a payout, it makes the product a sequence of small, controlled days rather than one large one.</p>",
+        "lost": "<p>Fintokei accounts fail on the daily snapshot and on the open-risk cap more often than on the target. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Reading the daily limit as balance-based",
+            "p": "The daily limit is measured on equity at midnight UTC, and open trades are not included in the snapshot. A position that is deeply in the red overnight can therefore sit outside the measured figure and then count against the account the moment it is closed. The limit is not more generous than a balance-based one; it is measured at a different moment."
+          },
+          {
+            "h": "Treating the 3% open-risk rule as advisory",
+            "p": "Breaching the 3% combined open-risk cap does not close the account immediately, which makes it feel optional. In practice it triggers warnings and feeds the consistency rules, and a trader who repeatedly runs four correlated positions at 1% each is building a record the payout review will read."
+          },
+          {
+            "h": "Assuming StartTrader is still three phases",
+            "p": "Accounts bought from 21 October 2026 are single-phase with a 3% target, a 2% daily limit and an 8% floor. Accounts bought before that date ran 2%, 3% and 6% across three phases with a 3% daily limit and a 6% floor. Reviews written before the change describe a product that no longer exists."
+          },
+          {
+            "h": "Forgetting SwiftTrader's daily profit cap",
+            "p": "SwiftTrader caps profit at 3% of the account per day. A trader who has a 5% day does not bank 5%; the excess does not count. Planning a payout around one large session rather than a sequence of capped days is planning around a number the account will not recognise."
+          }
+        ],
+        "rules": "<p><strong>The daily limit resets at midnight UTC on an equity snapshot.</strong> The firm takes end-of-day equity, excludes open trades from that figure, and measures the next 24 hours against it. ProTrader accounts use 5%; SwiftTrader and current StartTrader accounts use 2%. Older StartTrader accounts used 3%.</p><p><strong>The maximum loss is static.</strong> ProTrader 10%, SwiftTrader 3%, StartTrader 8%, all fixed from the starting balance. The daily and maximum rules are monitored in parallel, and breaching either ends the phase or the account immediately.</p><p><strong>Open risk is capped at 3%.</strong> Across all open trades combined, risk cannot exceed 3% of the account. The firm describes a breach as a warning and a consistency issue rather than an instant fail, but repeated breaches are recorded and reviewed.</p><p><strong>Consistency is a payout condition, not a pass condition.</strong> On the funded accounts, no more than 40% of the profit in a payout cycle can come from one trading day. The evaluation phases do not use it on current accounts, apart from the historical StartTrader structure.</p><p><strong>Time limits differ by program.</strong> StartTrader and SwiftTrader require at least three trading days and allow a maximum of 60 calendar days. ProTrader requires at least three trading days per phase with no maximum. Once funded, the account stays active as long as at least one trade is placed every 30 days.</p><p><strong>Payout requirements.</strong> SwiftTrader unlocks a payout once 3% profit is available and processes it instantly. ProTrader and current StartTrader accounts are paid on demand subject to the consistency check. StartTrader accounts bought before 21 October 2026 had instant payouts; the current version does not.</p><p>Read together, the daily and maximum rules leave less room than the percentages suggest. ProTrader allows a 5% daily loss against a 10% floor, so two full days at the limit end the account. SwiftTrader allows a 2% daily loss against a 3% floor, so one full day plus half of another ends it. StartTrader allows 2% against 8%, which is the widest ratio of the three, but its daily figure is small enough that a single oversized position can consume it.</p>",
+        "equity": "<p>The two lines below are the same $50,000 ProTrader account and the same 8% first-phase target, separated by position size. The upper path risks 0.5% a position, accepts ten losing trades over twelve sessions, and reaches target on day fifteen. The lower path risks 1.5% on its first three trades, loses two, and is through the 5% daily limit on the third.</p><p>The entries do not change. Only the size does. A 10% floor is generous until the daily limit is measured against it, and then it is two bad days.</p>",
+        "process": "<p>The process is the same on every firm page, because the rules decide the outcome. Seven steps, in order.</p>",
+        "processSteps": [
+          "You message us on Telegram with the Fintokei program and account size you are considering, before you buy anything.",
+          "We re-read that program's page on the day, because the three lines differ in target, daily limit and payout conditions, and StartTrader changed structure in October 2026.",
+          "We tell you whether the program you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the challenge yourself, in your own name, on your own account. We do not resell accounts and we do not take the challenge fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>An 8% first phase on a $50,000 ProTrader account is $4,000, and the 6% second phase is $3,000. At 0.5% risk per position, a 1.5R winner returns 0.75%, or $375, so eleven winners cover phase one with losing trades between them. At 1% risk the same eleven arrive twice as fast and the account has half as many attempts before the 5% daily line is in play.</p><p>In instruments, 0.5% of $50,000 is $250. One standard lot of EURUSD pays about $10 a pip, so a 25-pip stop is the largest position at one lot, or 12 pips at two. On gold, a half-lot with a $5 stop risks around $250. Those are small positions relative to the account, which is what the 10% floor is for.</p><p>SwiftTrader changes the arithmetic. A 6% target on $50,000 is $3,000, reached in one phase at a 2% daily limit on a 3% floor. At 0.5% risk and 1.5R winners that is eight winners, with a daily profit cap of $1,500 and a payout requirement of $1,500 of profit. The account is built for a fast sequence of small days, not for one large one.</p><p>StartTrader is the smallest version. A 3% target on $5,000 is $150, with a 2% daily limit of $100 and an 8% floor of $400. At 0.5% risk and 1.5R winners that is four winners, and the 3% open-risk cap is $150 across every position. The dollar amounts are small enough that the rules feel abstract; they are not, because a breach at $5,000 costs the same as a breach at $50,000 in percentage terms.</p><p>The fee arithmetic is worth doing separately. At the $5,000 tier the one-time fees are $34, $44 and $49 for StartTrader, SwiftTrader and ProTrader. The flat $220 service fee is several times the challenge cost at that size, which is why the smallest account is best treated as a training format rather than as the main event. At $50,000 the fee is $329 on ProTrader and the balance is more sensible, though the service price is unchanged.</p>",
+        "sizing": "<p>The table below is the arithmetic to do before the first trade. It assumes a fixed 1.5R target, does not compound, and counts losing trades in the worst possible order. Real sequences are kinder. The point is the order of magnitude.</p><p>Two columns matter. The fourth is how many consecutive losses at a given risk reach the daily line; the fifth is how many reach the maximum. On ProTrader the fifth is exactly twice the fourth, because 10% is twice 5%. On SwiftTrader it is one and a half times, because 3% is one and a half times 2%, which is a much thinner margin.</p><p>At 0.5% risk ProTrader survives ten consecutive losses before the daily limit and twenty before the floor. SwiftTrader survives four and six. No entry quality compensates for choosing the second column, because the target can be reached over as many sessions as the trader wants and the floor cannot be reset.</p>",
+        "payout": "<p>Fintokei pays 80% on ProTrader and StartTrader and 90% on SwiftTrader. ProTrader and SwiftTrader payouts are processed instantly once the conditions are met, which is the firm's main selling point. StartTrader accounts bought before 21 October 2026 also had instant payouts; the current single-phase version does not.</p><p>The payout conditions are not the same as the pass conditions. SwiftTrader requires 3% profit to be available before a request and caps profit at 3% of the account per day. ProTrader and SwiftTrader apply a 40% consistency rule at the payout cycle: no more than 40% of the profit in the cycle can come from one trading day. That rule is checked at the request, so a single large day delays the payout rather than failing the account.</p><p>The evaluation itself does not use the consistency rule on current accounts. That is worth stating because older reviews describe a 40% rule during the phases on StartTrader, and that applied to the three-phase version. A trader reading a 2024 or early 2026 review is reading about a different product.</p><p>There is no separate minimum withdrawal quoted on the program pages, and the fee is one-time. The useful budget number is the fee at the size being bought: $34 at the $5,000 StartTrader tier, $44 at the $5,000 SwiftTrader tier, and $49 at the $5,000 ProTrader tier at the time of reading.</p><p>The 40% consistency rule is measured per payout cycle rather than across the life of the account. A cycle begins after each payout, so a single large day in one cycle does not contaminate the next. That is more forgiving than a lifetime rule, and it is the detail that makes instant payouts workable: a trader can take a payout, reset the cycle, and start again without carrying an old best day forward.</p>",
+        "handover": "<p>At target you get the account back with the statement, the phase results and the date of the pass. It stays in your name, on your email, with your payment method, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the limit sat. Retries are covered by the flat fee, so a failed attempt is not a second invoice.</p><p>The funded rules are not the evaluation rules, and the handover includes a written note of what changes: the 40% consistency rule at payout, the 3% open-risk cap, the 30-day inactivity limit and the payout conditions attached to the specific program. A pass that ignores those is a pass that produces a first request at the wrong time.</p>",
+        "fit": "<p>Three programs, three jobs. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "ProTrader",
+            "profile": "First serious evaluation, wants room",
+            "why": "An 8% then 6% target on a 10% static floor with a 5% daily limit and no maximum time limit. The most conventional and most forgiving shape Fintokei sells."
+          },
+          {
+            "program": "SwiftTrader",
+            "profile": "Wants the fastest payout and accepts a tight floor",
+            "why": "A 6% target, a 90% split and instant payouts once 3% is available. The 3% floor and 2% daily limit leave very little room for a normal losing streak."
+          },
+          {
+            "program": "StartTrader",
+            "profile": "First prop account, smallest possible spend",
+            "why": "One 3% target on a $5,000 account for a $34 fee. The 2% daily limit and 8% floor make it a genuine test rather than a free pass, and the low entry price keeps the cost of learning small."
+          },
+          {
+            "program": "ProTrader",
+            "profile": "Trades multiple positions at once",
+            "why": "The 3% open-risk cap is easier to respect on a 10% floor than on SwiftTrader's 3%, and the daily limit is measured on equity rather than balance, which suits a method that carries positions between sessions."
+          },
+          {
+            "program": "StartTrader",
+            "profile": "Wants instant payouts on a small account",
+            "why": "Not on the current version. Instant payouts on StartTrader belonged to accounts bought before 21 October 2026. A new account should be chosen for its 3% target, not for a payout feature it no longer has."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because Fintokei does not publish one per program and we do not have a sample large enough to invent one. It will not claim the service makes a challenge easy: a 2% daily limit behaves the same whoever is holding the mouse.</p><p>It will not pretend the three programs are interchangeable, and it will not treat StartTrader as one product when two versions exist. The single-phase account sold now is not the three-phase account described in older reviews, and the difference in targets, floor and payouts is large enough to change which program suits a trader.</p><p>It also will not hide the 3% open-risk cap. It is the rule most likely to be breached without a loss, and the one least likely to be read before purchase. A trader who runs several correlated positions should size them together, not separately.</p><p>Nor will it describe the programs as beginner, intermediate and advanced. StartTrader is cheap, not easy; SwiftTrader is fast, not safe; ProTrader is the most conventional and the one whose limits are easiest to size against. The right choice depends on how much room the method needs, not on how experienced the trader feels.</p><p>Finally, the challenge fee is a cost and the evaluation is simulated trading. The fee buys a chance to demonstrate a process, not a share of a fund. Budget it as a cost, and choose the program by its limits rather than by its fee.</p>",
+        "history": "<p>Fintokei is a Czech prop trading firm that runs demo-account challenges and pays performance rewards from simulated results. It publishes a free trial, a set of programs with one-time fees, and instant payouts as a headline feature. The firm's help centre is unusually detailed on the daily snapshot and the open-risk rule, which is what makes this page able to state them precisely.</p><p>The product line changed twice in 2026. StartTrader moved from three phases to one on 21 October, and the daily loss limits on several programs were adjusted across the year. The help centre keeps separate articles for accounts bought before and after those dates, which is the right way to document a rule change and the reason the purchase date appears throughout this page. The fee structure is simple: one payment at checkout, no subscription, and a free trial before the account is bought.</p><p>Accounts run from $5,000 to $200,000, with a free trial before purchase and a one-time fee rather than a subscription. The firm also documents a ProTrader Swing variant for positions held over longer horizons; it is a separate program and is not covered by this page. Its existence is a useful reminder that the program names are a family rather than a single ladder, and that the limits attached to a name can change while the name stays the same. A program name is a label, not a guarantee, and the help centre article dated after the purchase is the one that governs.</p>",
+        "instruments": "<p>Fintokei offers forex, indices, metals, energies and crypto on MetaTrader 4, MetaTrader 5, cTrader and TradingView. Scalping is permitted from five seconds, which is more permissive than most firms and consistent with the open-risk rule being the main conduct constraint rather than a holding-time rule.</p><p>The daily limit is the unusual part of the platform experience. It is calculated from an end-of-day equity snapshot at midnight UTC, and open trades are excluded from that snapshot. A position held overnight can therefore be losing money without appearing in the daily figure until it is closed, which makes the dashboard's number a guide rather than the whole picture.</p><p>Leverage is not position size. A $50,000 account can open a notional position far larger than the 5% daily limit, $2,500, can tolerate, and the 3% open-risk cap is the rule that is supposed to stop it. That cap is measured across all open positions together, so it is a portfolio constraint rather than a per-trade one.</p>",
+        "why": "<p>We wrote this page because Fintokei is searched by name and because its three programs are easy to confuse, especially with older reviews describing a StartTrader that no longer exists. The 3% open-risk cap and the equity-based daily snapshot are the two rules that decide most outcomes, and neither is prominent on the marketing pages. A single page that puts the numbers side by side is more useful than another review that lists the same three names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the program or the number of phases, and it does not change if the first attempt fails. You buy the challenge, we trade it, you keep the account. That is the entire transaction.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Fintokei challenge for me?",
+          "a": "Yes. You buy the challenge in your own name, we trade it to target inside the firm's daily limit for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which Fintokei program should I buy?",
+          "a": "For a first serious evaluation, ProTrader at 8% then 6% on a 10% static floor is the most forgiving. SwiftTrader suits a trader chasing a fast payout who can live with a 3% floor. StartTrader is the cheapest way to learn the format on a $5,000 account."
+        },
+        {
+          "q": "How many phases does Fintokei StartTrader have?",
+          "a": "One, for accounts bought from 21 October 2026: a 3% target, a 2% daily limit and an 8% static floor, with a minimum of three days and a maximum of 60. Accounts bought before that date ran three phases with 2%, 3% and 6% targets."
+        },
+        {
+          "q": "Is Fintokei drawdown static or trailing?",
+          "a": "Static on all three current programs: 10% on ProTrader, 3% on SwiftTrader and 8% on StartTrader, all fixed from the starting balance. The daily limit is separate and is measured on an end-of-day equity snapshot at midnight UTC."
+        },
+        {
+          "q": "What is the Fintokei 3% open-risk rule?",
+          "a": "The combined risk across all open trades cannot exceed 3% of the account. A breach is treated as a warning and a consistency issue rather than an instant failure, but repeated breaches are recorded and reviewed at payout."
+        },
+        {
+          "q": "How do Fintokei payouts work?",
+          "a": "The split is 80% on ProTrader and StartTrader and 90% on SwiftTrader. SwiftTrader requires 3% profit before a request and caps profit at 3% per day. ProTrader and SwiftTrader apply a 40% consistency rule per payout cycle, and payouts are processed instantly once the conditions are met."
+        },
+        {
+          "q": "Does Fintokei have a time limit?",
+          "a": "StartTrader and SwiftTrader allow a minimum of three trading days and a maximum of 60 calendar days. ProTrader requires at least three trading days per phase with no maximum. Funded accounts stay active with at least one trade every 30 days."
+        },
+        {
+          "q": "Does Fintokei cap daily profit?",
+          "a": "On SwiftTrader, yes: profit is capped at 3% of the account per day, and anything above that does not count. ProTrader and StartTrader do not use a daily profit cap, but both apply a 40% consistency rule per payout cycle on the funded account."
+        },
+        {
+          "q": "Are Fintokei fees refundable?",
+          "a": "The fee is one-time, and the program pages do not describe a refund. At the $5,000 tier the fees were $34 for StartTrader, $44 for SwiftTrader and $49 for ProTrader at the time of reading. Budget the fee as a cost."
         }
       ]
     }
