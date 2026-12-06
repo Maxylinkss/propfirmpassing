@@ -248,7 +248,7 @@
       "headlineSize": 100000,
       "assumedRR": 1.5,
       "title": "We Pass Your Blue Guardian Prop Firm Challenge — Flat $220",
-      "description": "We pass Blue Guardian prop firm challenges for a flat $220 at any account size, from $5,000 to $400,000, on the one-step, two-step or futures line. Rules re-read before we start.",
+      "description": "We pass Blue Guardian prop firm challenges for a flat $220 at any size, $5,000 to $400,000, on the one-step, two-step or futures line.",
       "lede": "We pass Blue Guardian challenges, also written Blue Guardian Prop and blueguardian. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement that proves it. Flat $220 at any size, from $5,000 to $400,000.",
       "programs": [
         {
@@ -407,7 +407,7 @@
       "headlineSize": 50000,
       "assumedRR": 1.5,
       "title": "We Pass Your Maven Trading Prop Firm Challenge — Flat $220",
-      "description": "We pass Maven Trading prop firm challenges for a flat $220 at any account size, from $2,000 to $100,000, on the one-step, two-step, three-step or instant line. Rules re-read before we start.",
+      "description": "We pass Maven Trading prop firm challenges for a flat $220 at any size, $2,000 to $100,000, on the one-step, two-step, three-step or instant line.",
       "lede": "We pass Maven Trading challenges, usually just called Maven. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $2,000 to $100,000.",
       "programs": [
         {
@@ -589,7 +589,7 @@
       "headlineSize": 50000,
       "assumedRR": 1.5,
       "title": "We Pass Your Equity Edge Prop Firm Challenge — Flat $220",
-      "description": "We pass Equity Edge prop firm challenges for a flat $220 at any account size, from $2,500 to $100,000, on the Legacy, Swift or Flagship line. Rules re-read before we start.",
+      "description": "We pass Equity Edge prop firm challenges for a flat $220 at any size, $2,500 to $100,000, on the Legacy, Swift or Flagship line.",
       "lede": "We pass Equity Edge challenges, also written equityedge. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $2,500 to $100,000.",
       "programs": [
         {
@@ -1619,6 +1619,614 @@
         {
           "q": "Is the Funded Room challenge fee refundable?",
           "a": "No. The terms state that challenge fees are non-refundable on every product, including where an account is failed or the trader changes their mind. That is different from several firms on this site and should be budgeted before the purchase."
+        }
+      ]
+    },
+    {
+      "slug": "atlasfunded",
+      "name": "Atlas Funded",
+      "short": "Atlas",
+      "display": "Atlas Funded",
+      "aliases": [
+        "Atlas Funded",
+        "Atlas",
+        "atlas funded prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://atlasfunded.com/",
+      "platforms": "MetaTrader 5, TradeLocker and Match-Trader",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000,
+        300000,
+        400000
+      ],
+      "headlineProgram": "2-Step",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Atlas Funded Challenge — Flat $220",
+      "description": "We pass Atlas Funded challenges for a flat $220 at any size: Instant Zero, Instant Funded, 1-Step, 1-Step Pro, 2-Step, 2-Step Pro or Access. Rules re-read first.",
+      "lede": "We pass Atlas Funded challenges, also searched as Atlas: seven programs across two instant accounts, four evaluations and a $5 Access route. You buy the challenge in your own name, we trade it to target under the firm's published risk settings, and you get the account back with the statement. Flat $220 at any size, from $5,000 to $400,000.",
+      "programs": [
+        {
+          "name": "Instant Zero",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": null,
+          "max": 4,
+          "maxType": "EOD trailing",
+          "minDays": 5,
+          "consistency": "None",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "Funded from the first trade, no target, no daily limit and no consistency rule. The only program here where a best day cannot delay a payout."
+        },
+        {
+          "name": "Instant Funded",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "trailing, locks at breakeven",
+          "minDays": 5,
+          "consistency": "20%",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "No target, a 3% daily limit and a 5% intraday trailing floor that locks at breakeven. The largest instant account runs to $400,000."
+        },
+        {
+          "name": "1-Step",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 4,
+          "max": 7,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "A 10% target on a 7% static floor and a 4% daily limit, with three qualifying days in the evaluation and five per payout cycle once funded."
+        },
+        {
+          "name": "1-Step Pro",
+          "market": "CFD",
+          "target1": 8,
+          "target2": null,
+          "daily": null,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "No daily loss limit in the evaluation, an 8% target on a 6% static floor, and a 15% share of evaluation profit paid with the third reward."
+        },
+        {
+          "name": "2-Step",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "The widest floor on the site: 8% then 5% on a 10% static floor with a 5% daily limit. The most forgiving shape for a first evaluation."
+        },
+        {
+          "name": "2-Step Pro",
+          "market": "CFD",
+          "target1": 7,
+          "target2": 4,
+          "daily": null,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "90%",
+          "payout": "14 days, then every 14",
+          "notes": "Lower targets, a tighter 8% floor and no daily limit in the evaluation. Two qualifying days per phase, three per funded payout cycle."
+        },
+        {
+          "name": "Access",
+          "market": "CFD",
+          "target1": 3,
+          "target2": null,
+          "daily": 5,
+          "max": 10,
+          "maxType": "trailing, equity",
+          "minDays": null,
+          "consistency": "20% once funded",
+          "split": "90%",
+          "payout": "First after 28 days, then every 14",
+          "notes": "Pay $5 to start, a 3% target, then pay the funded fee only if you pass. The floor tightens from 10% trailing to 6% trailing once funded."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Atlas Funded sells seven programs and publishes the risk settings its engine actually uses, which is rarer than it should be. Two are instant accounts with no target, four are evaluations, and one, Access, costs $5 to start and charges the funded fee only if the evaluation is passed. The names are close enough to be confusing: 1-Step and 1-Step Pro, 2-Step and 2-Step Pro, and two instant accounts whose floors move in different ways.</p><p>Everything below was read from the firm's public program comparison and rule pages on 6 December 2026. The figures are the ones the firm says its risk engine enforces, not marketing percentages.</p>",
+        "programs": "<p>The simplest distinction is between the standard and Pro evaluations. Standard versions carry higher targets and wider floors: 1-Step is 10% on a 7% static floor, 2-Step is 8% then 5% on a 10% floor. Pro versions trade the floor for a lower target and remove the daily loss limit during the evaluation: 1-Step Pro is 8% on a 6% floor, 2-Step Pro is 7% then 4% on an 8% floor. No daily limit sounds like more room, and it is, but the floor is proportionally tighter, so one bad session can still end the account.</p><p>The daily limits on the standard models are 4% on 1-Step and 5% on 2-Step. Both are static, and both are calculated from the previous day's highest equity or balance, whichever is higher, resetting at midnight UTC. That basis is stricter than a starting-balance limit, because a day that runs up and then gives back profit can finish above its start and still have set the next day's floor from the high.</p><p>The two instant accounts are not variations on the same product. Instant Zero has no daily limit, no consistency rule and a 4% floor that trails at end of day only. Instant Funded has a 3% daily limit, a 20% consistency rule and a 5% floor that trails intraday but locks at breakeven. Zero is the payout-friendly one; Funded is the one with a daily habit built into its rules.</p><p>Access is the odd product and the cheapest entry point. Five dollars starts a one-phase evaluation with a 3% target on a 10% trailing floor and a 5% daily limit that itself trails at end of day. Pass, and the funded account keeps a 6% trailing floor, a 3% daily limit, a 20% consistency rule and a first payout after 28 days. The rest of the fee is only paid if the target is reached.</p>",
+        "dollars": "<p>Percentages are the right unit for Atlas because almost every program is defined in them. At $50,000, the 2-Step's 5% daily limit is $2,500 and its 10% floor is $5,000. The 1-Step's 4% daily limit is $2,000 and its 7% floor is $3,500. The Pro versions invert the ratio: 2-Step Pro has no daily limit in the evaluation but only an 8% floor, $4,000, while 1-Step Pro has a 6% floor, $3,000.</p><p>Read the daily column as a session budget and the maximum column as the account's life. The standard 2-Step gives two full days at the daily limit before the floor is reached. The standard 1-Step gives under two. The Pro models give no daily budget at all during the evaluation, which means the floor is the only thing standing between a bad afternoon and a failed account.</p><p>The instant accounts work differently because there is no target. On Instant Funded at $50,000, the 3% daily limit is $1,500 and the 5% trailing floor is $2,500. Because the floor trails intraday and locks at breakeven, a winning position that is given back can tighten the distance to the floor without any realised loss. Instant Zero is the same account without the daily limit and with an end-of-day trail, which is a materially different risk shape at the same headline size.</p>",
+        "lost": "<p>Atlas accounts are lost on the floor more often than on the target, and the trailing programs fail in ways the static ones cannot. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Reading the daily limit as a starting-balance number",
+            "p": "Atlas calculates the daily limit from the previous day's highest equity or balance, whichever is higher. A day that touches $53,000 and closes at $51,200 has set tomorrow's floor from $53,000, not from $51,200. Traders who assume the limit resets from the closing balance give back a large cushion without ever breaching the rule that day, and then find the next day's allowance is smaller than expected."
+          },
+          {
+            "h": "Treating a trailing floor as static",
+            "p": "Instant Funded and Access both trail, one intraday and one on equity. A trader who is up 3% and gives it back has moved the floor up behind the position. The static evaluation models do not behave this way, which is why a method that survives 2-Step can fail on Instant Funded without a single new loss."
+          },
+          {
+            "h": "Using the Pro evaluation's missing daily limit as a licence",
+            "p": "1-Step Pro and 2-Step Pro have no daily loss limit during the evaluation, but they carry 6% and 8% static floors. A trader who risks 2% a trade because there is no daily line can lose the account in four consecutive losses on 2-Step Pro and three on 1-Step Pro. The floor is not suspended, only the daily checkpoint is."
+          },
+          {
+            "h": "Ignoring the Atlas Protector",
+            "p": "On funded accounts, a net floating loss of 2% of the initial balance closes all positions and cuts the split to 50% on the first trigger. A second trigger ends the account. That rule is measured on open positions, not realised loss, so a trade that recovers can still have cost half the split."
+          }
+        ],
+        "rules": "<p><strong>The daily limit resets at midnight UTC from the previous day's high.</strong> Atlas measures it against the higher of the previous day's highest equity or closing balance. That is the rule to internalise before sizing anything, because it makes an intraday round trip more expensive than a flat day.</p><p><strong>Static means fixed from the starting balance.</strong> The 1-Step, 2-Step and both Pro evaluations use static floors. Instant Funded trails intraday and locks at breakeven; Instant Zero trails at end of day; Access trails on equity and tightens from 10% to 6% once funded. The type is listed on every program for a reason.</p><p><strong>Payouts re-anchor the floor on standard models.</strong> After a payout, the standard programs re-anchor drawdown to the new balance, while the Pro models keep the floor where it started. That is the most consequential difference between Standard and Pro after the pass, and it is not visible from the target percentages.</p><p><strong>Funded accounts carry four extra protections.</strong> A 2% net floating loss triggers the Atlas Protector; profit from trades opened or closed within five minutes of high-impact news is deducted; profit from short trades closed inside three minutes is deducted; and reaching 80% margin usage closes all positions and deducts the profit. None of these appear on the evaluation.</p><p><strong>No-stop-loss trading is monitored.</strong> On funded CFD accounts and forex evaluations, if more than 80% of 20 or more trades have no stop loss, the account is flagged; if it is still above 80% after a seven-day hold, it does not pass. The rule is about the habit, not a single trade.</p><p><strong>Inactivity and fees.</strong> Accounts inactive for 30 days are closed, apart from Instant Zero. Evaluation fees are refunded as Atlas Balance with the third consecutive payout, not as cash and not on the first one.</p>",
+        "equity": "<p>The two lines below are the same $50,000 2-Step account, the same 8% first-phase target and the same trader, separated by position size. The upper path risks 0.5% a position, absorbs ten losing trades across twelve sessions, and reaches target on day fifteen. The lower path risks 1.5% on its first three trades, loses two, and is through the 5% daily limit on the third.</p><p>The entries do not change. Only the size does. The rulebook is indifferent to the quality of the analysis and entirely attentive to how much was at risk when it was wrong.</p>",
+        "process": "<p>The process is the same on every firm page, because the rules decide these accounts. Seven steps, in order.</p>",
+        "processSteps": [
+          "You message us on Telegram with the Atlas program and account size you are considering, before you buy anything.",
+          "We re-read that program's page on the day, because the standard and Pro lines differ in drawdown type, daily limits and what happens to the floor after a payout.",
+          "We tell you whether the program you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the challenge yourself, in your own name, on your own account. We do not resell accounts and we do not take the challenge fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>An 8% first phase on a $50,000 2-Step account is $4,000, and the 5% second phase is $2,500. At 0.5% risk per position, a 1.5R winner returns 0.75%, or $375, so eleven winners cover phase one with losing trades in between. At 1% risk the same eleven arrive twice as fast and the account has half as many attempts before the 5% daily line is in play.</p><p>In instruments, 0.5% of $50,000 is $250. One standard lot of EURUSD pays about $10 a pip, so a 25-pip stop is the largest position at one lot, or 12 pips at two. On gold, a half-lot with a $5 stop risks around $250. Those are small positions relative to the account, which is exactly the point of a 10% floor.</p><p>The Pro line changes the arithmetic without changing the discipline. 2-Step Pro's 7% first phase on $50,000 is $3,500 at a 4% second phase, on an 8% floor and no daily limit. At 0.5% risk and 1.5R winners that is ten winners for phase one. The absence of a daily line does not make the account safer: the floor is $4,000, which is eight consecutive losses at 1% risk.</p><p>The instant accounts have no target, so the arithmetic is runway. Instant Funded at $50,000 has a $1,500 daily limit and a $2,500 trailing floor. Instant Zero has no daily limit and a $2,000 end-of-day trailing floor. On both, the question is not how many winners are needed but how many losing decisions the floor can absorb before the trail catches up with the balance.</p>",
+        "sizing": "<p>The table below is the arithmetic to do before the first trade. It assumes a fixed 1.5R target, does not compound, and counts losing trades in the worst possible order. Real sequences are kinder. The point is the order of magnitude.</p><p>Two columns matter. The fourth is how many consecutive losses at a given risk reach the daily line; the fifth is how many reach the static floor. On the standard 2-Step the fifth is exactly twice the fourth. On the 1-Step it is less than twice, because 4% daily against a 7% floor leaves less than two full daily budgets.</p><p>At 0.5% risk the 2-Step survives ten consecutive losses before the daily limit and twenty before the floor. At 1.5% it survives three and six. No entry quality compensates for choosing the second column, because a target can be reached over as many sessions as the trader wants and a floor cannot be reset.</p>",
+        "payout": "<p>Atlas pays 90% on every program, with 100% available as an add-on. The first payout opens 14 days after the funded account is created on everything except Access, which waits 28 days; after that the cycle repeats every 14 days. Qualifying days are required: five at 0.5% or more per cycle on the standard 1-Step and 2-Step, three on the Pro models, five at 1% or more on the instant accounts and three at 0.5% on Access.</p><p>The payout threshold is $100. Crypto withdrawals up to $1,000 carry no fee and are quoted within four hours; amounts over $1,000 must go through Rise, which costs $50 and is also quoted within four hours. Add-ons can shorten the cycle: Weekly brings the first payout to 21 days and then every seven, and Daily Payouts on the Pro models opens the first payout after seven days with three qualifying days, then one qualifying day before each request after that.</p><p>The floor's behaviour after a payout is the detail that separates the lines. Standard programs re-anchor drawdown to the new balance, so a withdrawal resets the cushion rather than shrinking it. Pro programs keep the floor where it started, which means a withdrawal leaves less room than the balance implies. Neither is better in the abstract; they suit different withdrawal habits.</p><p>Evaluation fees come back as Atlas Balance with the third consecutive payout, not as cash and not on the first one. The Pro models also share evaluation profit: 1-Step Pro pays 15% of evaluation profit, and 2-Step Pro pays 5% of phase one and 10% of phase two, all with the third reward. Those are unusual terms and worth pricing before choosing a Pro over a standard account.</p>",
+        "handover": "<p>At target you get the account back with the statement, the phase results and the date of the pass. It stays in your name, on your email, with your payment method, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the limit sat. Retries are covered by the flat fee, so a failed attempt is not a second invoice.</p><p>The funded rules are not the evaluation rules, and the handover includes a written note of what changes: the four funded protections, the payout cycle and, on the standard models, the fact that a payout re-anchors the floor. A pass that ignores those is a pass that produces a first request at the wrong time.</p>",
+        "fit": "<p>Seven programs is enough choice to make the wrong one easy to buy. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "2-Step",
+            "profile": "First evaluation, wants the widest floor",
+            "why": "A 10% static floor against an 8% then 5% target at a 5% daily limit is the most forgiving shape Atlas sells, and it re-anchors after a payout rather than leaving the floor behind."
+          },
+          {
+            "program": "1-Step Pro",
+            "profile": "Trades without a daily stop, wants a lower target",
+            "why": "No daily loss limit in the evaluation and an 8% target on a 6% floor. Only take it if the stop is internal, because the rulebook will not provide one during the evaluation."
+          },
+          {
+            "program": "Instant Zero",
+            "profile": "Wants to be paid on a best day",
+            "why": "No target, no daily limit, no consistency rule and a 4% end-of-day trailing floor. The cleanest instant account on the site, and the only one where a single large day cannot delay a payout."
+          },
+          {
+            "program": "Access",
+            "profile": "Wants the smallest possible upfront risk",
+            "why": "Five dollars starts a 3% target, and the funded fee is only paid on a pass. The trade-off is a trailing floor that tightens from 10% to 6% once funded and a 28-day first payout."
+          },
+          {
+            "program": "2-Step Pro",
+            "profile": "Wants fast payout cycles after a pass",
+            "why": "Three qualifying funded days per cycle instead of five, with no daily limit in the evaluation. The 8% floor and the fixed post-payout floor are the cost."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because Atlas does not publish one per program and we do not have a sample large enough to invent one. It will not claim the service makes a challenge easy: a 5% daily limit behaves the same whoever is holding the mouse.</p><p>It will not pretend the seven programs are variations on one product. The drawdown type changes between static, intraday trailing and end-of-day trailing; the daily limit changes basis and sometimes disappears; and the floor either re-anchors after a payout or does not. Those are the differences that decide whether an account survives a normal losing week.</p><p>It also will not hide the protections that arrive once funded. The 2% floating-loss trigger, the five-minute news deduction, the three-minute short-trade deduction and the 80% margin rule are all funded-side rules, and a trader who passes without reading them can lose half a split to a trade that recovered.</p><p>Finally, the fee is refunded as Atlas Balance on the third payout, not as cash on the first. That is a real difference from firms that refund at the pass, and it belongs in the budget rather than in the small print.</p>",
+        "history": "<p>Atlas Funded is the trading name of Atlas Vanquish FZCO, with Atlas Funded LTD registered in Saint Lucia and additional offices in England and Dubai. The site describes a simulated trading environment with real payouts and publishes its rule set through a public documentation site that states the figures are read from the risk engine. That documentation is more specific than most firms' marketing pages, and it is the source this page used.</p><p>The product line has changed recently: the Pro models replaced the Daily programs on 11 November 2026, and accounts bought before then keep their original rules. That is a good reason to check the purchase date against the rule set rather than assuming the current page describes an older account.</p><p>The firm's size range runs from $5,000 to $400,000, which is the widest on this site, and the instant line is the only place the top of that range is available without an evaluation.</p>",
+        "instruments": "<p>Atlas offers forex, metals, indices, commodities and crypto on MetaTrader 5, TradeLocker and Match-Trader, with identical rules across the three. Leverage runs up to 1:100, except Access funded accounts on MetaTrader 5, which run at 1:50. Expert advisors are allowed, and overnight and weekend holding are allowed on every program.</p><p>The restrictions are concentrated on the funded side. News profit within five minutes of a high-impact event is deducted rather than banned; short trades closed inside three minutes have their profit deducted; and margin usage at 80% closes all positions and deducts the profit. The platform will not stop any of that, so the rulebook is the only guard.</p><p>Leverage is not position size. At 1:100 a $50,000 account can open a notional position far larger than the 5% daily limit, $2,500, can tolerate. Sizing to the daily limit rather than to the leverage is the whole job, and it is the same job on every program on this page.</p>",
+        "why": "<p>We wrote this page because Atlas Funded is searched by name and because its seven programs are easy to confuse. The standard and Pro lines differ in targets, floors, daily limits and post-payout behaviour, and the two instant accounts differ mainly in whether the floor trails and whether there is a daily limit. A single page that puts the numbers side by side is more useful than another review that lists the same seven names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the program or the number of phases, and it does not change if the first attempt fails. You buy the challenge, we trade it, you keep the account. That is the entire transaction.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass an Atlas Funded challenge for me?",
+          "a": "Yes. You buy the challenge in your own name, we trade it to target under the firm's published risk settings for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which Atlas Funded program should I buy?",
+          "a": "For a first evaluation, 2-Step at 8% then 5% on a 10% static floor is the most forgiving. For a lower target and no daily limit in the evaluation, 1-Step Pro at 8% on a 6% floor. For no evaluation at all, Instant Zero, which has no daily limit and no consistency rule."
+        },
+        {
+          "q": "What is the difference between Atlas standard and Pro programs?",
+          "a": "Pro versions carry lower targets (1-Step 8% instead of 10%, 2-Step 7% then 4% instead of 8% then 5%), tighter static floors (6% and 8% instead of 7% and 10%), no daily loss limit during the evaluation, fewer qualifying days and a floor that stays where it started after a payout instead of re-anchoring."
+        },
+        {
+          "q": "Is Atlas Funded drawdown static or trailing?",
+          "a": "It depends on the program. 1-Step, 2-Step, 1-Step Pro and 2-Step Pro are static from the starting balance. Instant Funded trails intraday and locks at breakeven; Instant Zero trails at end of day; Access trails on equity and tightens from 10% to 6% once funded."
+        },
+        {
+          "q": "How does the Atlas daily loss limit work?",
+          "a": "It is calculated from the previous day's highest equity or closing balance, whichever is higher, and resets at midnight UTC. Breaching it closes the account immediately. The Pro models have no daily limit during the evaluation but a 4% static limit once funded."
+        },
+        {
+          "q": "How do Atlas Funded payouts work?",
+          "a": "The first payout opens 14 days after the funded account is created, except Access at 28 days, then every 14 days. Qualifying days are required: five at 0.5% on standard accounts, three on Pro, five at 1% on instant accounts. The minimum is $100; crypto up to $1,000 is free, amounts over $1,000 go through Rise with a $50 fee."
+        },
+        {
+          "q": "What is the Atlas Protector?",
+          "a": "On funded accounts, a net floating loss of 2% of the initial balance across open positions closes all trades and cuts the profit split to 50% on the first trigger. A second trigger breaches the account. It is measured on open positions, so a trade that later recovers can still have cost half the split."
+        },
+        {
+          "q": "Is the Atlas Funded fee refundable?",
+          "a": "Yes, as Atlas Balance rather than cash, and only with the third consecutive payout. The Pro models also pay a share of evaluation profit with the third reward: 15% on 1-Step Pro, and 5% of phase one plus 10% of phase two on 2-Step Pro."
+        }
+      ]
+    },
+    {
+      "slug": "brightfunded",
+      "name": "BrightFunded",
+      "short": "BrightFunded",
+      "display": "Bright Funded",
+      "aliases": [
+        "BrightFunded",
+        "Bright Funded",
+        "bright funded prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://brightfunded.com/",
+      "platforms": "MetaTrader 5, cTrader and DXtrade",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "2-Step Bright",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your BrightFunded Challenge — Flat $220",
+      "description": "We pass BrightFunded challenges for a flat $220 at any size: 1-Step Daily, 2-Step Bright or Instant. Rules and payout cycles re-read first.",
+      "lede": "We pass BrightFunded challenges, also written Bright Funded: three CFD models, one of which pays out daily and one of which has no evaluation at all. You buy the challenge in your own name, we trade it to target inside the firm's daily limit, and you get the account back with the statement. Flat $220 at any size, from $5,000 to $200,000.",
+      "programs": [
+        {
+          "name": "1-Step Daily",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "trailing, locks at start",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "Any day from the first funded day",
+          "notes": "One 10% target, a 3% daily limit and a 6% floor that trails in real time on equity and stops at the starting balance. The fastest route on the site."
+        },
+        {
+          "name": "2-Step Bright",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "14 days after first funded trade, then every 14",
+          "notes": "Two phases with three profitable days each, a 4% daily limit and an 8% static floor. The most room on the menu and the slowest payout cycle."
+        },
+        {
+          "name": "Instant",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "trailing, locks at start",
+          "minDays": null,
+          "consistency": "15%",
+          "split": "90% (100% add-on)",
+          "payout": "When payout requirements are met",
+          "notes": "No evaluation. A 3% daily limit, a 5% trailing floor, a 1% maximum floating loss across open positions and no weekend holding."
+        }
+      ],
+      "copy": {
+        "intro": "<p>BrightFunded sells three CFD accounts and a separate futures line, and the three are not variations on one product. 1-Step Daily is a single 10% target with a trailing floor and payouts from the first funded day. 2-Step Bright is two phases with a static floor and a 14-day payout cycle. Instant skips the evaluation entirely, tightens the funded rules and adds a 1% floating-loss cap.</p><p>Everything below was read from the firm's own model articles on 6 December 2026. The models replaced the older plan set on 16 November 2026, and accounts bought before that date keep their old rules, so the purchase date matters as much as the model name.</p>",
+        "programs": "<p>The single-phase model is built for speed. A 10% target at a 3% daily limit, no minimum trading days and no consistency rule. The floor is 6% and it trails in real time on equity, which means an open position that runs into profit raises the floor before the trade is closed. Once the floor reaches the starting balance it stops moving, so a funded account that has made 6% becomes a static account from that point on.</p><p>The two-phase model is built for room. 8% then 5%, with three profitable days in each phase at 0.5% or more net profit, a 4% daily limit and an 8% static floor. The static floor is the important part: it never follows profit, so a trader who is up 5% still has the full 8% cushion under the original balance, and a trader who gives profit back has only the market to blame.</p><p>The instant model has no target and no phase, but it is not the easier product. A 3% daily limit, a 5% trailing floor that stops at the starting balance, a 1% maximum floating loss across all open positions, a 15% consistency rule and no weekend holding. The 90% split, rising to 100% with an add-on, is the highest on the site, and the rules attached to it are the tightest.</p><p>The daily limit is calculated on the higher of balance or equity at the start of the day and resets between 23:30 and 23:59 CET, during the rollover. That is a narrower reset window than most firms use and a different cut-off from the midnight UTC used elsewhere. A position held through the rollover is measured against the new day's line from the moment it resets.</p>",
+        "dollars": "<p>At $50,000 the numbers are legible. The 2-Step Bright daily limit is 4%, or $2,000, and its floor is 8%, or $4,000. The 1-Step Daily daily limit is 3%, or $1,500, and its floor is 6%, $3,000. In both cases the floor is twice the daily limit, which gives the account two full losing days before it is gone, and only if neither day is followed by a partial recovery that uses up the remainder.</p><p>The trailing models are where the dollar arithmetic changes. On 1-Step Daily, a position that goes $2,000 into profit raises the floor by $2,000 while it is open. If the position is then closed at breakeven, the floor stays where the peak put it. That is not a loss in the account, but it is a loss of room, and room is the thing the account is made of.</p><p>The instant account adds a third number that the evaluation models do not have. A 1% maximum floating loss on a $50,000 account is $500 across every open position combined. A trader running three positions at $300 of open loss each has breached the rule before any of them is closed, even if all three later turn into winners.</p>",
+        "lost": "<p>BrightFunded accounts fail on the daily limit or on the funded-side rules that arrive after the target. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Treating the trailing floor as static",
+            "p": "1-Step Daily and Instant both trail. A position that moves into profit pulls the floor up behind it, and closing at breakeven does not move the floor back down. Traders who plan their risk from the original balance find that a good open trade has quietly halved their remaining room."
+          },
+          {
+            "h": "Using the instant account's split as a reason to ignore its rules",
+            "p": "The instant account pays 90% rather than 80%, and 100% with an add-on. It also caps combined floating loss at 1%, forbids weekend holding, restricts news from day one and applies a 15% consistency rule. The higher split is paid for by a narrower set of permissions, not by a better account."
+          },
+          {
+            "h": "Missing the profitable-day definition",
+            "p": "2-Step Bright requires three profitable days per phase, and a day only counts when it closes with at least 0.5% net profit. A week of small green days that never reach 0.5% does not satisfy the requirement, even though the balance is up. The target can be reached while the minimum-day count is still short."
+          },
+          {
+            "h": "Assuming every model resets at the same time",
+            "p": "The daily limit resets between 23:30 and 23:59 CET, not at midnight UTC and not at the New York close. A trader who sizes the day around a midnight reset can be caught by a rollover that has already started, especially on a Friday when the window meets the weekend close."
+          }
+        ],
+        "rules": "<p><strong>The daily limit is measured from the higher of balance or equity at the start of the day.</strong> BrightFunded resets it between 23:30 and 23:59 CET. If equity is above balance because of an open winner, the day's allowance is calculated from the equity figure. That is a stricter basis than a balance-only limit.</p><p>It also means the reset time is part of the risk model. A trader in New York sees the rollover in the early evening, a trader in London sees it after the European close, and a trader in Asia sees it in the morning. Positions held through 23:30 CET are measured against the new day from that moment, so a stop placed just below the old line can be inside the new one without any price movement at all.</p><p><strong>Trailing floors lock at the starting balance.</strong> On 1-Step Daily and Instant, the 6% and 5% floors trail in real time on equity and stop moving once they reach the original balance. After that the account behaves like a static one at breakeven. Before that, every new equity high pulls the floor up.</p><p><strong>The instant account caps floating loss at 1%.</strong> Across all open positions combined, a floating loss of 1% of the starting size is a breach, regardless of whether the positions later recover. This rule does not exist on the evaluation models, which is why an instant account is not simply a faster route to the same place.</p><p><strong>Consistency only applies to the instant model.</strong> The 15% rule limits the best day's share of total profit at payout time. The two evaluation models have no consistency rule at all, which is unusual for a firm that also runs a daily-payout product.</p><p><strong>Weekend and news rules differ by model.</strong> Overnight and weekend holding are allowed on 1-Step Daily and 2-Step Bright, and news is allowed during their evaluations but restricted once funded. The instant account allows overnight holding but closes anything still open at the Friday market close, and restricts news from day one.</p><p><strong>Fees, refunds and the reward.</strong> The account fee is refundable with the first payout on the plans that carry the add-on. Both evaluation models also pay a 15% evaluation reward, which is a share of the simulated gain made during the evaluation rather than a discount on the fee.</p>",
+        "equity": "<p>The two lines below are the same $50,000 2-Step Bright account, the same 8% first-phase target and the same trader, separated by position size. The upper path risks 0.5% a position, absorbs ten losing trades over twelve sessions, and reaches target on day fifteen. The lower path risks 1.5% on its first three trades, loses two, and is through the 4% daily limit on the third.</p><p>The entries are identical. Only the size changes. The rulebook does not assess the analysis, only what was at risk when it was wrong.</p>",
+        "process": "<p>The process is the same on every firm page, because the rules decide the outcome. Seven steps, in order.</p>",
+        "processSteps": [
+          "You message us on Telegram with the BrightFunded model and account size you are considering, before you buy anything.",
+          "We re-read that model's article on the day, because the trailing, static and instant lines have different floors and different funded permissions.",
+          "We tell you whether the model you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the challenge yourself, in your own name, on your own account. We do not resell accounts and we do not take the challenge fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>An 8% first phase on a $50,000 2-Step Bright account is $4,000, and the 5% second phase is $2,500. At 0.5% risk per position, a 1.5R winner returns 0.75%, or $375, so eleven winners cover phase one with losing trades between them. At 1% risk the same eleven arrive twice as fast and the account has half as many attempts before the 4% daily line is in play.</p><p>In instruments, 0.5% of $50,000 is $250. One standard lot of EURUSD pays about $10 a pip, so a 25-pip stop is the largest position at one lot, or 12 pips at two. On gold, a half-lot with a $5 stop risks around $250. Those are small positions relative to the account, which is what an 8% cushion is for.</p><p>The single-phase model changes the arithmetic without changing the discipline. A 10% target on $50,000 is $5,000, reached in one phase at a 3% daily limit and a 6% floor. At 0.5% risk and 1.5R winners that is fourteen winners, with no second phase to reset the account and a floor half the size of the two-phase model's.</p><p>The instant account has no target, so the arithmetic is runway. At $50,000 the daily limit is $1,500 and the trailing floor is $2,500, and the 1% floating cap is $500. Three open positions at $200 of combined unrealised loss would be inside the cap; at $600 they would not, even if all three later recovered.</p><p>There is a second arithmetic on the single-phase model that is easy to miss. Because the floor trails in real time on equity, an open winner can raise the floor above the entry stop before the trade is closed. On a $50,000 account, a position that runs $1,500 into profit lifts the floor by $1,500. If the trade is then closed at breakeven, the account has lost no money and $1,500 of room. Sizing the position so that the stop sits below the original floor, not the trailed one, is the only way to avoid that.</p>",
+        "sizing": "<p>The table below is the arithmetic to do before the first trade. It assumes a fixed 1.5R target, does not compound, and counts losing trades in the worst possible order. Real sequences are kinder. The point is the order of magnitude.</p><p>Two columns matter. The fourth is how many consecutive losses at a given risk reach the daily line; the fifth is how many reach the maximum. On 2-Step Bright the fifth is exactly twice the fourth, because 8% is twice 4%. On 1-Step Daily it is also twice, because 6% is twice 3%.</p><p>At 0.5% risk the 2-Step Bright survives eight consecutive losses before the daily limit and sixteen before the floor. At 1.5% it survives two and five. No entry quality compensates for choosing the second column, because the target can be reached over as many sessions as the trader wants and the floor cannot be reset.</p>",
+        "payout": "<p>BrightFunded pays 80% on the evaluation models, rising to 90% with an add-on, and 90% on the instant account, rising to 100% with an add-on. The split can also be scaled toward 100% through the firm's scaling plan. The 15% evaluation reward is separate from the split and is paid on the simulated gains from the evaluation itself. A trader weighing BrightFunded against a firm with a 90% headline should price the add-on and the reward together, because the 80% base is not the number that will be paid if the checkout includes the upgrade.</p><p>The monthly equivalent matters here too. The evaluation fee is one-time, but the payout cycle decides how long the capital is committed: a 14-day cycle on 2-Step Bright means at least a fortnight between the first funded trade and the first request, and a daily cycle on 1-Step Daily means the account can be settled and replaced the same week.</p><p>The payout cycles are the clearest reason to choose between the models. 1-Step Daily can be requested on any day from the first funded trading day, and each payout issues a new account. 2-Step Bright opens 14 calendar days after the first funded trade and then every 14 days, or every seven with the weekly add-on. The instant account opens when its payout requirements are met, which includes the 15% consistency rule and the other funded conditions.</p><p>There is no minimum payout quoted on the model pages, and payouts are made after KYC and a risk-team security check at the pass. The account fee refund is an add-on bought at checkout and is paid back with the first payout, not automatically on every model.</p><p>Two details matter after the first payout. On 1-Step Daily, each payout issues a new account, which means the payout is not a withdrawal from a running balance but a settlement followed by a fresh start. On the instant account, the 15% consistency rule is checked at payout time, so a single large day does not fail the account; it delays the request until the best day's share falls back under the limit.</p><p>The scaling plan is the other lever. BrightFunded allows the split to be scaled toward 100% over time, and the model pages describe the add-ons as checkout choices rather than account upgrades. A trader comparing the 80% headline against a 90% firm should add the cost of the 90% add-on to the fee before deciding which is cheaper, because the split is bought, not earned.</p>",
+        "handover": "<p>At target you get the account back with the statement, the phase results and the date of the pass. It stays in your name, on your email, with your payment method, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the limit sat. Retries are covered by the flat fee, so a failed attempt is not a second invoice.</p><p>The funded rules are not the evaluation rules, and the handover includes a written note of what changes: the news restriction, the instant account's weekend close and floating cap, and the payout cycle attached to the model. A pass that ignores those is a pass that produces a first request at the wrong time.</p>",
+        "fit": "<p>Three models, three jobs. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "2-Step Bright",
+            "profile": "First evaluation, wants the widest floor",
+            "why": "An 8% static floor against an 8% then 5% target at a 4% daily limit is the most room BrightFunded sells, and the static floor does not move with profit."
+          },
+          {
+            "program": "1-Step Daily",
+            "profile": "Wants one phase and a payout immediately",
+            "why": "One 10% target, no minimum days, and a payout request allowed from the first funded day. The trailing 6% floor is the cost, and it locks once it reaches the starting balance."
+          },
+          {
+            "program": "Instant",
+            "profile": "Has a method and does not want an evaluation",
+            "why": "No target and the highest split on the site, 90% rising to 100%. The 1% floating cap, the weekend close and the 15% consistency rule make it a different job from the evaluations."
+          },
+          {
+            "program": "2-Step Bright",
+            "profile": "Trades news and holds over the weekend",
+            "why": "The only model where weekend holding is allowed and news is permitted during the evaluation, with a static floor that does not punish an open winner by moving underneath it."
+          },
+          {
+            "program": "1-Step Daily",
+            "profile": "Wants a fresh account after every payout",
+            "why": "Each payout issues a new account, so the cycle restarts rather than drawing down a single balance. That suits a trader who prefers to bank a result and begin again."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because BrightFunded does not publish one per model and we do not have a sample large enough to invent one. It will not claim the service makes a challenge easy: a 3% daily limit behaves the same whoever is holding the mouse.</p><p>It will not pretend the three models are interchangeable. The floors trail on two of them and stay put on the third; the instant account caps floating loss and forbids weekend holding; and the payout cycles range from same-day to fourteen days. Those are the differences that decide whether an account survives a normal losing week.</p><p>It also will not hide the rule changes. The current models replaced the old plan set on 16 November 2026, and accounts bought before that date keep their old rules. That is a reason to check the purchase date against the rule set rather than assuming the current article describes an older account.</p><p>Finally, the challenge fee is a cost and the evaluation is simulated trading. The fee buys a chance to demonstrate a process, not a share of a fund. Budget it as a cost.</p><p>And it will not describe the instant account as the same product with a faster start. The floating-loss cap, the weekend close and the consistency rule are not present on the evaluation models, and a trader who passes 2-Step Bright has learned habits the instant account will not accept without adjustment.</p>",
+        "history": "<p>BrightFunded runs a CFD business and a separate futures business, and this page covers the CFD models: 1-Step Daily, 2-Step Bright and Instant. The futures line has its own plans and its own consistency rules, and the two should not be compared by name alone.</p><p>The current CFD models were introduced on 16 November 2026, replacing an older plan set. The help centre keeps the old plans in a separate folder, which is unusually clear documentation and the reason this page can state a purchase-date rule with confidence.</p><p>Sizes run from $5,000 to $200,000, the split is 80% or 90% depending on model and add-on, and the firm publishes a scaling plan that can raise the share further. The daily limit's CET rollover is a European convention and a reminder that the firm's rules are written for a European clock.</p><p>The futures line is documented separately, with its own BrightPlus and BrightCore plans, intraday and end-of-day drawdowns, and consistency rules of 50% and 40%. Nothing on this page applies to those accounts, and the shared brand name is the only thing they have in common. The help centre keeps the old CFD plan set in its own folder as well, so a trader can match the rules to the purchase date instead of guessing which version applies.</p>",
+        "instruments": "<p>The CFD accounts run on MetaTrader 5, cTrader and DXtrade, covering forex, indices, metals, commodities and crypto. Expert advisors are allowed and stop losses are not mandatory, though the help centre recommends them. Tick scalping is prohibited even though there is no minimum holding time.</p><p>The permissions change once funded. News trading is allowed during the evaluation of 1-Step Daily and 2-Step Bright but restricted on the funded account. The instant account restricts news from the first day and closes any position still open at the Friday market close. Overnight holding is allowed on all three.</p><p>Leverage is not position size. A $50,000 account on any of these models can open a notional position far larger than the daily limit can tolerate. The platform will not stop that, and the rulebook will only tell you afterwards. Sizing to the daily limit rather than to the leverage is the whole job.</p>",
+        "why": "<p>We wrote this page because BrightFunded is searched by name and because its three CFD models are easy to confuse. One pays daily, one has a static floor and a 14-day cycle, and one has no evaluation at all but the tightest funded rules. A single page that puts the numbers side by side is more useful than another review that lists the same three names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the model or the number of phases, and it does not change if the first attempt fails. You buy the challenge, we trade it, you keep the account. That is the entire transaction.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a BrightFunded challenge for me?",
+          "a": "Yes. You buy the challenge in your own name, we trade it to target inside the firm's daily limit for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which BrightFunded model should I buy?",
+          "a": "For a first evaluation, 2-Step Bright at 8% then 5% on an 8% static floor is the most forgiving. For one phase and a payout from the first funded day, 1-Step Daily at 10% on a 6% trailing floor. The Instant account suits a trader with a working method who does not want an evaluation."
+        },
+        {
+          "q": "Is BrightFunded drawdown static or trailing?",
+          "a": "2-Step Bright is 8% static. 1-Step Daily is 6% trailing in real time on equity and stops moving at the starting balance. Instant is 5% trailing, also stopping at the starting balance, with an additional 1% cap on combined floating loss."
+        },
+        {
+          "q": "When does the BrightFunded daily loss limit reset?",
+          "a": "Between 23:30 and 23:59 CET, during the rollover. It is calculated on the higher of balance or equity at the start of the day, not on the closing balance of the previous day."
+        },
+        {
+          "q": "How do BrightFunded payouts work?",
+          "a": "1-Step Daily allows a request on any day from the first funded day and issues a new account after each payout. 2-Step Bright opens 14 calendar days after the first funded trade, then every 14 days, or every seven with the weekly add-on. The instant account pays once its requirements, including the 15% consistency rule, are met."
+        },
+        {
+          "q": "What is the BrightFunded profitable-day rule?",
+          "a": "On 2-Step Bright, each phase needs three profitable days, and a day only counts when it closes with at least 0.5% net profit. Days that finish green but under 0.5% do not count toward the three."
+        },
+        {
+          "q": "What is the BrightFunded Instant floating loss cap?",
+          "a": "On the Instant account, the combined floating loss across all open positions cannot reach 1% of the starting size. It is measured on open trades, so a position that later recovers can still have breached the rule."
+        },
+        {
+          "q": "What is the BrightFunded 15% evaluation reward?",
+          "a": "A share of the simulated gain made during the evaluation, paid on top of the normal payout structure. It applies to the evaluation models, not to Instant, which has no evaluation phase."
+        }
+      ]
+    },
+    {
+      "slug": "vanquish",
+      "name": "Vanquish",
+      "short": "Vanquish",
+      "display": "Vanquish",
+      "aliases": [
+        "Vanquish",
+        "Vanquish Trader",
+        "vanquish prop firm"
+      ],
+      "market": "options",
+      "marketShort": "options",
+      "site": "https://www.vanquishtrader.com/",
+      "platforms": "DXtrade on web, iOS and Android",
+      "sizes": [
+        10000,
+        50000,
+        75000,
+        100000,
+        150000
+      ],
+      "headlineProgram": "Basic Options",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Vanquish Challenge — Flat $220",
+      "description": "We pass Vanquish options challenges for a flat $220 at any size: Basic Options, Advanced Options, Rapid Express or Rapid Elite. Rules and payouts re-read first.",
+  "lede": "We pass Vanquish challenges, also searched as Vanquish Trader: four options-only plans on long calls and puts or Level 4 spreads, with a monthly fee rather than a one-time one. You buy the evaluation in your own name, we trade it to target inside the firm's loss limit, and you get the account back with the statement. Flat $220 at any size, from $10,000 to $150,000.",
+      "programs": [
+        {
+          "name": "Basic Options",
+          "market": "Options",
+          "target1": 10,
+          "target2": null,
+          "daily": null,
+          "max": 5,
+          "maxType": "intraday trailing",
+          "minDays": null,
+          "consistency": "30% best trade",
+          "split": "100% of profits",
+          "payout": "Daily",
+          "notes": "A 10% target with a 5% intraday trailing floor, ten closed trades to pass, long calls and puts only, and payments on any trading day above the $250 minimum."
+        },
+        {
+          "name": "Advanced Options",
+          "market": "Options",
+          "target1": 10,
+          "target2": null,
+          "daily": null,
+          "max": 5,
+          "maxType": "EOD trailing",
+          "minDays": 4,
+          "consistency": "30% best day",
+          "split": "100% of profits",
+          "payout": "Every 4 trading days",
+          "notes": "Level 4 options: spreads, credit structures and covered calls. A 10% target, a 5% end-of-day trailing floor and a minimum of four trading days."
+        },
+        {
+          "name": "Rapid Express",
+          "market": "Options",
+          "target1": 9,
+          "target2": null,
+          "daily": null,
+          "max": 3,
+          "maxType": "intraday trailing",
+          "minDays": null,
+          "consistency": "None",
+          "split": "100% of profits",
+          "payout": "Daily",
+          "notes": "The cheapest plan and the tightest floor: a 9% target on a 3% intraday trailing limit, no consistency rule and no minimum activity."
+        },
+        {
+          "name": "Rapid Elite",
+          "market": "Options",
+          "target1": 9,
+          "target2": null,
+          "daily": null,
+          "max": 3,
+          "maxType": "EOD trailing",
+          "minDays": 3,
+          "consistency": "50% best day",
+          "split": "100% of profits",
+          "payout": "Every 3 trading days",
+          "notes": "A 9% target on a 3% end-of-day trailing floor, with a 50% best-day rule and payouts at most every three trading days."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Vanquish is an options-only prop firm, which makes it the odd one on this site and the reason its rules need reading rather than skimming. There is no forex, no gold and no futures: the Basic and Rapid plans trade single-leg long calls and puts, and only the Advanced plan unlocks Level 4 structures such as spreads and covered calls. The fee is monthly, not one-time, and it continues after the pass on the funded account.</p><p>Everything below was read from the firm's plan rules and terms on 6 December 2026. The percentages are simple; the drawdown type, the consistency measure and the payout rhythm are where the four plans actually differ.</p>",
+        "programs": "<p>The four plans split along two axes: how much room the floor gives, and how strictly consistency is measured. Basic Options and Rapid Express trail intraday. Advanced Options and Rapid Elite trail at end of day, which means the floor moves only after the close and multi-leg positions have room to work through a session. Intraday trailing is the harsher of the two, because a position that moves into profit pulls the floor up while it is still open.</p><p>Basic Options is the widest of the intraday plans: a 10% target on a 5% floor, ten closed trades to pass, and a 30% consistency rule measured on the best single trade. Advanced Options keeps the 10% target and the 5% floor but moves the trail to end of day, adds a four-trading-day minimum and measures consistency on the best day rather than the best trade. It is the only plan that permits selling premium and running spreads.</p><p>Rapid Express is the cheapest and tightest: a 9% target on a 3% intraday trailing floor, no consistency rule and no minimum activity. Rapid Elite is the same 9% target on a 3% end-of-day floor, with a 50% best-day rule and payouts at most every three trading days. The two Rapid plans are the ones to compare when the decision is about price and speed rather than room.</p><p>On the funded side all four plans share a buffer. The trailing loss limit keeps moving until equity reaches 5.75% above the starting balance, at which point it locks. That is the point at which an account stops being a trailing account and becomes a static one, and it is the most useful number on the page after the target.</p><p>Billing is the other structural difference. The evaluation is a monthly subscription, not a one-time purchase, and it continues on the funded account. Vanquish sells speed and a 100% split; the fee is what pays for both. A trader who expects to pass in a week and withdraw in a month is paying for one or two months of access, which is a different budget from a firm that charges once.</p>",
+        "dollars": "<p>At $50,000 the percentages are easy to hold in mind. Basic Options has a 10% target, $5,000, and a 5% floor, $2,500. Rapid Express and Rapid Elite have a 9% target, $4,500, and a 3% floor, $1,500. The difference between a 5% floor and a 3% floor at the same account size is $1,000 of room, which is the entire distance between surviving a normal losing streak and not surviving it.</p><p>Read the maximum column as the account's life and ignore the daily column, because none of these plans has a daily loss limit. That absence is not extra freedom in the way it sounds. Without a daily checkpoint, the only thing between a bad afternoon and a failed account is the trailing floor, and an intraday trail can move against an open position before the trader has time to react.</p><p>The monthly fee changes the arithmetic in a way one-time fees do not. At $10,000, Basic Options is $99 a month and Advanced is $199; at $150,000 the same plans list $1,499 and more. Because the fee continues on the funded account, every month spent below the buffer is a month of cost against a payout that has not happened yet.</p>",
+        "lost": "<p>Vanquish accounts fail on the trailing floor and on the consistency measure, not on the target. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Owning a long option and ignoring the equity trail",
+            "p": "A long call that moves into profit raises the intraday floor on Basic Options and Rapid Express while the position is still open. Options can give back a large part of a premium move in minutes. A trader who plans the stop from the entry price finds the floor has moved above it, and a normal retrace becomes a breach."
+          },
+          {
+            "h": "Treating the 30% rule as a target rule",
+            "p": "Basic Options measures consistency on the best single trade, Advanced Options on the best day. Neither is a limit on the target; both are conditions on passing and on payouts. A single large winner can leave the account above target but still short of the consistency requirement, which means more trading, not an instant pass."
+          },
+          {
+            "h": "Forgetting the monthly fee on the funded account",
+            "p": "The fee is not a one-time purchase. It continues while the funded account is active, and it is charged whether or not a payout is requested. A trader who passes and then waits two months for a clean payout cycle has paid two more months of fees for the same account."
+          },
+          {
+            "h": "Holding an option past 3:59 p.m. ET",
+            "p": "Overnight positions must be closed by 3:59 p.m. ET. An option held into the close can be liquidated, and the rule applies to the evaluation as well as the funded account. Options do not trade like spot forex, and the firm's cutoff reflects that."
+          }
+        ],
+        "rules": "<p><strong>The floor trails, and the type decides how.</strong> Basic Options and Rapid Express trail intraday, in real time, on the highest unrealised balance reached during the day. Advanced Options and Rapid Elite trail at end of day only. Intraday trailing is materially harsher on an open winner, which is the main reason the end-of-day plans exist.</p><p><strong>The floor locks at a 5.75% buffer.</strong> Once equity is 5.75% above the starting balance, the trailing limit stops moving. That is the point where the account becomes static, and it applies to the funded account. Before the buffer, every new equity high pulls the floor up behind it.</p><p><strong>There is no daily loss limit on any plan.</strong> The only evaluation limit is the maximum drawdown. That makes position sizing the sole defence: with a 3% floor on Rapid Express, three consecutive losses at 1% risk end the account, and there is no daily line to stop the third.</p><p><strong>Consistency is measured differently by plan.</strong> Basic Options uses the best single trade below 30% of total profit; Advanced Options uses the best day below 30%; Rapid Elite uses the best day below 50%; Rapid Express has no consistency rule at all. On the funded account the same measure is applied again at each payout.</p><p><strong>Activity minimums.</strong> Basic Options needs ten closed trades to pass. Advanced Options needs four trading days. Rapid Express has no minimum. Rapid Elite has no formal minimum, though the firm notes three days in practice.</p><p><strong>Funded terms.</strong> The payout minimum is $250, the trader keeps 100% of profits, and the monthly fee continues. Overnight positions must be closed by 3:59 p.m. ET. Accounts are simulated and run on DXtrade.</p>",
+        "equity": "<p>The two lines below are the same $50,000 Basic Options account, the same 10% target and the same trader, separated by position size. The upper path risks 0.5% a position, accepts nine losing trades over eleven sessions, and reaches target on day fourteen. The lower path risks 1.5% on its first three trades, loses two, and is through the 5% floor on the third.</p><p>Options make the illustration starker than forex does, because a single contract can move several percent of its premium in a session. The rulebook does not care how good the thesis was. It cares how much premium was at risk when the thesis was wrong.</p>",
+        "process": "<p>The process is the same on every firm page, because the rules decide the outcome. Seven steps, in order.</p>",
+        "processSteps": [
+          "You message us on Telegram with the Vanquish plan and account size you are considering, before you buy anything.",
+          "We re-read that plan's rules on the day, because the trailing type, consistency measure and payout rhythm differ across the four plans.",
+          "We tell you whether the plan you picked is the one we would pick at that size, and if it is not, which one is and why.",
+          "You buy the evaluation yourself, in your own name, on your own account. We do not resell accounts and we do not take the evaluation fee.",
+          "You run the free seven-day demo if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the loss limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to trade the funded account yourself or take a second pass later."
+        ],
+        "worked": "<p>A 10% target on a $50,000 Basic Options account is $5,000, reached on closed trades, with ten closed trades required and a 5% floor under the account. If each trade risks 0.5% of the account, $250, a winner at 1.5R returns $375, so fourteen winners cover the target with losing trades between them. At 1% risk the same fourteen arrive twice as fast and the account has half as many attempts before the floor is in reach.</p><p>Options pricing makes the position sizing less intuitive than forex. A long call costing $2.00 of premium per contract controls 100 shares, so one contract costs $200 and a 30% premium loss is $60. At $250 of risk per idea, that is roughly four contracts. On a $50,000 account that feels small, and it is the correct size for a 5% floor.</p><p>The Rapid plans change the arithmetic. A 9% target on $50,000 is $4,500, but the floor is only 3%, $1,500. At 0.5% risk and 1.5R winners, thirteen winners cover the target, and three consecutive losses at 1% risk end the account. The target is smaller and the margin for error is smaller still.</p><p>The funded account adds the buffer. On a $50,000 account the floor keeps trailing until equity reaches $52,875, which is 5.75% above the start. Only then does it lock. Until that point, a funded account behaves like the evaluation, and a payout request does not stop the trail from moving.</p><p>The options arithmetic is also different from spot forex in a way that catches traders new to the asset class. Premium is paid upfront and can be lost in full, but the equity swing while a position is open is what the trailing floor measures. A long call bought for $2.00 that trades at $2.60 has added $60 per contract to equity, and the floor has moved $60 closer. Closing the position does not move the floor back, which is why an intraday trail and a long option are an awkward pair.</p>",
+        "sizing": "<p>The table below is the arithmetic to do before the first trade. It assumes a fixed 1.5R target, does not compound, and counts losing trades in the worst possible order. Real sequences are kinder. The point is the order of magnitude.</p><p>Two columns matter. The fourth is how many consecutive losses at a given risk reach the daily line, which on these plans does not exist, so the column says so. The fifth is how many reach the maximum, and it is the only number that matters: with no daily checkpoint, the maximum is the entire budget for the whole evaluation.</p><p>At 0.5% risk Basic Options survives ten consecutive losses before the floor and Rapid Express survives six. At 1.5% those numbers fall to three and two. No consistency rule and no target is worth that, because the target can be reached over as many sessions as the trader wants and the floor cannot be refunded.</p>",
+        "payout": "<p>Vanquish pays 100% of profits to the trader and charges a monthly fee instead of taking a split. That is the trade the firm offers: no cut of the winnings, a recurring cost whether or not there are winnings. The minimum withdrawal is $250, and the payout rhythm depends on the plan.</p><p>Basic Options and Rapid Express allow a request on any trading day. Advanced Options allows one at most every four trading days. Rapid Elite allows one at most every three trading days, and the firm notes that three days is the practical minimum on that plan. The consistency rule is checked again at each request on the plans that carry one.</p><p>There is no first-payout waiting period quoted beyond those rhythms, which makes Vanquish one of the faster firms on this site in principle. The practical constraint is the buffer: the trailing floor keeps moving until equity is 5.75% above the start, so a payout taken early leaves less room than the balance suggests.</p><p>The monthly fee is the part most easily missed. It continues while the funded account is active, at the same rate as the evaluation. On a $10,000 Basic Options account that is $99 a month; at $150,000 it is $1,499. A trader who passes and then takes six weeks to produce a payout cycle has paid for the account twice over.</p><p>Requests are paid after the consistency check and any verification, and the funded account keeps its own loss limit while the request is processed. That matters on a trailing plan: a payout does not lock the floor, so the account can still breach between the request and the payment.</p>",
+        "handover": "<p>At target you get the account back with the statement, the results and the date of the pass. It stays in your name, on your email, with your payment method, and nothing about it is transferred to us. We do not keep credentials after a pass and we do not log in to funded accounts.</p><p>If the evaluation is failed, the same handover applies to the failure: the statement, the rule that ended it and the arithmetic of where the floor sat. Retries are covered by the flat fee, so a failed attempt is not a second invoice. On Vanquish the reset is bought from the firm, not from us, and the reset cost is separate.</p><p>The funded rules are not the evaluation rules, and the handover includes a written note of what changes: the buffer that locks the trail, the payout rhythm, the monthly fee and the 3:59 p.m. ET close on overnight positions. A pass that ignores those is a pass that produces a first request at the wrong time.</p>",
+        "fit": "<p>Four plans, four jobs. These are the pairings we would make, in the order we would make them.</p>",
+        "fits": [
+          {
+            "program": "Basic Options",
+            "profile": "First options evaluation, wants the widest floor",
+            "why": "A 10% target on a 5% floor with ten closed trades and a 30% best-trade rule. The widest room on the site and the simplest permissions, long calls and puts only."
+          },
+          {
+            "program": "Advanced Options",
+            "profile": "Runs spreads or sells premium",
+            "why": "The only plan with Level 4 permissions, and its floor moves only at end of day, which gives multi-leg positions room to work through a session rather than being trailed intraday."
+          },
+          {
+            "program": "Rapid Express",
+            "profile": "Wants the lowest fee and daily payouts",
+            "why": "The cheapest plan at every size, with no consistency rule and no minimum activity. The 3% intraday floor is the cost, and it is a real one."
+          },
+          {
+            "program": "Rapid Elite",
+            "profile": "Wants fast payouts without intraday trailing",
+            "why": "The same 3% floor as Rapid Express but measured at end of day, with a 9% target and payouts at most every three trading days. The 50% best-day rule is looser than the 30% on the standard plans."
+          },
+          {
+            "program": "Basic Options",
+            "profile": "Plans to hold options into the close",
+            "why": "None of the plans allow it. Overnight positions must be closed by 3:59 p.m. ET on every plan, so a trader whose method needs overnight exposure should know that before buying."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a pass is likely. It will not quote a success rate, because Vanquish does not publish one per plan and we do not have a sample large enough to invent one. It will not claim the service makes a challenge easy: a 3% floor behaves the same whoever is holding the mouse.</p><p>It will not pretend the four plans are interchangeable. Two trail intraday and two at end of day; the consistency measure switches between best trade, best day and none; the payout rhythm ranges from daily to every four trading days; and only one plan permits spreads. Those are the differences that decide whether an account survives a normal losing week.</p><p>It also will not hide the fee structure. The 100% profit split is genuine, but the monthly fee continues on the funded account and can exceed a split-based firm's cut if the account sits idle for long. That belongs in the budget before the purchase, not after.</p><p>Finally, the evaluation is simulated options trading. The fee buys a chance to demonstrate a process, not a share of a fund. Budget it as a cost, and remember that options premium can move faster than the daily candles suggest.</p><p>Nor will it call the 100% split free. The split is genuinely 100% of profits, but the monthly fee is charged on the funded account whether or not there are profits, and the fee is highest on the plan that permits spreads. A trader comparing firms should compare the fee over the expected holding period, not the split in isolation.</p>",
+        "history": "<p>Vanquish is an options-only, sim-to-fund prop firm. Every plan has two stages, an evaluation and a funded Performance Account, and all trading is simulated using live market data on DXtrade. The firm's public material describes itself as the options prop firm rather than a multi-asset one, and the permissions on each plan reflect that: long calls and puts on the standard plans, Level 4 structures on Advanced.</p><p>The plans are billed monthly and come in five sizes from $10,000 to $150,000. The funded account pays 100% of profits with a $250 minimum, and the fee continues while the account is active. The buffer that locks the trailing floor at 5.75% above the starting balance is the detail that separates a funded Vanquish account from the evaluation.</p><p>The firm's rules are laid out in a dedicated plan comparison, a terms page and a set of help-centre articles. This page follows that set and repeats the purchase-date warning that applies to any firm whose plans change: check the terms attached to the account, not only the current marketing page. The 5.75% buffer is the number to carry into that check, because it is the point where the trailing floor stops following the account and the funded stage starts behaving like a static one. Below the buffer, the plan is a trailing plan; above it, the same account is a static one at breakeven, and the change happens without a new purchase or a new agreement.</p>",
+        "instruments": "<p>Vanquish trades options only: long calls and puts on the Basic and Rapid plans, with spreads, credit structures and covered calls added on Advanced. The platform is DXtrade on web, iOS and Android, and every account is simulated. Overnight positions must be closed by 3:59 p.m. ET, which is a stricter holding rule than any CFD firm on this site.</p><p>There is no daily loss limit on any plan, so position sizing is the only defence. The loss limit trails, intraday or at end of day depending on the plan, and it locks only after the account is 5.75% above its starting balance. Until then, every new equity high pulls the floor up behind the position.</p><p>Consistency is checked at the pass and again at each payout. The measure is the best single trade on Basic Options, the best day on Advanced and Rapid Elite, and nothing on Rapid Express. That is the closest thing the firm has to a daily rule, and it is why a single large winner is not automatically a pass.</p>",
+        "why": "<p>We wrote this page because Vanquish is searched by name and because its four plans are easy to confuse. They share a target range and a 100% split, but they differ in trailing type, consistency measure and payout rhythm, and the monthly fee changes the economics of every one of them. A single page that puts the numbers side by side is more useful than another review that lists the same four names without the arithmetic.</p><p>The service is the same flat $220 as every other firm page on this site. The price does not change with the account size, the plan or the number of phases, and it does not change if the first attempt fails. You buy the evaluation, we trade it, you keep the account. That is the entire transaction, and it is the same whether the plan costs $79 a month or $1,499.</p>"
+  },
+  "faq": [
+    {
+      "q": "Can you pass a Vanquish challenge for me?",
+          "a": "Yes. You buy the evaluation in your own name, we trade it to target inside the firm's loss limit for a flat $220, and you get the account back at target with the statement. We do not resell accounts and we do not log in to funded accounts."
+        },
+        {
+          "q": "Which Vanquish plan should I buy?",
+          "a": "For a first options evaluation, Basic Options at a 10% target on a 5% floor is the widest. If you run spreads or sell premium, Advanced Options is the only plan with Level 4 permissions. Rapid Express is the cheapest, with a 3% intraday floor; Rapid Elite is the same floor measured at end of day."
+        },
+        {
+          "q": "Is Vanquish drawdown trailing or static?",
+          "a": "Trailing on all four plans. Basic Options and Rapid Express trail intraday; Advanced Options and Rapid Elite trail at end of day. The floor locks once equity reaches 5.75% above the starting balance, which is the funded account's buffer."
+        },
+        {
+          "q": "Does Vanquish have a daily loss limit?",
+          "a": "No. None of the four plans has a daily loss limit, in the evaluation or on the funded account. The only evaluation limit is the maximum drawdown, so position sizing is the sole defence."
+        },
+        {
+          "q": "How do Vanquish payouts work?",
+          "a": "The trader keeps 100% of profits and the minimum withdrawal is $250. Basic Options and Rapid Express allow a request on any trading day; Advanced Options at most every four trading days; Rapid Elite at most every three. The monthly fee continues while the funded account is active."
+        },
+        {
+          "q": "What is the Vanquish consistency rule?",
+          "a": "Basic Options caps the best single trade at 30% of total profit, Advanced Options caps the best day at 30%, and Rapid Elite caps the best day at 50%. Rapid Express has no consistency rule. The rule is checked at the pass and again at each payout."
+        },
+        {
+          "q": "Can I hold Vanquish options overnight?",
+          "a": "No. Overnight positions must be closed by 3:59 p.m. ET on every plan, in both the evaluation and the funded account. Positions still open at that time may be liquidated."
+        },
+        {
+          "q": "Does the Vanquish monthly fee continue after I pass?",
+          "a": "Yes. The monthly fee continues while the funded account is active, at the same rate as the evaluation. It is charged whether or not a payout is requested, which is why the 100% profit split is not the whole economics of the account."
         }
       ]
     }
