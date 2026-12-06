@@ -220,6 +220,165 @@
         }
       ],
       "display": "Shark Funded"
+    },
+    {
+      "slug": "blueguardian",
+      "name": "Blue Guardian",
+      "short": "Blue Guardian",
+      "display": "Blue Guardian",
+      "aliases": [
+        "Blue Guardian",
+        "blueguardian",
+        "blue guardian prop firm",
+        "Blue Guardian prop"
+      ],
+      "market": "CFD and futures",
+      "marketShort": "cfd",
+      "site": "https://blueguardian.com/",
+      "platforms": "MetaTrader 5 and Match Trader for CFDs; NinjaTrader or Tradovate for futures",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        400000
+      ],
+      "headlineProgram": "1 Step Standard",
+      "headlineSize": 100000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Blue Guardian Prop Firm Challenge — Flat $220",
+      "description": "We pass Blue Guardian prop firm challenges for a flat $220 at any account size, from $5,000 to $400,000, on the one-step, two-step or futures line. Rules re-read before we start.",
+      "lede": "We pass Blue Guardian challenges, also written Blue Guardian Prop and blueguardian. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement that proves it. Flat $220 at any size, from $5,000 to $400,000.",
+      "programs": [
+        {
+          "name": "1 Step Standard",
+          "market": "CFD",
+          "target1": 9,
+          "target2": null,
+          "daily": 4,
+          "max": 6,
+          "maxType": "trailing, locks at start",
+          "minDays": 3,
+          "consistency": "None in the evaluation",
+          "split": "85% (90% with add-on)",
+          "payout": "Every 14 days, or 7 with the add-on",
+          "notes": "One phase, a 9% target, and a drawdown that follows your profit upward until it locks at the starting balance."
+        },
+        {
+          "name": "2 Step Standard",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 4,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None in the evaluation",
+          "split": "85% (90% with add-on)",
+          "payout": "Every 14 days, or 7 with the add-on",
+          "notes": "Two phases, the widest loss allowance in the CFD range, and a floor that never moves."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Blue Guardian is a prop firm selling two very different account types: CFDs on MetaTrader 5 or Match Trader, and futures on NinjaTrader or Tradovate. Traders reach it under three spellings, Blue Guardian, blueguardian and Blue Guardian Prop, and they usually arrive looking for one of two things: the firm itself, or someone to pass its challenge. This page is the second. We pass Blue Guardian evaluations for a flat $220, at any size up to $400,000.</p>",
+        "programs": "<p>The first thing worth knowing about Blue Guardian is that its two Standard CFD products are not variations on one theme. They are opposite designs, and the choice between them decides how the account has to be traded.</p><p>The 1 Step Standard asks for 9% in a single phase, allows 4% of daily loss, and carries a 6% drawdown that trails your profits upward until it locks at the starting balance once you are 6% up. Before the lock, the floor moves. After it, the account cannot lose the starting balance, no matter what happens next. That single mechanic is why the one-step account is comfortable for someone who banks profit and dangerous for someone who does not.</p><p>The 2 Step Standard goes the other way. Targets of 8% then 4%, a 4% daily limit, and an 8% drawdown that is static: a fixed line below the starting balance that does not move when the account makes money. Nothing locks in, and nothing creeps up on you either. A trader who understands the difference stops treating these as an easier and a harder version of the same test, because they are not.</p><p>Beyond the Standard lines, Blue Guardian runs Nano versions of both at lower cost, an instant funding line, and four futures products (Zero, Elite, Reserve and Direct) with dollar targets rather than percentages. The futures line is a separate job with different arithmetic, covered in section 7 rather than squeezed into the table above.</p>",
+        "dollars": "<p>At the size most traders buy, the daily line and the maximum floor sit close enough together that a careless week is not recoverable.</p><p>On a $100,000 1 Step Standard the target is $9,000 and the daily allowance is $4,000, measured against the starting balance rather than the day's opening balance. That distinction is the one that catches traders from other firms: profits in the account do not enlarge the daily number here. A trader $5,000 up who gives back $4,000 in a session has breached the daily limit, even though the account is still $1,000 in profit.</p><p>The 6% floor is $6,000 below the start, and it trails until the account is 6% up. In practice that means the first half of the challenge is played against a moving floor and the second half against a fixed one, and the switch happens without any announcement on the day you cross it.</p><p>The two-step account inverts the same figures: an $8,000 floor that never moves, and a first target of 8%. For anyone who has been burned by a trailing drawdown, that immovability is worth more than the extra phase costs in time.</p>",
+        "lost": "<p>Blue Guardian accounts rarely die at the target. They die on the interaction between a trailing floor, a daily limit measured from the starting balance, and a funded-side rule that closes trades automatically. Four patterns account for most of it.</p>",
+        "lostCards": [
+          {
+            "h": "Giving back a locked profit",
+            "p": "On the 1 Step Standard the floor locks at the starting balance once the account is 6% up. Traders who do not know this keep managing the account as if the floor were still moving, refusing to take a loss on a position because they believe the drawdown will follow the profit. It will not. After the lock the account can lose everything above the starting balance and still pass, and can also lose it all by refusing to stop out."
+          },
+          {
+            "h": "Treating the daily limit as a percentage of today",
+            "p": "The 4% daily loss is measured from the starting balance, not from the day's opening equity. A trader who is 8% up on the month and then loses 4% in an afternoon has breached, because the number that matters never grew with the account. Almost every one of these breaches is a trader carrying over a habit from a firm that measures the daily limit against the day's balance."
+          },
+          {
+            "h": "Fighting the Guardian Shield",
+            "p": "On funded accounts Blue Guardian applies Guardian Shield, which closes all open trades at 2% floating loss. A trader whose method involves sitting through a 3% dip on the way to a winner has not found a bad trade, they have found a rule that will close it for them. The evaluation does not apply this, so the habit can be built securely during a pass and then dismantled in the first week of the funded account."
+          },
+          {
+            "h": "Buying futures when the plan was CFD",
+            "p": "The futures line runs dollar targets, contract caps of 12 minis or 120 micros, and consistency limits that do not exist on the CFD side. A trader who wants to trade gold as a CFD but buys the futures product has bought a different rulebook, on a different platform, with a payout cap attached. It is the most expensive way to discover that Blue Guardian's products are not interchangeable."
+          }
+        ],
+        "rules": "<p>Five rules decide how a Blue Guardian account has to be run, and only the first is specific to this firm.</p><p><strong>The floor either trails or it does not.</strong> One-step products trail and lock; two-step products are static. Before the lock the trailing floor sits 6% below the highest balance the account has reached, so a profit of 3% moves the floor up by 3% and leaves the same 6% gap underneath it. That is not the enemy it sounds like, provided risk per position stays small: a floor that follows profit simply means the account cannot give back more than 6% from its peak while it is still climbing.</p><p><strong>The daily limit resets, the size of it does not.</strong> Four percent of the starting balance is the number for the life of the evaluation, so the limit does not grow as the account grows. This is the opposite of how most firms write it, and it is the single most common cause of a breach at this firm.</p><p><strong>Three trading days, half a percent each.</strong> Blue Guardian wants at least three days with 0.5% profit or more in the evaluation, and in every payout cycle once funded. The days do not need to be consecutive. A trader who reaches the target in one good session will still need two more qualifying days before the account can move forward, which is the only pacing rule in an otherwise open rulebook.</p><p><strong>News is allowed in the evaluation and restricted once funded.</strong> The funded restriction is specific: no opening or closing trades within five minutes of a high-impact release, with profit made inside that window deducted. A method that lives on red-folder releases works during the pass and breaks immediately afterwards.</p><p><strong>The funded account adds rules the evaluation does not have.</strong> Guardian Shield at 2% floating loss, a two-minute minimum hold on funded CFDs, and a best-day consistency test on the futures side. Those are the terms that turn a pass into a payout, and none of them can be tested by an evaluation that does not apply them.</p>",
+        "equity": "<p>The chart below is the same 9% target reached two ways on the one-step product. Both paths end at the same number. Only one of them spends the middle of the challenge with the floor locked underneath it, and that is the difference between a pass that felt controlled and one that felt lucky.</p><p>Ignore the shape of the lines as a forecast; they are drawn to show a mechanism. What matters is that the upper path takes profit at fixed multiples and lets the floor come up behind it, while the lower path round-trips a 4% gain and never gets the lock at all.</p>",
+        "process": "<p>The service is the same seven steps on every Blue Guardian product, with one addition: because the CFD and futures lines are different jobs, the first step includes deciding which of them you are actually buying.</p>",
+        "processSteps": [
+          "You message on Telegram with the product you are considering: one-step, two-step, a Nano line, or a futures product.",
+          "We re-read that product's rule page on the day, because Blue Guardian publishes separate rules for each program and the funded terms differ again.",
+          "We tell you whether the product fits the way you trade, and which alternative on the same site we would pick instead.",
+          "You buy the evaluation in your own name. We never resell accounts and never ask you to buy through us.",
+          "You can watch the method on a free seven-day demo before any money moves.",
+          "You send the credentials. We trade to target inside the daily line, and we stop for the day rather than argue with a limit measured from the starting balance.",
+          "At target the account comes back with the statement, and the funded phase, with Guardian Shield and the rest, is yours to run."
+        ],
+        "worked": "<p>A $100,000 1 Step Standard, worked through in dollars, because the percentages on this product hide how quickly the floor moves.</p><p>The target is $9,000 and the daily allowance is $4,000. At 0.5% risk per position a loser costs $500 and a winner at 1.5R brings $750, so the target needs twelve net winners. Eight consecutive losses would breach the daily line, which at three positions a day is a bad week rather than a bad afternoon.</p><p>Now the lock. The floor starts $6,000 below the balance and trails the highest balance until the account is $6,000 up. At that point it stops moving and sits at the starting balance for the rest of the evaluation. Two things follow. First, the dangerous phase is the first two thirds of the challenge, when a 6% pullback from the peak ends the account. Second, once the lock is in, the account has $6,000 of protection below it and $3,000 of target above it, which is the most comfortable position any prop evaluation ever puts a trader in.</p><p>At 1.5% risk the same target needs four net winners and the daily line is under three losses away. On a product whose floor trails, that combination is close to unworkable: a single bad session both breaches the daily limit and drags the floor up behind a peak that no longer exists.</p><p>The two-step version changes the arithmetic rather than the discipline. Targets of $8,000 then $4,000 against an $8,000 static floor, so the account can lose as much as phase one asks it to earn, and the floor will still be in the same place tomorrow. Traders who fail the two-step usually fail phase two, after succeeding at phase one with sizing they cannot repeat.</p>",
+        "sizing": "<p>The sizing question at Blue Guardian has one extra variable that most firms do not have: whether the floor is currently trailing or locked.</p><p>Before the lock, risk has to be small enough that a normal losing sequence does not create a new peak-to-trough gap of 6%. At 0.5% per position that is twelve consecutive losses, which is not a sequence a discretionary trader meets often. At 1.25% it is five losses, which is a Tuesday. After the lock the constraint relaxes, because the floor no longer follows the peak, and a trader can afford to give back profit that is no longer protecting anything.</p><p>The daily limit does not relax, and this is where the arithmetic has to be honest. Four percent of the starting balance is $4,000 on the $100,000 account, permanently. If the method risks 0.5% a trade, that is eight losses in a day before the limit is touched. If it risks 2%, it is two. The account does not care which of those numbers a trader believes they are using.</p>",
+        "payout": "<p>Blue Guardian's funded terms are where the CFD and futures lines stop resembling each other at all.</p><p>On the Standard CFD products the split is 85%, rising to 90% with a paid add-on, and the payout cycle runs every fourteen days, or every seven with the same add-on. Every cycle requires three qualifying days at 0.5% or more, so the cadence is a floor rather than a promise: a trader who has not produced three qualifying days has not earned a request regardless of the calendar. Payment rails are crypto with a $100 minimum and a $1,000 cap per request, or Rise with a $500 minimum, and a 3% processing fee applies to eligible requests.</p><p>On funded accounts two rules do the damage. Guardian Shield closes all open trades at 2% floating loss, which removes the recovery trade from the toolkit entirely. And news trading is restricted within five minutes of a high-impact release, with profit made inside the window deducted rather than the trade simply being voided. A pass built on holding through releases is a pass built on a habit that ends at the first payout request.</p><p>Futures is a different document. The split is 90%, payouts are capped by product and frequency (no cap and daily on Zero, every three days with a $4,000 then $4,500 cap on Elite, half of profit up to $3,000 on Reserve, $3,000 then $3,500 on Direct), and a best-day consistency test of 40% applies on Elite. The caps, not the split, are what determine how much a good month actually pays.</p>",
+        "fit": "<p>Which Blue Guardian product to buy is decided by two questions: does the trader bank profit, and do they want to trade futures. Written as plainly as the rulebook allows:</p>",
+        "fits": [
+          {
+            "profile": "First evaluation, wants the cheapest route",
+            "program": "2 Step Standard",
+            "why": "An 8% static floor that never moves is the most forgiving structure on the site, and the two-phase target split keeps the first target reachable without oversizing."
+          },
+          {
+            "profile": "Experienced, banks profit, wants one phase",
+            "program": "1 Step Standard",
+            "why": "A 9% target with a floor that locks at the starting balance once you are 6% up. The lock is the best feature on the site, and it only pays a trader who takes profit rather than round-tripping it."
+          },
+          {
+            "profile": "Small budget, testing the platform",
+            "program": "Nano line",
+            "why": "The Nano versions of both Standard plans are cheaper and smaller, with a 50% best-day limit. They are the right way to learn Blue Guardian's arithmetic before paying Standard prices."
+          },
+          {
+            "profile": "Wants funding now, no evaluation",
+            "program": "Instant Standard",
+            "why": "Funded from purchase, with the funded rules applying from the first trade. Only sensible if the Guardian Shield and the news restriction already match how you trade."
+          },
+          {
+            "profile": "Futures trader on NinjaTrader or Tradovate",
+            "program": "Zero or Elite",
+            "why": "Dollar targets and end-of-day trailing with a 90% split. Zero pays daily with no cap and no consistency rule once funded, which is the cleanest terms of the four futures products."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not promise a payout. A pass ends at the evaluation. Guardian Shield, the news restriction, the three qualifying days per cycle and the 3% processing fee all apply afterwards, and none of them are tested by the challenge we pass for you.</p><p>It will not pretend the products are equivalent. One-step and two-step accounts at Blue Guardian behave in opposite ways under drawdown, and the futures line is a different rulebook on a different platform. We quote figures from the product page for the thing you are buying, not from the homepage, because the homepage describes the range rather than any single product.</p><p>And it will not hide the caps. Maximum funded allocation at Blue Guardian is $2,000,000 across accounts, futures payouts are capped by product, and crypto requests are capped at $1,000 each. A provider who does not mention those numbers is selling a version of the firm that does not exist.</p>",
+        "history": "<p>Blue Guardian is one of the firms that grew on a simple proposition: charge less than the established names for a single-phase challenge, and pay out quickly when someone passes. That combination built a trader base in South Asia and North Africa first, and the product range has expanded from there into futures and instant funding.</p><p>The structure of the site tells the story. There are Nano versions of both Standard plans for traders whose budget will not stretch to a Standard fee, an instant line for people who would rather not sit an evaluation at all, and four futures products with dollar targets rather than percentages. A firm that sells this many routes is trying to be the first prop firm a trader buys rather than the one they graduate to, and the pricing reflects it.</p><p>For this page the useful consequence is that the rulebook is published per product rather than per firm. Two Blue Guardian evaluations bought on the same day can have different drawdown types, different consistency rules and different payout caps. The table above names the two most common CFD products explicitly; the rest are described in prose, with figures quoted from their own pages rather than averaged into a range that would be true of none of them.</p>",
+        "instruments": "<p>CFD accounts run on MetaTrader 5 or Match Trader, covering forex, indices, commodities and crypto CFDs, with evaluation leverage of 1:50 on FX and lower on indices and metals. Futures accounts run on NinjaTrader or Tradovate across CME, CBOT, COMEX and NYMEX contracts, with position caps of 12 minis or 120 micros on the funded side and fully automated systems prohibited.</p><p>The leverage difference matters more than it looks. A 4% daily allowance on a $25,000 CFD account is $1,000, and at 1:50 that is a position size a trader can reach without noticing. On the futures side the risk is expressed in contracts rather than lots, which is easier to control and easier to underestimate at the same time: twelve minis on the ES is a very different account from twelve on the MES, and the cap does not distinguish between them.</p><p>Our own trading on Blue Guardian stays on the CFD majors at small size, because the funded-side Guardian Shield is a 2% floating stop that punishes any method built on holding through a drawdown. Where a trader wants the futures products traded, we say so before ordering and work from the dollar limits for that account's size rather than the percentages that apply on the CFD side.</p>",
+        "why": "<p>Search for Blue Guardian and the results are mostly rule summaries that copy the homepage: 9% target, 4% daily, 85% split. None of them explain the thing that actually decides a pass at this firm, which is that the one-step and two-step products punish completely different behaviours, and that the daily limit is measured against a number that never grows.</p><p>There is a second reason. Blue Guardian runs a lot of products, and the differences between them are not cosmetic: a 50% best-day limit on the Nano line, a payout cap on three of the four futures products, and a floating-loss rule on funded accounts that has no equivalent during the evaluation. A page that treats the firm as one product is a page that will get somebody breached.</p><p>If you want to compare this firm with another, the <a href=\"/sharkfunded/\">Shark Funded page</a> applies the same treatment to a CFD firm whose drawdowns are all static, and the <a href=\"/firms/\">firm index</a> lists every page published so far. The arithmetic is the point in each case: a passing service that cannot quote your firm's daily number in dollars is guessing.</p>",
+        "futures": "<h3>The futures line, which is a different firm in practice</h3><p>Blue Guardian's futures products run on NinjaTrader or Tradovate and are priced in dollars rather than percentages, which changes the arithmetic completely. On a $150,000 account the target is $9,000 and the daily loss limit is $3,000; the difference between the four products is what happens to the drawdown and to the payout.</p><p>Zero is the newest and the cleanest: a $4,500 trailing floor, an optional daily limit, and once funded, daily payouts with no cap and no consistency rule. Elite charges more for a $5,000 end-of-day trailing floor, pays every three days, caps the first payout at $4,000 and the rest at $4,500, and applies a best-day test of 40% on the funded side. Reserve and Direct sit either side of them, with flat caps of up to $3,000 and a consistency requirement of 20% rising to 30% on Direct.</p><p>Three things on this line have no equivalent on the CFD side, and they are what a futures trader is really buying. Position caps of 12 minis or 120 micros on the funded account. Fully automated systems prohibited, with semi-automation allowed only while actively managed. And consistency rules that appear in the evaluation on Zero and Reserve, so the pass itself can be failed by a single oversized day rather than by a bad fortnight.</p><p>For a passing service the practical consequence is that the futures account is sized in contracts, not in lots, and 3% of $150,000 is a number that arrives quickly on the ES if nobody is counting. Our own approach on these accounts is the MES and MNQ until the floor is well clear, because the cap of 120 micros is generous enough to build a position that the daily limit cannot survive.</p>",
+        "handover": "<p>What comes back at target is short and checkable. A statement for the evaluation covering every closed position. A note of the rule references we worked to, quoted from the product page for the plan you bought rather than from the homepage, since two Blue Guardian evaluations bought the same day can carry different drawdown types. The credentials, with two-factor authentication reset to your device rather than left on ours.</p><p>One part of that handover is specific to this firm. Because Blue Guardian measures the daily limit against the starting balance, our daily notes record the distance to that fixed number rather than to the day's opening equity, so you are looking at the same margin the rulebook is. Where the floor was still trailing during the pass, the note records the highest balance reached and the gap underneath it at each point, because that gap is what decides whether a pullback survives and what the lock at the starting balance is worth once it arrives.</p><p>Three things we do not do. We do not carry the pass into the funded account, which at this firm is where Guardian Shield, the five-minute news window and the three qualifying days per payout cycle begin. We do not submit KYC or a payout request on your behalf, because those are identity questions the firm has to settle with you. And we do not promise a payout: the evaluation ends at the target, and the funded account is a separate test with its own rules, including a 3% processing fee on crypto requests and a $1,000 cap per request.</p><p>If you need the account back at a particular moment, say so before we start, because the three-day minimum with 0.5% a day means a target reached in one session still waits for two more qualifying days before the evaluation can close.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Blue Guardian challenge for me?",
+          "a": "That is what this page is for. You buy the evaluation in your own name, we trade it to target under the firm's rules for a flat $220, and you get the account back at target with the statement. We do not resell accounts or trade funded accounts."
+        },
+        {
+          "q": "Which Blue Guardian product gives the best chance of passing?",
+          "a": "The 2 Step Standard for most traders, because the 8% floor is static and never follows profit, which halves the ways a pass can fail. The 1 Step Standard is better for a trader who banks profit and can use the floor locking at the starting balance."
+        },
+        {
+          "q": "How is the Blue Guardian daily loss limit measured?",
+          "a": "As 4% of the starting balance, not of the day's opening balance and not of the current equity. It does not grow as the account grows, which is why a trader who is well up can still breach it on a bad afternoon."
+        },
+        {
+          "q": "What is Guardian Shield on a Blue Guardian funded account?",
+          "a": "It closes all open trades once floating loss reaches 2%. It applies on funded accounts and not during the evaluation, so a method that survives the challenge by holding a losing position is not a method that survives the funded account."
+        },
+        {
+          "q": "Does the Blue Guardian passing fee change with account size?",
+          "a": "No. It is flat at $220 from $5,000 to $400,000, and across the one-step, two-step and futures lines. The work is the same: reach the target without touching the daily limit or the floor."
+        },
+        {
+          "q": "Do these Blue Guardian figures still match the firm?",
+          "a": "They were read from Blue Guardian's own product and help centre pages on 6 December 2026. The firm publishes separate rules for each product and changes them without a changelog, so before an order we re-read the page for your exact program and tell you if anything has moved."
+        }
+      ]
     }
   ]
 }
