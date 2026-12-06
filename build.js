@@ -768,11 +768,11 @@ function floorSvg(firm) {
         <line x1="${X0}" x2="${X1}" y1="${yOf(0)}" y2="${yOf(
     0
   )}" stroke="#c9c2b6" stroke-width="1.4"/>
-        <text x="${X0 - 8}" y="${yOf(0) + 4}" text-anchor="end" class="fig-label">start</text>
+        <text x="${X0 + 8}" y="${yOf(0) - 7}" class="fig-label">start</text>
         <line x1="${X0}" x2="${X1}" y1="${yOf(-m)}" y2="${yOf(
     -m
   )}" stroke="#9c2b2b" stroke-width="2.2"/>
-        <text x="${X0 - 8}" y="${yOf(-m) + 4}" text-anchor="end" class="fig-label">static ${DASH}${m}%</text>
+        <text x="${X0 + 8}" y="${yOf(-m) - 7}" class="fig-label">static ${DASH}${m}%</text>
         <polyline points="${trPts}" fill="none" stroke="#a8621a" stroke-width="2.2" stroke-dasharray="7 4"/>
         <polyline points="${eqPts}" fill="none" stroke="#16624a" stroke-width="2.6" stroke-linejoin="round"/>
         <text x="${X1}" y="${yOf(trail[trail.length - 1]) - 10}" text-anchor="end" class="fig-label">trailing floor, locked</text>
@@ -838,10 +838,10 @@ function streakSvg(firm) {
     })
     .join('\n        ');
   const legend =
-    (daily == null ? '' : `<rect x="92" y="30" width="12" height="12" rx="2" fill="#a8621a"/><text x="110" y="41" class="fig-label">losses to the daily line</text>`) +
-    `<rect x="${daily == null ? 92 : 300}" y="30" width="12" height="12" rx="2" fill="#9c2b2b"/><text x="${
+    (daily == null ? '' : `<rect x="92" y="18" width="12" height="12" rx="2" fill="#a8621a"/><text x="110" y="29" class="fig-label">losses to the daily line</text>`) +
+    `<rect x="${daily == null ? 92 : 300}" y="18" width="12" height="12" rx="2" fill="#9c2b2b"/><text x="${
       daily == null ? 110 : 318
-    }" y="41" class="fig-label">losses to the maximum loss</text>`;
+    }" y="29" class="fig-label">losses to the maximum loss</text>`;
   return `<figure class="figure">
       <div class="figure-head">
         <p class="figure-kicker">Figure 6 ${DASH} consecutive losers at four position sizes</p>
