@@ -2792,6 +2792,389 @@
           "a": "They were read from HyroTrader's trading rules and FAQ pages on 6 December 2026. The firm has changed limits twice in 2026, so we re-read the relevant page before every order and tell you if a figure has moved."
         }
       ]
+    },
+    {
+      "slug": "legendstrading",
+      "name": "Legends Trading",
+      "short": "Legends",
+      "display": "Legends Trading",
+      "aliases": [
+        "Legends Trading",
+        "Legends",
+        "Legend Trading",
+        "legends trading prop firm",
+        "legends prop firm"
+      ],
+      "market": "Futures",
+      "marketShort": "futures",
+      "site": "https://thelegendstrading.com/",
+      "platforms": "Tradovate, NinjaTrader, Rithmic, Sierra Chart and Quantower",
+      "sizes": [
+        25000,
+        50000,
+        100000,
+        150000
+      ],
+      "headlineProgram": "Apprentice",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "dollarMode": true,
+      "title": "We Pass Your Legends Trading Challenge — Flat $220",
+      "description": "Legends Trading runs three futures plans on an end-of-day trailing floor and no daily loss line. We pass the evaluation for a flat $220 at any size.",
+      "lede": "Legends Trading sells three routes to a funded futures account, and none of them has a daily loss limit. The only line that ends an account is an end-of-day trailing floor, which changes how a pass has to be built rather than how hard it is.",
+      "programs": [
+        {
+          "name": "Apprentice",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1500,
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1500,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": 4,
+          "consistency": "30% in the evaluation, 35% best day on a Master per the firm FAQ",
+          "split": "90/10",
+          "payout": "Up to twice a month once consistency is met",
+          "notes": "A monthly subscription with an activation fee on passing. Four minimum trading days, an end-of-day trailing maximum loss and no daily line. At 25K the card lists 4 contracts or 40 micros; at 150K, 17 contracts or 85 micros."
+        },
+        {
+          "name": "Elite",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1500,
+              2700,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1250,
+              2200,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOD trailing",
+          "minDays": null,
+          "consistency": "40% in the evaluation",
+          "split": "90/10",
+          "payout": "Up to twice a month once consistency is met",
+          "notes": "Bought once, with no activation fee. The 50K target is $2,700 rather than the Apprentice's $3,000, and the floor is $2,200 rather than $2,000. Daily loss limit: none. The cards state no minimum trading days."
+        },
+        {
+          "name": "Straight to Master",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1500,
+              3000,
+              4000,
+              6250
+            ],
+            "target2": null,
+            "daily": null,
+            "max": [
+              1500,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          "maxType": "trailing",
+          "minDays": 10,
+          "consistency": "30%",
+          "split": "90/10",
+          "payout": "Up to twice a month once consistency is met",
+          "notes": "A single purchase that starts at the Master stage rather than after an evaluation. Ten minimum trading days. The 100K and 150K targets are $4,000 and $6,250, below the Apprentice ladder's $6,000 and $9,000, which is the cheapest target on the site and the longest minimum."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Legends Trading is a futures firm based in Calabasas, California, and it sells three routes to the same Master account: a monthly Apprentice subscription with an activation fee, a one-time Elite purchase, and a one-time Straight to Master purchase that skips the evaluation stage entirely. All three trade on Tradovate, NinjaTrader, Rithmic, Sierra Chart and Quantower, with TradingView available through the Tradovate connection.</p><p>The detail that separates Legends from most of its competitors is what is missing. None of the three plans carries a daily loss limit. There is no session line, no intraday stop-out and no reset at midnight. The only number that ends an account is an end-of-day trailing maximum loss, calculated when the trading day closes. That single design choice changes the arithmetic of a pass more than any target on the page, and most of what follows is about it.</p><p>Every figure below is read from Legends Trading's own plans page and help centre on 6 December 2026. The plans page shows two prices for each card, a list price and a discounted price tied to the firm's current code, and this page uses the list price so the arithmetic does not depend on a promotion that ends.</p>",
+        "programs": "<p>The Apprentice is the product the firm leads with. It is billed monthly, and it carries an activation fee once the evaluation is passed: $99 at 25K and 50K, $149 at 100K, $199 at 150K. The profit goals are $1,500, $3,000, $6,000 and $9,000 across the four sizes, which is 6% at every tier. The maximum loss is $1,500, $2,000, $3,000 and $4,000, which is 6% at 25K, 4% at 50K, 3% at 100K and 2.67% at 150K. The percentage shrinks as the account grows; the dollars do not grow as fast as the balance. Four minimum trading days, a 30% consistency rule, and a contract cap that runs from 4 contracts or 40 micros at 25K to 17 contracts or 85 micros at 150K.</p><p>The Elite is bought once and has no activation fee. Its 25K card asks $1,500 against a $1,250 floor, its 50K asks $2,700 against $2,200, its 100K asks $6,000 against $3,000 and its 150K asks $9,000 against $4,500. The cards state no daily loss limit and no minimum trading days, and the consistency requirement is 40% rather than the Apprentice's 30%. The contract caps are lower than the Apprentice's at every size: 2 minis or 20 micros at 25K, 4 or 40 at 50K, 8 or 80 at 100K, 12 or 120 at 150K. That is not a typo on the page; it is the trade the firm makes for a cheaper, smaller-drawdown product.</p><p>Straight to Master starts at the Master stage. Ten minimum trading days, a 30% consistency rule, and targets of $1,500, $3,000, $4,000 and $6,250 at 25K, 50K, 100K and 150K. The last two targets are lower than the Apprentice's, which makes the 100K and 150K versions the cheapest profit goals the firm sells: $4,000 on a $100,000 account is 4%, against 6% on the Apprentice. The floors are the same dollars as the Apprentice at those sizes. The price is higher because the product skips the evaluation, but the target is lower because the firm is selling the Master stage rather than a test.</p><p>Two inconsistencies on the plans page are worth naming rather than smoothing over. The Apprentice 25K card lists 4 contracts or 40 micros, while the Elite 25K card lists 2 contracts or 20 micros, even though the Apprentice is the cheaper product. And the Straight to Master 100K card asks $4,000 while the 150K card asks $6,250, a jump of $2,250 for $50,000 more balance, against the $2,000 jump from 25K to 50K. The firm's own page is the source for both, and a trader should read the card for the exact size rather than assume the ladder is linear.</p><p>Payout terms are common to all three routes: a 90/10 split, requests up to twice a month once the consistency rule is met, and a move to live funded trading after the second payout. The help centre adds a 35% best-day threshold on the Master stage, described in the FAQ as the largest winning day not exceeding 35% of the profit target. That is a withdrawal condition, not an evaluation condition, and it is stricter than the 30% evaluation rule on the Apprentice and the 40% rule on the Elite in the sense that it is measured against the target rather than against total profit.</p>",
+        "dollars": "<p>On a 50K Apprentice the target is $3,000 and the floor is $2,000 below the balance, trailing at the end of each day. There is no daily line, so the only number that ends the account is the floor, and the floor only moves when the day closes. A trader can be $1,800 down at 11am and finish the day flat: no rule has been broken and the floor has not moved. The same trader can finish the day $1,800 down, and the floor is now $1,800 closer to the balance than it was that morning, because the trail follows the end-of-day balance down as well as up.</p><p>That asymmetry is the whole product. Intraday drawdown is free until it is realised at the close; a realised loss is permanent because it lowers the balance the floor trails from. Compare the 50K Elite: a $2,700 target against a $2,200 floor, with the same end-of-day mechanic and a lower contract cap. The Elite gives $200 more room and asks $300 less profit, which is why the one-time price is higher at the same size despite the smaller target.</p><p>Straight to Master at 50K is the Apprentice's arithmetic without the evaluation: $3,000 target, $2,000 floor, ten minimum days. At 100K the target drops to $4,000, which is 4% of the balance and the easiest dollar target on the site, while the floor stays at $3,000. At 150K the target is $6,250 and the floor is $4,000. Read as percentages of the account, the STM 100K asks 4% and allows 3%; the Apprentice 100K asks 6% and allows 3%. The dollars are what a trader actually trades against, and the dollars are why the STM ladder is not simply a more expensive version of the Apprentice.</p><p>Contract caps turn those dollars into points. On the 50K Apprentice, 10 NQ contracts are $200 a point, so the $2,000 floor is 10 points of NQ, and a 30-point stop with ten contracts is $6,000, three times the account's entire room. The same account with 2 contracts is $40 a point, and the floor is 50 points. That is the calculation the plans page does not do for you: the contract cap and the dollar floor together decide whether a strategy fits the account, and the percentage alone hides it.</p>",
+        "lost": "<p>Most failed Legends accounts are lost to the end-of-day mechanic rather than to the target. Four patterns account for the bulk of them.</p>",
+        "lostCards": [
+          {
+            "h": "Treating the absence of a daily line as unlimited room",
+            "p": "No daily loss limit does not mean no limit. The end-of-day floor is the entire budget, and a trader who is $1,500 down on a 50K Apprentice with a $2,000 floor has $500 left. If that loss is realised at the close, the floor moves down with the balance and the next session starts with $500 of room, not $2,000. The rule that matters is not the intraday one that does not exist; it is the close, which fixes the loss permanently."
+          },
+          {
+            "h": "Holding a losing position into the close to avoid realising it",
+            "p": "Because the trail only moves at end of day, a losing position held overnight is not counted until it is closed, and the floor cannot move until then. Traders use that to postpone a loss, and the position keeps losing in the meantime. A gap against the position can take the account below the floor before any decision is possible, which is a breach that arrives without a trade being placed."
+          },
+          {
+            "h": "Sizing from the contract cap instead of the floor",
+            "p": "The 50K Apprentice allows 10 contracts or 50 micros. Ten NQ contracts are $200 a point, so a 10-point move is the whole $2,000 floor. A trader who fills the contract allowance with a 25-point stop has risked $5,000 on a $2,000 budget, and the account ends on the first ordinary adverse swing. The cap is a maximum, not a recommendation, and the floor is the number that decides."
+          },
+          {
+            "h": "Building the pass around one large day",
+            "p": "The 30% consistency rule on the Apprentice means no single day may contribute more than 30% of the pass. On a $3,000 target that is $900. A trader who makes $1,800 in one session has produced 60% of the target in one day and cannot pass until the other days catch up, which usually means trading on when the account would otherwise be finished. The rule turns a good day into an obligation to keep going."
+          }
+        ],
+        "rules": "<p>Four rules decide Legends accounts, and three of them are defined in ways that differ from the CFD firms most traders arrive from.</p><p><strong>The maximum loss trails at end of day, not intraday.</strong> The floor is recalculated when the trading day closes, from the closing balance rather than from the highest equity reached during the session. A spike that takes equity up $2,000 and back before the close does not raise the floor. A close at a new high does. This is the least punishing trailing mechanic in the industry for an intraday trader, and the most punishing for a swing trader who holds through the close, because the floor can move against an open position that has not been closed.</p><p><strong>There is no daily loss limit on any of the three plans.</strong> The Elite cards say it explicitly; the Apprentice and Straight to Master cards do not list one at all. That removes the soft breach that most firms use to close a bad day, and it moves the entire risk decision to the trader. It also means a reset is not available for a daily loss, because there is no daily loss to breach: the only breach is the floor, and on an evaluation a floor breach disqualifies the account and requires a reset or a subscription renewal.</p><p><strong>Consistency is measured differently on the Elite and the Apprentice.</strong> The Apprentice and Straight to Master cards state 30%, the Elite cards 40%, and the help centre FAQ describes a 35% best-day threshold on the Master stage measured against the profit target for withdrawal purposes. A trader who passes at 30% in the evaluation and then produces a 40% day on the Master will not necessarily be paid, because the payout test is a different test. The firm's own documents use both percentages, and the card for the product being bought is the one that governs the evaluation.</p><p><strong>Minimum days differ by route, and the activation fee only exists on one.</strong> Apprentice requires 4 trading days, Straight to Master requires 10, and the Elite cards state no minimum. The activation fee of $99 to $199 applies to the Apprentice only, is paid after passing, and is not refunded by a failed funded account. Elite and Straight to Master do not carry one. The Monday after a breach, the practical difference between the products is the reset price: an Apprentice account is reset by renewal, an Elite or STM account is reset by buying the product again.</p>",
+        "equity": "<p>Two traders, same 50K Apprentice, same $3,000 target. The first risks $150 a trade, which is 3% of the floor, and accepts that the target will take a month. The second risks $600, which is 30% of the floor, because the target is five good trades away. The second trader is not taking more risk for a faster pass. They are taking a risk the floor cannot survive twice, and the end-of-day rule makes the second loss count in full at the close.</p>",
+        "process": "<p>The pass is mechanical once the plan is fixed, and the order matters because a Legends account can be ended by a close rather than by a trade.</p>",
+        "processSteps": [
+          "Confirm the route, the size and the current list price, and whether the Apprentice activation fee applies or the account is a one-time Elite or Straight to Master purchase.",
+          "Read the floor and the contract cap for that exact size. On the 50K Apprentice the floor is $2,000 and the cap is 10 contracts or 50 micros; on the 50K Elite it is $2,200 and 4 contracts or 40 micros.",
+          "Convert the floor into points for the instrument being traded. Ten NQ contracts are $200 a point, so $2,000 is 10 points; the same account with 2 contracts is 50 points.",
+          "Set position size from the floor, not the contract cap, and keep the largest open loss comfortably inside the floor at the close.",
+          "Plan the trading days before the first trade: four for the Apprentice, ten for Straight to Master, and enough profitable days to satisfy the 30% consistency rule without a single day dominating.",
+          "Stop at the target and close every position. The floor is calculated at the close, so an open position on the day the target is reached is still a position the account can lose on.",
+          "Hand back a clean account: no open positions, no pending orders, a statement showing the target reached, and the consistency numbers for the pass."
+        ],
+        "worked": "<p>Take the 50K Apprentice, the size in the middle of the ladder. Target $3,000, floor $2,000, no daily line, ten contracts or fifty micros, four minimum days. At $150 of risk per trade, which is 0.3% of the account, a loser costs $150 and a winner at 1.5R brings $225. Reaching $3,000 takes 20 net winners and the floor absorbs 13 losses. Twenty net winners in four days is not a realistic pace, so a pass takes longer than the minimum, which is allowed: the only clock is the monthly renewal.</p><p>At $300 of risk, a loser costs $300 and a winner brings $450. The target takes 10 net winners and the floor absorbs 6 losses. Six consecutive losses happen in most monthly samples at a 45% win rate, and a 6-loss run at the close is the account. The trader has not sized for a 6% target against a 4% floor; they have sized for an 8% floor that does not exist.</p><p>Now translate into contracts. On NQ, one contract is $20 a point and a micro is $2. Ten contracts are $200 a point, so a 30-point stop is $6,000 and the whole $2,000 floor is 10 points. Four contracts are $80 a point, and a 25-point stop is $2,000, exactly the floor. Two contracts are $40 a point and a 25-point stop is $1,000, half the floor. The same $2,000 floor is 50 points with two contracts, 25 with four and 10 with ten, and the strategy has to fit one of those. On a normal NQ day the range is often 300 points or more, so a 25-point stop is a tight trade and a 50-point stop is an ordinary one: the workable contract count on a 50K Apprentice is two to four, not the ten the card allows.</p><p>The 50K Elite changes both numbers. Target $2,700, floor $2,200, four contracts or forty micros. Four contracts are $80 a point, so the floor is 27.5 points, and a 25-point stop risks $2,000 of the $2,200. The Elite's lower cap makes the same instruments smaller in dollar terms even though its floor is larger, which is the point of the product: less room to lose on a single position, more room in total.</p><p>Straight to Master is the same arithmetic with a different clock. Ten minimum days at 50K, target $3,000, floor $2,000, ten contracts. The target per day is $300, and at four contracts a $300 day is 3.75 points of NQ. That is a target a single decent trade can produce, which is why the ten days, not the target, is the constraint. A trader who reaches $3,000 on day three has not passed; they have to keep the account alive for seven more sessions without giving back the gain and without a day contributing more than 30% of the total.</p>",
+        "sizing": "<p>Position size is the only variable a trader controls on a Legends account, and the absence of a daily line makes it more important, not less. The floor is fixed in dollars, the contract cap is fixed in contracts, and the point value of the instrument converts one into the other. On a 50K Apprentice with $2,000 of room, a 1% risk is $500, which is four losses to the floor; a 0.25% risk is $125, which is sixteen. The risk table below reads the same limits across a normal range of sizes, with the daily column empty because there is no daily line to breach.</p><p>The contract cap is a second, independent limit that bites on some instruments and not others. Ten NQ contracts are $200 a point, so the cap is reached at 10 points of adverse movement for a $2,000 floor. Ten MES contracts are $50 a point, so the same cap is 40 points. Ten MNQ contracts are $20 a point, so it is 100 points. The same account and the same cap produce very different trades depending on what is being traded, and the dollar floor is the number that keeps those trades honest.</p><p>The 150K Apprentice is the tightest ladder in percentage terms: a $9,000 target against a $4,000 floor is 6% against 2.67%. The contract cap of 17 contracts is $340 a point on NQ, so the floor is under 12 points. A trader on the largest account has less relative room than one on the 25K, and the contract cap does not shrink to compensate. That is a fact about the ladder, not a criticism: the firm prices the largest account for traders who trade index futures in small clips, and the arithmetic says so.</p>",
+        "payout": "<p>Passing leads to a Master account, and the Master stage runs on its own payout terms. The split is 90/10 from the first approved payout, requests may be made up to twice a month, and the firm says traders join live funded trading after the second payout while keeping the same split. Payment is through Rise according to the help centre, with a minimum withdrawal of $500.</p><p>The consistency test on the Master is a withdrawal test, and it is the rule that catches traders who passed comfortably. The help centre FAQ states that the largest winning day must not exceed 35% of the profit target before a payout can be requested, and that a trader whose best day is above the threshold must keep trading until the percentage falls. Read carefully, that is measured against the target rather than against total profit, which makes it stricter than a conventional best-day share. On a 50K Master with a $3,000 target, 35% is $1,050: a single $1,500 day blocks a payout until enough other profit arrives to bring the share below the line.</p><p>There is also a cap on what each payout can be, and it is expressed in dollars rather than as a percentage of profit. The published Elite Master table in third-party reviews lists buffers, trailing drawdowns, daily limits and per-cycle maximums by size, and the maximums are a fraction of the profit the account can generate. A trader who reaches the target quickly and expects the whole gain at once will find the first payout smaller than the profit on the account, with the remainder reachable through later cycles. That is not a deduction; it is a pacing rule, and the firm's reply to a public review of it was that the 90/10 split applies to each approved payout and is separate from the profit targets and maximum payout amounts.</p><p>The practical sequence is therefore: pass, trade the Master to the target again, satisfy the 35% best-day rule, request a payout, repeat until the second payout, then move to live funded trading. The 90% share is real, but it is paid in instalments tied to a target rather than against the account's whole profit, and the pacing is the part most traders underestimate.</p>",
+        "handover": "<p>What comes back from a Legends pass is a Master account on the same platform and connection chosen at purchase, with the rules that will govern it: a trailing maximum loss at the same dollar level as the plan, no daily line, a 35% best-day payout test and a 90/10 split. The account is a simulation at the Master stage; live funded trading begins after the second payout and is arranged with the firm's funding partners rather than on the same dashboard.</p><p>The handover is personal: the account, the Tradovate or Rithmic connection and the credentials belong to the trader, and the service hands back a passed account rather than a managed one. Open positions, pending orders and the trade history remain visible to the firm, and any rule breach found after the handover belongs to the account holder. The monthly Apprentice subscription continues while the account is in use; a Master account that came from an Apprentice subscription is not billed as a new product, but the subscription that produced it does not disappear.</p><p>One thing the service cannot hand over is the consistency record. A pass built on a single large day may satisfy the target and fail the 30% evaluation rule, and a Master built on a single large day may satisfy the target and fail the 35% withdrawal rule. The record of how the profit was produced travels with the account, which is why the passes are built day by day rather than in one session even when the target is reachable in one.</p>",
+        "fit": "<p>The choice between the three Legends routes is a choice between a monthly test, a cheaper test and a shorter ladder, not a choice between difficulty levels.</p>",
+        "fits": [
+          {
+            "program": "Apprentice",
+            "profile": "A trader who wants the lowest entry cost and can wait out four days",
+            "why": "The monthly subscription plus activation fee is the cheapest way to start, and the 50K and 100K cards give the most relative room of any Apprentice size. It suits a trader with a repeatable intraday method who can produce 6% over a few weeks and keep a single day under 30% of the total."
+          },
+          {
+            "program": "Elite",
+            "profile": "A trader who wants the lowest total cost for one attempt",
+            "why": "One payment, no activation fee, no minimum days and a smaller contract cap that makes position sizing safer. The 50K asks $2,700 against a $2,200 floor, which is the most balanced target-to-floor ratio on the site, and the 40% consistency rule is looser than the Apprentice's 30%."
+          },
+          {
+            "program": "Straight to Master",
+            "profile": "A trader who already has a Master-stage method and wants the shortest path to payout",
+            "why": "It skips the evaluation and starts at the stage that pays. The 100K target of $4,000 is the lowest dollar target on the site, and ten trading days is the only real constraint. It is the right buy for a trader who has passed elsewhere and wants the payout cycle without a second test."
+          }
+        ],
+        "limits": "<p>This page will not tell you that a Legends pass is easier than it is. The end-of-day trailing floor is forgiving to an intraday trader and unforgiving to one who holds losses into the close, and the absence of a daily line removes the automatic stop that most firms impose. The arithmetic on this page assumes a trader who sizes from the floor; a trader who sizes from the contract cap will find the floor arrives much sooner than the table suggests.</p><p>It will not promise a payout. The Master stage has its own consistency threshold and its own per-cycle caps, the firm's documents use 30%, 35% and 40% in different places, and the payout is discretionary in the sense that every prop firm's is: a rule breach found later can void it. The service can hand back a passed account and a clean record; it cannot guarantee the firm's review.</p><p>It will not quote a price that depends on a promotion. The plans page carries list prices and discounted prices tied to codes, and the discounts change. The figures here are list prices read on 6 December 2026. If the firm has changed a floor, a target or a contract cap since then, the firm's page governs and this page is out of date, which is why every section names the source.</p><p>Finally, it will not treat the three routes as interchangeable. The Apprentice's activation fee, the Elite's lower contract cap and the Straight to Master's ten-day minimum are different products with different arithmetic, and the right one depends on how a trader loses money rather than on which card looks cheapest.</p>",
+        "history": "<p>Legends Trading Group, Inc. is registered at an address in Calabasas, California, and its risk disclosure is written for futures rather than CFDs: CFTC Rule 4.41, simulated performance, and the standard warning that futures trading involves substantial risk. The firm sells evaluations and Master accounts on Tradovate, NinjaTrader, Rithmic, Sierra Chart and Quantower, and TradingView is available through the Tradovate connection. Purchases require choosing Tradovate or Rithmic before checkout.</p><p>The product line has changed repeatedly through 2025 and 2026. The Apprentice plan was updated in January 2026 to end-of-day tracking with a one-day pass option and no scaling, the Elite structure was simplified in November 2025, and the Master rules were updated again in January 2026. Third-party trackers record changes to the Elite minimum days and payout caps as recently as 3 December 2026. That history matters for anyone reading an old review: a figure from a 2026 article may describe a product that no longer exists.</p><p>The firm is not a broker. It sells simulated evaluations and Master accounts, and the live funded stage is described as being matched with funding partners whose trades are executed through a regulated brokerage. That is the standard structure in futures prop trading, and it means the firm's own documents, not a broker statement, are the record of what the account may do.</p>",
+        "instruments": "<p>Legends is a futures firm, so the instruments are exchange-traded contracts rather than CFDs: NQ and MNQ, ES and MES, YM and MYM, RTY and M2K, CL and MCL, GC and MGC, and the micro equivalents across the CME complex. The contract caps on the plans page are written in minis and micros, which is the unit that matters: 10 contracts or 50 micros at 50K means ten full-size contracts or fifty micros, not fifty contracts of either kind.</p><p>The platform choice changes the data feed and the execution route rather than the rules. Tradovate and Rithmic are the two connections offered at checkout; NinjaTrader, Sierra Chart and Quantower connect through those routes, and TradingView connects through Tradovate. A trader who already has a NinjaTrader licence can use it, but the account still lives on the Legends dashboard and the limits are enforced there.</p><p>The instruments also decide what the dollar floor means. A $2,000 floor on a 50K Apprentice is 10 points of NQ at ten contracts, 40 points of MES at ten contracts, or 100 points of MNQ at ten contracts. The same account supports a 100-point stop on micros and a 10-point stop on minis, and a strategy built for one is not transferable to the other without resizing. That is the single most useful calculation to do before buying the plan.</p>",
+        "why": "<p>We wrote this page because Legends is one of the futures firms traders ask about most and one of the least clearly documented. Its plans page lists three products with different billing models, two different consistency rules and a contract ladder that does not move in step with the dollar limits, and the help centre adds a payout threshold that appears nowhere on the cards. A trader comparing the 50K Apprentice with the 50K Elite is comparing a $3,000 target against a $2,700 one and a $2,000 floor against a $2,200 one, and the page should say so in dollars rather than in percentages that hide the difference.</p><p>The service on this site is simple: we complete the evaluation to its target under the firm's rules for a flat $220 at any account size, and retries are covered. Legends is a good fit for that because the rules are arithmetic rather than discretionary: a target, a trailing floor calculated at the close, a contract cap and a consistency percentage. There is nothing in the evaluation that depends on a reviewer's mood, which is the kind of rulebook a pass can be built against.</p><p>If the firm changes a number, the firm's page wins. We re-read the plans and help centre before an order and confirm the current terms in writing, because a page like this is a snapshot and a rulebook is a moving target.</p>"
+      },
+      "faq": [
+        {
+          "q": "Does Legends Trading have a daily loss limit?",
+          "a": "No. All three plans carry an end-of-day trailing maximum loss and no daily line. The Elite cards state 'Daily Loss Limit: None'; the Apprentice and Straight to Master cards do not list one. The absence of a daily line means the only limit that ends the account is the trailing floor, calculated when the trading day closes."
+        },
+        {
+          "q": "How does the Legends end-of-day trailing drawdown work?",
+          "a": "The maximum loss is recalculated at the end of each trading day from the closing balance, and the floor follows the balance upward and downward. An intraday spike does not move it; a close at a new high does. A loss realised at the close lowers the balance and therefore the floor, which is why an unrealised loss held overnight is not free."
+        },
+        {
+          "q": "What is the profit target on a 50K Legends account?",
+          "a": "It depends on the route. Apprentice asks $3,000, Elite asks $2,700, and Straight to Master asks $3,000. The floors are $2,000, $2,200 and $2,000 respectively. Read the card for the exact product rather than assuming the ladder is uniform."
+        },
+        {
+          "q": "How many trading days do I need for a Legends pass?",
+          "a": "Four on the Apprentice, none stated on the Elite cards, and ten on Straight to Master. The Apprentice also carries a 30% consistency rule, the Elite 40%, and Straight to Master 30%. The minimum days are a floor, not a pace: a pass can take as long as the subscription lasts."
+        },
+        {
+          "q": "What contract size can I trade on Legends?",
+          "a": "The plans page lists a cap per size and route. The 50K Apprentice allows 10 contracts or 50 micros; the 50K Elite allows 4 contracts or 40 micros; Straight to Master 50K allows 10 contracts or 50 micros. The cap is a maximum, and the dollar floor usually binds long before it does."
+        },
+        {
+          "q": "What is the Legends profit split and payout schedule?",
+          "a": "90/10, with requests up to twice a month once the consistency rule is satisfied, and a move to live funded trading after the second payout. The help centre adds a 35% best-day threshold on the Master stage measured against the profit target, which is a withdrawal test rather than an evaluation rule."
+        },
+        {
+          "q": "Is there an activation fee at Legends Trading?",
+          "a": "Only on the Apprentice, where it is $99 at 25K and 50K, $149 at 100K and $199 at 150K, paid after passing. The Elite and Straight to Master are one-time purchases with no activation fee. The activation fee is not refunded by a failed funded account."
+        },
+        {
+          "q": "What happens if I breach a Legends account?",
+          "a": "On an Apprentice evaluation a floor breach disqualifies the account, and the trader buys a reset or waits for the subscription renewal, which includes a complimentary reset. On a Master or Straight to Master account a floor breach liquidates the account and a reset must be purchased to continue."
+        },
+        {
+          "q": "Which platforms can I use with Legends Trading?",
+          "a": "Tradovate, NinjaTrader, Rithmic, Sierra Chart and Quantower, with TradingView available through the Tradovate connection. Tradovate or Rithmic must be chosen at purchase, and the other platforms connect through those routes."
+        },
+        {
+          "q": "Is the $220 pass available on all Legends sizes?",
+          "a": "Yes. The fee is flat at $220 at any account size and any of the three routes. We re-read the current plans and help centre before an order and confirm the exact target, floor and contract cap for that size in writing before anything is bought."
+        }
+      ]
+    },
+    {
+      "slug": "edgefunder",
+      "name": "The Edge Funder",
+      "short": "Edge Funder",
+      "display": "The Edge Funder",
+      "aliases": [
+        "Edge Funder",
+        "The Edge Funder",
+        "EdgeFunder",
+        "edge funder prop firm",
+        "the edge funder prop firm"
+      ],
+      "market": "Futures",
+      "marketShort": "futures",
+      "site": "https://theedgefunder.com/",
+      "platforms": "Volumetrica, Volsys and Quantower",
+      "sizes": [
+        25000,
+        50000,
+        100000,
+        150000
+      ],
+      "headlineProgram": "Standard V2 Instant",
+      "headlineSize": 100000,
+      "assumedRR": 1.5,
+      "dollarMode": true,
+      "h1": "We pass your Edge Funder account",
+      "lostHeading": "Where Edge Funder accounts are actually lost",
+      "title": "We Pass Your Edge Funder Account — Flat $220",
+      "description": "Edge Funder skips the evaluation and pays from a $1,500 to $9,000 threshold. We trade the instant account to its payout line for a flat $220.",
+      "lede": "The Edge Funder sells what most firms only advertise: an instant funded futures account with no evaluation. The target is a payout threshold rather than a pass mark, and the whole product is built around getting to it without touching a daily loss line that is far tighter than the account's total room.",
+      "programs": [
+        {
+          "name": "Standard V2 Instant",
+          "market": "Futures",
+          "usd": {
+            "target1": [
+              1500,
+              3000,
+              6000,
+              9000
+            ],
+            "target2": null,
+            "daily": [
+              500,
+              1000,
+              2000,
+              3000
+            ],
+            "max": [
+              1000,
+              2000,
+              3000,
+              4500
+            ]
+          },
+          "maxType": "EOP trailing",
+          "minDays": 5,
+          "consistency": "25% of the payout threshold",
+          "split": "90/10",
+          "payout": "Any day once eligible, minimum $1,000",
+          "notes": "No evaluation. The profit target shown is the first payout threshold, not a pass mark. Five qualifying trading days of at least $150 profit, a 25% consistency rule measured against the threshold, a daily loss limit and an end-of-position trailing maximum. No resets, no hedging, no micro scalping, and trades must be held at least 60 seconds."
+        }
+      ],
+      "copy": {
+        "intro": "<p>The Edge Funder is a futures firm that sells one thing: an instant funded account. There is no evaluation, no phase one, no pass mark. A trader buys the account, trades it, and requests a payout once the profit clears the account's threshold. That structure removes the event most firms sell, which is the pass, and replaces it with a different problem: qualifying for the first withdrawal without breaching a daily line that is much tighter than the account's total loss allowance.</p><p>The product is called Standard V2 Instant. Accounts bought before 15 September 2026 sit on an older rule set the firm still honours, with a 20% consistency rule, seven minimum trading days and a 50% withdrawal limit on eligible profit. Accounts bought after that date use the V2 terms described on this page: five qualifying days, a 25% consistency rule, a 90/10 split and payout caps that depend on account size.</p><p>Every figure here is read from the firm's own account cards, trading rules and terms on 6 December 2026. The numbers are dollars rather than percentages because the firm publishes them that way, and because they do not scale neatly with the account size: the largest account on the ladder gets less relative room than the smallest, which changes which size is actually the safest.</p>",
+        "programs": "<p>There is one product and four sizes. A 25K account costs $227 and carries a $1,500 payout threshold, a $500 daily loss limit, a $1,000 maximum loss and a position cap of 2 minis or 20 micros. A 50K account costs $317 with a $3,000 threshold, a $1,000 daily limit, a $2,000 maximum and 5 minis or 50 micros. A 100K account costs $427 with a $6,000 threshold, a $2,000 daily limit, a $3,000 maximum and 10 minis or 100 micros. A 150K account costs $487 with a $9,000 threshold, a $3,000 daily limit, a $4,500 maximum and 15 minis or 150 micros.</p><p>Every account carries the same conditions: five minimum trading days, each worth at least $150 of profit for it to count; a 25% consistency rule measured against the payout threshold; a 90/10 split; a $1,000 minimum payout; no resets; no hedging; no micro scalping; and a rule that every trade must be held for at least 60 seconds. The firm permits up to five funded accounts and a combined $750,000 allocation, and its terms require at least one trade per trading month to keep an account active.</p><p>The thresholds are not targets in the evaluation sense. They are the profit that must sit above the starting balance before a withdrawal request is accepted, and the payout is capped separately. On a 25K account the first payout is $1,000 and the threshold is $1,500: clearing the threshold does not let the trader withdraw the whole $1,500. On a 50K account the threshold is $3,000, the first three payouts are capped at $2,000 each and the fourth and later ones at $2,500. On a 100K account the cap is $2,500 for the first three and $3,000 afterwards, and on a 150K account $3,000 and then $3,500.</p><p>That combination produces the arithmetic the marketing does not lead with. A 150K account has the largest dollar limits and the worst percentages: the maximum loss is 3% of the account, the daily limit 2%, and the threshold 6%. The 25K has a 4% maximum, a 2% daily and a 6% threshold. The size that looks safest by dollars is not the safest by proportion, and a trader choosing between 25K and 150K is choosing between two different risk shapes rather than two quantities of the same one.</p>",
+        "dollars": "<p>On a 100K account the numbers are a $6,000 threshold, a $2,000 daily limit and a $3,000 maximum loss, with 10 minis or 100 micros. The daily limit is two thirds of the entire loss budget. That ratio is the product: a trader can lose $2,000 in one day, and the second such day ends the account, because the remaining room after one full daily loss is $1,000. There is no sequence in which two ordinary losing sessions are survivable.</p><p>Convert to points and the constraint sharpens. Ten NQ contracts are $200 a point, so a $2,000 daily limit is 10 points and a $3,000 maximum is 15 points. A single 15-point adverse move at the contract cap ends the account regardless of which day it happens. Two contracts are $40 a point, making the daily limit 50 points and the maximum 75; four contracts make it 25 and 37.5. The position cap of ten contracts is not usable with an ordinary futures stop on a 100K account, and the same is true at every size: the 150K permits 15 contracts, which is $300 a point and a 10-point daily limit.</p><p>The 25K is proportionally the most generous and absolutely the most dangerous. A $1,000 maximum and a $500 daily limit with 2 contracts means $40 a point: the daily limit is 12.5 points and the maximum 25. The dollars are small enough to look harmless, and the thresholds are small too, so the account can be passed and paid in a short time. But the same 12.5-point day that would be noise on a 150K account ends a 25K one, and there is no reset: a breach is a new purchase.</p><p>The trailing behaviour is the other dollar question. The firm describes the maximum loss as end-of-position trailing, calculated from realised gains, which means an open profit does not move the floor until it is closed. That is friendlier than an intraday trail, because a spike that gives back half its gain before the position closes has not tightened the line. It is stricter than a static floor, because every closed profit raises the level the account must defend, and the firm's rules state that the trail locks once it reaches the starting balance.</p>",
+        "lost": "<p>Instant accounts are lost faster than evaluations, because there is no pass to interrupt the trading and the daily line is close to the total room. Four patterns account for most failed Edge Funder accounts.</p>",
+        "lostCards": [
+          {
+            "h": "Sizing for the maximum instead of the daily line",
+            "p": "On a 100K account the maximum is $3,000 and the daily limit is $2,000. A trader who sizes a stop at 2.5% has risked $2,500: inside the maximum, outside the daily limit, and the account is closed for a breach even though it still has $500 of total room. The daily line, not the maximum, is the binding limit on any single session."
+          },
+          {
+            "h": "Filling the contract allowance",
+            "p": "The 100K account permits 10 minis, which is $200 a point on NQ. Ten points of adverse movement is the daily limit and fifteen is the account. An ordinary 30-point stop with the full allowance is $6,000, twice the entire loss budget. The cap is a ceiling for a reason: the firm expects traders to use a fraction of it, and a trader who fills it is trading a different account from the one the arithmetic describes."
+          },
+          {
+            "h": "Ignoring the 25% consistency rule until the first payout request",
+            "p": "The 25% rule is measured against the payout threshold, not against profit. On a 100K account the threshold is $6,000, so the largest day may not exceed $1,500. A trader who makes $2,500 in one session has exceeded the threshold's 25% and, under the firm's rule, the profit required for payout increases to the point where that day no longer dominates. The account is not breached; the payout is simply postponed until the rest of the profit catches up."
+          },
+          {
+            "h": "Treating an instant account like an evaluation",
+            "p": "There is no pass and no reset. A trader who breaches the daily line on an evaluation buys a reset; on Edge Funder the account is closed and the only route back is a new purchase at full price. The absence of a reset changes the value of a stop: an evaluation stop protects a $99 fee, an instant-account stop protects a $427 purchase with no second chance attached."
+          }
+        ],
+        "rules": "<p>Four rules decide Edge Funder accounts, and the first three are checks that a trader coming from a conventional evaluation will not expect.</p><p><strong>The daily loss limit is a hard limit, not a soft breach.</strong> The firm's account cards list a daily loss limit per size and its trading rules describe the account as closed on breach. There is no warning day and no reset. On a 100K account the daily limit is $2,000, and a breach ends a $427 purchase. That is the difference between an evaluation at a firm that resets and an instant account: the only protection is the stop.</p><p><strong>The maximum loss trails on realised gains, not on equity.</strong> End-of-position trailing means the floor moves when a position closes at a profit, not while it is open. The firm's rules say the trail locks once it reaches the starting balance. A trader who is $1,000 up on a 100K account, with a $3,000 maximum, is defending a floor $2,000 below the starting balance; once closed profit carries the trail to the starting balance it stops moving, and the account's room becomes a fixed band above the start rather than a shrinking one.</p><p><strong>Every trade must be held at least 60 seconds, and micro scalping and hedging are prohibited.</strong> The holding rule is enforced per trade, so a position opened and closed in 45 seconds is a violation even if it wins. Micro scalping is banned as a category, and hedging is defined broadly enough in the terms to cover opposing positions on correlated instruments. The firm's older help pages also ban expert advisors and bots, with an instant ban on detection, and require at least one trade per trading month to keep the account active.</p><p><strong>Qualification for a payout is a five-day, $150-a-day exercise.</strong> Five trading days must each produce at least $150 of profit before a request is accepted, and the 25% consistency rule applies to the day count as well as to the withdrawal: a day whose profit exceeds 25% of the threshold does not count toward the seven-day rule under the original terms, and under V2 it raises the profit required before payout. A trader can be profitable, above the threshold, and still waiting, because the qualifying days and the consistency test are separate from the threshold itself.</p>",
+        "equity": "<p>Two traders, same 100K account, same $6,000 threshold. The first risks $400 a trade, a fifth of the daily limit, and accepts that qualifying will take a month of five-day cycles. The second risks $1,800 because the threshold is four good trades away. The second is not faster: one loss uses 90% of the daily limit, and the next loss closes the account before the threshold is anywhere near.</p>",
+        "process": "<p>There is no pass to execute, so the work is a qualification cycle rather than an evaluation. The order still matters, because the daily line and the consistency rule are checked before the threshold is paid.</p>",
+        "processSteps": [
+          "Confirm the size and the current price, and read the daily limit and maximum loss for that exact size rather than another rung of the ladder.",
+          "Convert both limits into points for the instrument being traded. On a 100K, 10 NQ contracts are $200 a point, so the $2,000 daily limit is 10 points and the $3,000 maximum is 15.",
+          "Choose a contract count that leaves the daily limit at least four ordinary stops away; two to four contracts on a 100K NQ account is the working range, not ten.",
+          "Plan five qualifying days of at least $150 each, and keep every day's profit under 25% of the threshold: $1,500 on a 100K account.",
+          "Hold every trade at least 60 seconds, avoid hedging and micro scalping, and keep at least one trade in every trading month.",
+          "Stop once the threshold is cleared and the five days are recorded, and leave no open position in the way of the review.",
+          "Request the payout through the dashboard, expecting the account-size cap rather than the full profit, and wait for the payment to clear before trading again."
+        ],
+        "worked": "<p>Take the 100K account, the middle of the ladder and the one most traders buy. Price $427, threshold $6,000, daily limit $2,000, maximum $3,000, ten contracts or one hundred micros, five qualifying days, 25% consistency. The threshold is 6% of the account and the maximum is 3%: the account has to earn twice what it is allowed to lose, and it has to do it five qualifying days at a time.</p><p>At two NQ contracts, one point is $40. A 50-point stop costs $2,000, which is the entire daily limit, so a 25-point stop at two contracts is the largest a trader can use twice in a day. At four contracts, one point is $80, and a 25-point stop costs $2,000: one trade and the day is gone. At one contract, one point is $20, and a 50-point stop is $1,000, half the daily limit, with the $3,000 maximum absorbing three such stops.</p><p>The threshold takes 300 points of NQ at one contract, or 30 points a day across ten days. At 0.25% risk, which is $250 on a 100K account, a loser costs $250 and a winner at 1.5R brings $375. Reaching $6,000 takes 16 net winners, and the maximum absorbs 12 losses. At 0.5% risk a loser costs $500, the target takes eight net winners and the maximum six losses; the daily limit absorbs four. The second trader needs a 50% win rate over a short sample to survive, and the first needs a 40% one over a longer one. Neither is a promise, but the second is a bet on the order of the losses as much as on the edge.</p><p>The consistency rule caps any single day at $1,500 on this account. A trader who produces $2,000 in one session has cleared a third of the threshold in a day and, under the firm's rule, the profit required for payout rises so that the day is no longer 25% or more of it. The correct response is not to keep trading for a bigger day; it is to keep the other days coming until the share falls.</p><p>The payout is where the arithmetic surprises people. The threshold is $6,000 and the first three payouts are capped at $2,500. A trader who reaches $6,000 and requests immediately receives at most $2,500, with the remainder staying on the account. The 90/10 split applies to the approved payout, so the transfer is $2,250 and the account keeps the rest as buffer. The second and third payouts follow the same cap, and only from the fourth does the ceiling rise to $3,000. The account can be profitable and still pay out in instalments of less than half its profit.</p>",
+        "sizing": "<p>Edge Funder is the clearest case on this site for sizing from the daily line rather than the maximum. The daily limit is half to two thirds of the total room at every size, so a trader who sizes against the maximum will breach the daily line before the account is anywhere near its end. On a 100K the daily limit is $2,000 and the maximum is $3,000; on a 150K it is $3,000 against $4,500; on a 25K it is $500 against $1,000. In every case the daily number is the one that closes the account first.</p><p>The table below reads the same limits across a range of risk per position, with the daily column populated because this product has one. At 0.25% risk on a 100K account, a loss is $250, eight consecutive losses reach the $2,000 daily limit and twelve reach the $3,000 maximum. At 1% risk, a loss is $1,000, two losses reach the daily limit and three reach the maximum. The gap between eight and two is the entire difference between an account that survives a bad week and one that does not.</p><p>The contract cap adds a second ceiling. On the 100K, ten NQ contracts are $200 a point, so the cap itself allows a 10-point move to consume the daily limit. Using the cap at full size makes the stop a 10-point stop whether the strategy wants one or not. At two contracts the same daily limit buys 50 points, which is a normal intraday stop on NQ, and at one contract 100 points. The arithmetic points to one to four contracts on a 100K account for anything resembling a swing intraday trade.</p>",
+        "payout": "<p>Payouts are the product's real target, and the rules are more layered than the threshold suggests. The first requirement is five qualifying trading days, each producing at least $150 of profit. The second is the 25% consistency rule, measured against the payout threshold rather than against total profit: on a 100K account the largest day may not exceed $1,500. A day above that does not void the account, but it raises the profit required before a payout can be approved, which is the same outcome with a slower clock.</p><p>The split is 90/10, the minimum payout is $1,000, and the firm charges no withdrawal processing fee. Requests can be made any day once the account is eligible, with no cooldown between payouts, though the firm asks traders to wait until an approved payout has left the account before continuing to trade. Payment is processed promptly subject to the payment provider and bank timings.</p><p>The caps are the part to read twice. A 25K account pays $1,000 fixed on every payout, against a $1,500 threshold: the account can never pay out the full threshold in one request. A 50K account pays up to $2,000 for the first three and $2,500 from the fourth, against a $3,000 threshold. A 100K pays $2,500 then $3,000 against $6,000, and a 150K pays $3,000 then $3,500 against $9,000. The thresholds are cumulative targets rather than withdrawal amounts, and the account retains the difference as buffer, which is also the drawdown room the next cycle trades against.</p><p>The older rule set still applies to accounts bought before 15 September 2026 and is worth knowing because reviews and videos often describe it. Original Standard requires seven trading days of at least $150, a 20% consistency rule, and permits withdrawal of 50% of eligible profits up to $5,000 per account, with a $150 minimum. From the fourth successful payout those accounts may withdraw the full eligible amount including the threshold balance. The two rule sets are different products sold under one name, and the purchase date decides which one applies.</p>",
+        "handover": "<p>What comes back from an Edge Funder pass is an instant account that is already funded, with its rules unchanged after the first payout: the same daily limit, the same end-of-position trailing maximum, the same 25% consistency rule and the same 90/10 split. The account is not reset after a payout, and the threshold is not a one-time gate: profit above it accumulates and future requests are measured against the new balance and the same consistency test.</p><p>The handover is a dashboard and a rulebook rather than a certificate. The account is personal, the platform connection is chosen at purchase, and the firm's terms allow up to five funded accounts and a $750,000 combined allocation. Trades must be held at least 60 seconds, hedging and micro scalping are prohibited, and the inactivity rule requires at least one trade per trading month. A breach closes the account and there is no reset, so the value of the handover is the account's remaining room rather than a fresh start.</p><p>Because there is no evaluation stage, there is also no pass event for the firm to review separately: the first payout request is the review. Everything the account has done up to that point, including the holding times, the consistency of the days and the realised-gain trail, is checked at the point of payment. A trader who has been profitable but has been closing positions in 45 seconds has not been trading within the rules, and the check happens when the money is requested rather than at the start.</p>",
+        "fit": "<p>Edge Funder is a single product, so the choice is a choice of size rather than of plan, and the right size is the one whose daily limit fits the stop the strategy actually uses.</p>",
+        "fits": [
+          {
+            "program": "25K — $1,000 maximum, $500 daily",
+            "profile": "A trader with a small stop and a fast method",
+            "why": "The cheapest account on the ladder and the easiest to qualify in dollar terms: a $1,500 threshold and $1,000 payouts. It suits micros, where a $500 daily limit is 25 points of MNQ at ten contracts, and it punishes any strategy that needs room on minis. There is no reset, so the $227 purchase is the whole risk."
+          },
+          {
+            "program": "100K — $3,000 maximum, $2,000 daily",
+            "profile": "A trader who trades NQ or ES in clips of one to four contracts",
+            "why": "The balanced rung: 2% daily and 3% maximum, a $6,000 threshold and a $2,500 first payout. Two contracts give a 50-point stop inside the daily limit, which is a workable NQ trade. It is the size most traders should start with if the strategy is intraday futures rather than micros."
+          },
+          {
+            "program": "150K — $4,500 maximum, $3,000 daily",
+            "profile": "A trader who wants the largest payout ceiling and can trade small",
+            "why": "The threshold is $9,000 and the fourth payout reaches $3,500, the highest on the ladder. The percentages are the tightest: 2% daily, 3% maximum, and 15 contracts would make the daily limit a 10-point move. It only works for a trader who treats the contract cap as a ceiling and trades a fraction of it."
+          }
+        ],
+        "limits": "<p>This page will not call an instant account easier than an evaluation. It removes the pass, and it replaces it with a daily loss limit that is half to two thirds of the entire budget and a consistency rule that can postpone a payout the trader has already earned. The dollars on the account are real in the sense that a breach costs a new purchase, and there is no reset to soften the mistake.</p><p>It will not promise a payout at the threshold. The caps are published per size, the consistency rule is measured against the threshold, and the five qualifying days must each produce $150. A trader can be above the threshold and still waiting for the cycle to qualify, and a trader can qualify and still receive less than the threshold in the first payment. Both are in the firm's own rules and both are described above.</p><p>It will not hide the two rule sets. Accounts bought before 15 September 2026 use the original terms: seven days, a 20% consistency rule, 50% of eligible profits up to $5,000 and a $150 minimum. Accounts bought after that date use V2: five days, 25%, a $1,000 minimum and the payout caps in this page. A review from earlier in 2026 may describe the first set, and the purchase date decides which one a trader is actually on.</p><p>Finally, it will not treat the four sizes as one product at different scales. The 25K has a 4% maximum and a 2% daily; the 150K has 3% and 2%. The dollars grow faster than the room, and the contract cap grows faster than both. Choosing a size is choosing a strategy that fits its limits, not buying more of the same account.</p>",
+        "history": "<p>The Edge Funder launched in 2025 and its model is instant funding rather than evaluations: the firm's homepage leads with no monthly fee, no activation fee and a first payout threshold, and it describes the account as a funded futures account from the moment of purchase. The firm publishes its funded account agreement and terms, and it versioned the rules on 15 September 2026, which is unusually explicit for the sector: the agreement states which accounts are on the original terms and which are on Standard V2.</p><p>The product changed several things at that version. The minimum trading days fell from seven to five, the consistency rule moved from 20% to 25%, the minimum payout rose from $150 to $1,000, resets were removed, and payout caps by account size replaced the original 50% of eligible profit up to $5,000. The platform lineup at launch was Volumetrica, Volsys and Quantower, and the firm operates as a futures prop with simulated accounts rather than a broker.</p><p>That version history is the most useful thing to know when reading about the firm. Most of the reviews online were written against the original terms, and the difference between a $150 minimum payout with a 50% withdrawal cap and a $1,000 minimum with a $2,500 ceiling is large enough that the two products should not be compared. The firm's own agreement is the document that decides which applies, and it turns on the purchase date.</p>",
+        "instruments": "<p>The Edge Funder is a futures firm, so the instruments are CME contracts: NQ, MNQ, ES, MES, YM, MYM, RTY, M2K, CL, MCL, GC, MGC and the rest of the micro and mini complex. The position caps are written in minis and micros per size, and the dollar limits are what make those caps meaningful: ten minis on a 100K account is $200 a point on NQ, so the daily limit is ten points, while the same ten contracts on MES are $50 a point and the daily limit is forty points.</p><p>The platform is chosen at purchase from Volumetrica, Volsys and Quantower at launch, and the account lives on the Edge Funder dashboard regardless of platform. The firm does not offer MetaTrader or TradingView, so a trader arriving from a CFD firm with an MT5 workflow will need to rebuild it on a futures platform before the account can be traded at all.</p><p>The instruments decide whether the account's limits are workable. A 25K account with a $500 daily limit and a 2-mini cap has $40 a point on NQ, so the daily limit is 12.5 points: a scalp on the open can consume it. The same account on MNQ at 20 micros has $4 a point, so the daily limit is 125 points, which is a normal day. The size and the instrument have to be chosen together, and the same dollars that are unusable on minis are generous on micros.</p>",
+        "why": "<p>We wrote this page because instant funding is the product most traders ask about and the one least clearly explained. Edge Funder's own cards give the limits, but the relationship between the daily line, the maximum, the threshold and the payout cap takes four separate documents to assemble, and the 25% consistency rule is measured against a number that is not the profit target. The page puts those figures in one place and does the arithmetic that decides whether a size is usable.</p><p>The service on this site is a trade to the account's goal for a flat $220 at any size, with retries covered. On an instant account the goal is the payout threshold rather than a pass mark, and the work is the same kind: trade to a dollar number without breaching a line that ends the account. Edge Funder suits that because its rules are published in dollars and are checked at payout, which means a completed account can be handed back with a clean record rather than an ambiguous one.</p><p>If the firm changes a limit or moves the version date, the firm's page and agreement win. We re-read the account cards and the terms before an order and confirm the exact limits for the size in writing, because this page is a snapshot of a product that has already been revised once.</p>"
+      },
+      "faq": [
+        {
+          "q": "Does The Edge Funder have an evaluation?",
+          "a": "No. Every account is instant funding: there is no evaluation, no phase one and no profit target to pass. The number described as a target on this page is the first payout threshold, which is the profit that must sit above the starting balance before a withdrawal can be requested."
+        },
+        {
+          "q": "What are the Edge Funder daily loss and maximum loss limits?",
+          "a": "Daily loss is $500 on 25K, $1,000 on 50K, $2,000 on 100K and $3,000 on 150K. Maximum loss is $1,000, $2,000, $3,000 and $4,500. The maximum is end-of-position trailing on realised gains, and the daily line is a hard limit with no reset."
+        },
+        {
+          "q": "How does the 25% consistency rule work at The Edge Funder?",
+          "a": "No single day may account for 25% of the profit required for payout, and the threshold it is measured against is $1,500, $3,000, $6,000 or $9,000 depending on size. On a 100K account that means the largest day may not exceed $1,500. Exceeding it raises the profit required before payout rather than closing the account."
+        },
+        {
+          "q": "How many trading days do I need before a payout?",
+          "a": "Five qualifying trading days under Standard V2, each producing at least $150 of profit. Accounts bought before 15 September 2026 are on the original terms and need seven days of at least $150, with a 20% consistency rule instead of 25%."
+        },
+        {
+          "q": "What is the Edge Funder profit split and minimum payout?",
+          "a": "90/10 and a $1,000 minimum under Standard V2, with no withdrawal processing fee. Payout caps depend on size: $1,000 on 25K, up to $2,000 then $2,500 on 50K, up to $2,500 then $3,000 on 100K, and up to $3,000 then $3,500 on 150K."
+        },
+        {
+          "q": "Can I reset an Edge Funder account?",
+          "a": "No. Standard V2 removed resets. A breach of the daily or maximum loss closes the account and the only route back is a new purchase at the current price. That is why the daily limit, not the maximum, should drive position size."
+        },
+        {
+          "q": "What trading restrictions apply to The Edge Funder?",
+          "a": "No hedging, no micro scalping, and every trade must be held at least 60 seconds. The firm's terms also require at least one trade per trading month to keep an account active, and older help pages ban expert advisors and bots. Up to five funded accounts are permitted, to a combined $750,000."
+        },
+        {
+          "q": "Which platforms can I trade an Edge Funder account on?",
+          "a": "Volumetrica, Volsys and Quantower at launch. There is no MetaTrader or TradingView connection, so a trader with an MT5 workflow has to rebuild it on a futures platform before trading."
+        },
+        {
+          "q": "How much profit do I need before my first payout?",
+          "a": "The threshold is $1,500 on 25K, $3,000 on 50K, $6,000 on 100K and $9,000 on 150K. That is the profit above the starting balance, not the amount that will be paid: the payout is capped separately and the threshold stays on the account as buffer."
+        },
+        {
+          "q": "Can the $220 pass be used on an instant funded account?",
+          "a": "Yes. The work is trading the account to its payout threshold under the firm's rules, which is the same kind of work as an evaluation but with the goal being a withdrawal rather than a pass. The fee is flat at $220 at any size, and we confirm the current limits for the exact size before starting."
+        }
+      ]
     }
   ]
 }
