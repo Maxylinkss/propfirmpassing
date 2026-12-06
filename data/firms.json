@@ -379,6 +379,188 @@
           "a": "They were read from Blue Guardian's own product and help centre pages on 6 December 2026. The firm publishes separate rules for each product and changes them without a changelog, so before an order we re-read the page for your exact program and tell you if anything has moved."
         }
       ]
+    },
+    {
+      "slug": "maven",
+      "name": "Maven Trading",
+      "short": "Maven",
+      "display": "Maven Trading",
+      "aliases": [
+        "Maven",
+        "Maven Trading",
+        "maven prop firm",
+        "maven trading prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://maventrading.com/",
+      "platforms": "MetaTrader 5 and Match Trader",
+      "sizes": [
+        2000,
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "headlineProgram": "Standard 1-Step",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Maven Trading Prop Firm Challenge — Flat $220",
+      "description": "We pass Maven Trading prop firm challenges for a flat $220 at any account size, from $2,000 to $100,000, on the one-step, two-step, three-step or instant line. Rules re-read before we start.",
+      "lede": "We pass Maven Trading challenges, usually just called Maven. That is the whole job: you buy the evaluation, we trade it to target under the prop firm's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $2,000 to $100,000.",
+      "programs": [
+        {
+          "name": "Standard 1-Step",
+          "market": "CFD",
+          "target1": 8,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "trailing from highest equity",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "Every 10 business days",
+          "notes": "An 8% target on a 5% floor that follows your highest equity. No minimum days, which makes it the fastest route and the least forgiving one."
+        },
+        {
+          "name": "Standard 2-Step",
+          "market": "CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 4,
+          "max": 8,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "Every 10 business days",
+          "notes": "Three profitable days of at least 0.5% per phase, against an 8% floor that never moves. The widest room on the site and the slowest route."
+        },
+        {
+          "name": "Standard 3-Step",
+          "market": "CFD",
+          "target1": 3,
+          "target2": 3,
+          "daily": 2,
+          "max": 3,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "Every 10 business days",
+          "notes": "Three phases of 3%, each with a 2% daily line against a 3% floor. Tiny targets with a tiny margin: one bad day is two thirds of the whole account."
+        },
+        {
+          "name": "Static 1-Step",
+          "market": "CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "static",
+          "minDays": 4,
+          "consistency": "None",
+          "split": "80% (90% add-on)",
+          "payout": "Every 10 business days",
+          "notes": "A 10% target against a floor that does not move, with four profitable days required. The exception in a range built on trailing drawdowns."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Maven Trading is a CFD prop firm that has been running since 2022, sells accounts from $2,000 to $100,000, and trades on MetaTrader 5 or Match Trader. Traders arrive looking for either the firm or somebody to pass its challenge, and this page is the second: we pass Maven challenges for a flat $220, at any size, on any of the plans it sells.</p>",
+        "programs": "<p>Maven does not sell one product with three difficulty settings. It sells six account types that differ in ways that change how the account has to be traded, plus an instant line and a pay-later line.</p><p>Two plans are one-phase. The Standard 1-Step asks for 8% against a 5% floor that trails your highest equity, with a 3% daily limit and no minimum trading days. The Static 1-Step asks for more, 10%, but its floor is fixed, and it wants four profitable days of at least half a percent before the account can move on.</p><p>Three are multi-phase, and they differ in pacing rather than in target. The Standard 2-Step wants 8% then 5% with three profitable days in each phase. The Standard 3-Step asks for only 3% three times, but gives you a 3% maximum loss and a 2% daily line, so a single bad session destroys two thirds of the account. The 2-Step OMO trades a gentler target sequence, 6% then 8%, for four profitable days in each phase and a 180-day deadline.</p><p>That last distinction matters more than the targets. Three of these plans require a number of profitable days, and a profitable day is defined as one with at least 0.5% profit on the initial balance. A trader who hits the target in two excellent sessions cannot finish a plan that wants three or four of them.</p>",
+        "dollars": "<p>Maven's plans are cheap to buy and small to trade, which is a combination that hides how thin the margins are in dollar terms.</p><p>On a $50,000 Standard 1-Step, the target is $4,000 and the daily line is $1,500. The floor is 5% below your highest equity, so it starts $2,500 under the balance and moves up with every new peak. That is a smaller floor than most firms offer against a target this size, and it trails, which means the account's risk allowance contracts the moment it starts working.</p><p>The 3-Step looks easier because the targets are 3% each, and it is not. On the same $50,000, each phase wants $1,500 against a $1,500 floor and a $1,000 daily line. One day at the daily limit consumes two thirds of the total loss allowance. A trader who has one bad Monday has one day to recover before the account ends, and that is the worst possible structure for anyone who trades reactively.</p><p>The Static 1-Step is the outlier worth reading twice: a $5,000 target on a $2,500 floor that does not move, plus four profitable days. Wider in both directions, and it is the plan a trader who dislikes trailing drawdowns should be buying instead of the Standard 1-Step.</p>",
+        "lost": "<p>Maven accounts die in four recognisable ways, and three of them are specific to how this firm writes its plans.</p>",
+        "lostCards": [
+          {
+            "h": "Ignoring the profitable-day requirement",
+            "p": "A profitable day means 0.5% or more on the initial balance. The 2-Step wants three per phase, the OMO wants four, the Static 1-Step wants four in total. A trader who reaches the target on day two and assumes the evaluation is finished has not finished it. The account sits at target, waiting for days that have to be earned, and the wait is where the discipline usually breaks."
+          },
+          {
+            "h": "Treating a 3% floor like a 10% one",
+            "p": "The 3-Step grants a 3% maximum loss and a 2% daily limit. That is a real product with real demand, and it is also the account most likely to die in a single session, because one position at 1% risk taking a 3R loss ends it. Small targets do not mean small consequences when the floor scales down with them."
+          },
+          {
+            "h": "Being surprised by the M2 Account Saver",
+            "p": "On OMO accounts, Maven closes every open trade once floating loss reaches 2% of the current balance. The first trigger permanently cuts the funded split to 50%; a second trigger anywhere deactivates the account, and a breach in an earlier phase counts as the first one. That turns a stop-out into a pricing change, which is a rule almost no trader reads before buying."
+          },
+          {
+            "h": "Planning around profits that cannot be withdrawn",
+            "p": "Standard, BNPL and Instant accounts cap withdrawals at $10,000 before the split across two payouts or any rolling 30 days, and the cap lifts only after the third payout. A funded trader who passes well and models the income at 80% of profit will find the first months pay less than the arithmetic suggested, not because the split changed but because the cap did."
+          }
+        ],
+        "rules": "<p>Five Maven rules decide how an account has to be run, and the first two are the ones that catch people.</p><p><strong>The daily limit is set from the higher of balance or equity at midnight UTC.</strong> That is a specific choice of measurement, and it punishes the trader who opens a position into the rollover expecting the day's number to reset underneath them. It also means a day that starts well funded has a larger dollar allowance than a day that starts in drawdown, which is the opposite of how most firms write it.</p><p><strong>Three plans require profitable days, and they count at 0.5%.</strong> This is the pacing mechanism on the multi-step products, and it applies again in each funded payout cycle on the 2-Step and OMO. The days do not need to be consecutive, but they do need to be earned after the previous one, which is why these accounts take days rather than sessions.</p><p><strong>Bots are banned outright.</strong> Maven's own FAQ states that expert advisors are not permitted, and manual trading is expected. For a passing service that means the account is traded by hand, on the platform, by a person: no automation, no mirroring, no algorithmic execution of the plan.</p><p><strong>A two-minute news window applies on the Standard one, two and three-step plans.</strong> Opening or closing positions within two minutes either side of a high-impact release breaches the account, and the window includes stop-loss and take-profit fills. A method that depends on the first minute after a release is not a method that survives here.</p><p><strong>Withdrawals are capped before the third payout.</strong> Ten thousand dollars before the split, across two payouts or any rolling thirty days, on the Standard, BNPL and Instant accounts. It is not a withdrawal limit in the sense of being unable to get paid; it is a limit on how quickly, and it is the number a serious buyer should have in front of them before deciding the fee is worth it.</p>",
+        "equity": "<p>The paths below are the same 8% target on the Standard 1-Step, and the difference between them is not the entries. The upper path takes 0.4% risk per position and lets the trailing floor rise behind a profit curve that never gives back more than 2% from its peak. The lower path risks 1.2% and round-trips a 3% gain, which on a 5% trailing floor is the same thing as starting again with less room.</p><p>On a trailing floor the shape of the equity curve is the strategy. A trade that returns to entry is not neutral here, because the floor has already moved up to meet the profit that briefly existed.</p>",
+        "process": "<p>Seven steps, and the first one decides which of the six plans you are buying, because the profitable-day requirement makes them different jobs rather than different difficulties.</p>",
+        "processSteps": [
+          "You message on Telegram with the plan you are considering and the account size.",
+          "We re-read that plan's page and the current terms, since Maven publishes rules per product and has changed them more than once.",
+          "We tell you if the plan you picked is the one we would pick, and which of the six we would take instead.",
+          "You buy the evaluation in your own name, on your own platform, MetaTrader 5 or Match Trader.",
+          "You watch the method on a free seven-day demo first if you want to see it on live prices before paying anything.",
+          "You send the credentials. The account is traded manually, because Maven does not permit expert advisors.",
+          "At target, with the profitable days earned, you get the account back with the statement."
+        ],
+        "worked": "<p>A $50,000 Standard 1-Step, in dollars, because the plan's percentages are deceptive on their own.</p><p>Target $4,000. Daily limit $1,500, measured from the higher of balance or equity at midnight UTC. Floor $2,500 below your highest equity, trailing, with no lock point. At 0.4% risk a loss costs $200 and a winner at 1.5R brings $300, so the target takes fourteen net winners. Five consecutive losses reaches the daily limit, and twelve from a peak ends the account, which on a trailing floor is a much shorter journey than twelve from the start.</p><p>At 1.2% risk a loss costs $600 and a winner brings $900: five net winners for the target, two losses for the daily line, four from a peak for the account. That is the trade most traders make without noticing, and it is why the trailing plans at this firm have a reputation for being hard that the target alone does not explain.</p><p>The Static 1-Step at the same size changes the arithmetic rather than the discipline. A $5,000 target on a $2,500 floor that stays where it is, with four profitable days of at least $250 each. The target is larger and the account is easier, because nothing the market does can move the floor closer to you. The four-day requirement is what stops it being a two-session sprint.</p>",
+        "sizing": "<p>Sizing at Maven has to answer two questions rather than one: how much the floor allows, and how many days the plan requires.</p><p>Risk per position is set by the daily limit first. Three percent of $50,000 is $1,500, and at 0.4% risk that is seven losing positions before the day ends, which is a normal number of decisions in a session rather than an unusual one. At 1.2% it is two, and a two-position day is not a trading plan, it is a coin toss with a stop attached.</p><p>The profitable-day rules then set the floor on how small the risk can be. If the plan wants three days at 0.5% and the target is 8%, the trades have to be large enough to produce a half-point day reasonably often, or the trader sits at target waiting for qualifying days and takes more risk than the plan requires in the meantime. The right size is the one that produces 0.5% days by accident, not the one that produces them only on good days.</p>",
+        "payout": "<p>The funded terms at Maven are where the plans diverge again, and where the $10,000 cap sits.</p><p>The base split is 80%, rising to 90% with a paid add-on on the Standard plans, OMO, Instant and Instant Mini. The first payout on the Standard and OMO lines becomes eligible ten business days after the first trade on the funded account, and each later cycle begins with the first trade after the previous payout. Weekends do not count, which makes ten business days a fortnight in practice. Minimum requests are $20 of eligible profit before the split on Standard and OMO, and 3% of initial balance on Instant and Mini.</p><p>The withdrawal cap is the number to know: $10,000 before the split, across two payouts or within any rolling 30-day period, on the Standard, BNPL and Instant accounts. It lifts after the third payout. A trader modelling a $100,000 account at 80% of a good month will find the first two months constrained by the cap rather than by the split, and that is a feature of the terms rather than a problem with the trading.</p><p>Instant accounts add a consistency score before withdrawal: 20% normally, 30% with the add-on, meaning the largest winning day cannot exceed that share of net profit. Mini uses 15%. And on OMO accounts the M2 Account Saver can cut the funded split to 50% permanently on a single 2% floating loss trigger, which is the most expensive rule in the range.</p><p>Put the cap into dollars, because that is how a funded trader feels it. At an 80% split, $10,000 of withdrawable profit before the split becomes $8,000 in the trader's hand across the first two payouts. A trader who makes 8% on a $50,000 account has $4,000 of profit and is inside the cap without noticing it. A trader who makes 20% has $10,000 and finds the third payout delayed until the rolling thirty days clears, which is a fact about timing rather than about being paid.</p><p>There is one more term that does not appear on the plan pages and does appear in the terms: funded accounts on the same plan can be merged up to $200,000. It matters to anyone planning to scale by buying several evaluations rather than by increasing size, because the merge is what turns four successful $50,000 passes into one account worth trading seriously.</p>",
+        "handover": "<p>What comes back at target is the same on every plan: a statement covering all closed positions, the rule references we worked to quoted from that plan's page, and the credentials with two-factor authentication reset to your device.</p><p>Two notes are specific to Maven. The first records the profitable days as the plan counts them, with the date and the percentage earned, because a target reached without them is not a finished evaluation. The second records the highest equity reached and the floor underneath it at each point on the trailing plans, so you can see how much of the pass was made while the safety margin was shrinking rather than expanding.</p><p>We stop at the evaluation. The funded account brings the ten-business-day cycle, the $10,000 withdrawal cap, the consistency score on instant accounts and the M2 penalty on OMO, and none of those can be tested by the challenge we pass for you. We do not trade funded accounts and we do not submit payout requests.</p>",
+        "fit": "<p>Which Maven plan to buy depends on how you trade and how quickly you need the evaluation finished. In plain terms:</p>",
+        "fits": [
+          {
+            "profile": "Wants the fast route and banks profit",
+            "program": "Standard 1-Step",
+            "why": "No minimum days, an 8% target and a 5% trailing floor. Fast if you take profit rather than round-tripping it, because the floor follows the peak."
+          },
+          {
+            "profile": "Dislikes trailing drawdowns",
+            "program": "Static 1-Step",
+            "why": "A 10% target on a 5% fixed floor, with four profitable days. More target than the Standard and a floor that the market cannot move closer."
+          },
+          {
+            "profile": "Wants room to be wrong",
+            "program": "Standard 2-Step",
+            "why": "An 8% static floor with targets of 8% then 5% and three profitable days per phase. The most forgiving plan in the range, and the slowest."
+          },
+          {
+            "profile": "Small budget, testing the firm",
+            "program": "Standard 3-Step",
+            "why": "The cheapest way to learn Maven's arithmetic, on 3% phases. Treat the 2% daily line as the whole account, because on a 3% floor it nearly is."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not claim the plans are interchangeable. Six account types with different drawdown behaviour, different profitable-day requirements and different funded terms are six products, and the difference between the Standard 1-Step and the Standard 3-Step is the difference between a month and an afternoon.</p><p>It will not gloss over the caps and penalties. Ten thousand dollars before the split across two payouts, lifted after the third; a 50% split consequence on OMO for a single 2% floating loss; bots prohibited outright. Those are the terms a buyer should be pricing before they decide the fee is worth it.</p><p>And it will not promise a payout. A pass ends at the evaluation. The funded account has its own cycle, its own minimums and its own consistency tests, and none of them are exercised by the challenge we pass for you.</p>",
+        "history": "<p>Maven Trading has been operating since 2022, which in this industry makes it established rather than new. It trades on MetaTrader 5 and Match Trader, sells accounts from $2,000 to $100,000, and permits funded accounts on the same plan to be merged up to $200,000.</p><p>The plan range tells you what it is optimising for. Prices start at $14.25 for a $2,000 account with a coupon, and the fee is refundable on the third withdrawal on some products. That is a firm selling volume and repeat purchases rather than one large evaluation, and it explains why there are three-step plans with 3% targets: they are cheap to buy, quick to pass with discipline, and easy to fail without it.</p><p>For this page the consequence is that rules are published per product and change without a changelog. The 2-Step OMO's M2 Account Saver was changed in October 2026 to attach a permanent split consequence to a floating-loss trigger. A page like this one has to be dated, and we re-read the plan you are buying on the day you order rather than trusting a table written months earlier.</p>",
+        "instruments": "<p>Everything runs on MetaTrader 5 or Match Trader, with forex, indices, metals and commodities. Evaluation leverage is advertised at 75:1 on FX and 20:1 on indices, commodities and metals, which is deliberately lower than the 100:1 some competitors offer, and the platform can be switched before trading but not after.</p><p>The lower leverage is not a disadvantage on accounts this small. Two percent of a $5,000 account is $100, and at 75:1 it takes real intention to build a position that $100 cannot survive. It is the same point as everywhere else in this market: the number that ends an account is the position size, not the leverage printed beside it.</p><p>Our own trading on Maven stays in the majors at sizing that keeps the daily line at least seven losing positions away, and it is done by hand on the platform, because expert advisors are not permitted at this firm. Any provider telling you otherwise has not read the FAQ.</p>",
+        "why": "<p>Search for Maven and you get prices and targets. What the summaries leave out is the part that decides whether an account survives: that three of the plans require profitable days of a specific size, that the daily limit is measured from the higher of balance or equity at midnight UTC, and that the OMO line attaches a permanent split consequence to a 2% floating loss.</p><p>One practical note before the FAQ. If you are choosing between Maven and a firm with wider drawdowns, the comparison worth making is not the target percentage but the number of decisions the account can absorb before it dies. On the 3-Step that number is one.</p><p>There is a second reason. Maven sells six plans at overlapping prices, and the difference between them is not difficulty but structure. A trader who buys the Standard 1-Step because it is the one on the homepage has bought a trailing floor and no minimum days, when the Static 1-Step at the same size would have been easier to pass and pays out on the same cycle.</p><p>For context, this page sits beside the <a href=\"/blueguardian/\">Blue Guardian page</a> in the same format, and the <a href=\"/firms/\">firm index</a> lists every firm covered so far. We write them this way because a passing service that cannot quote your plan's daily number in dollars is guessing, and this market has a lot of guessing in it.</p>",
+        "more": "<h3>The four lines the table does not cover</h3><p>The 2-Step OMO is the quietest of the six and the one with the sharpest penalty. It asks 6% then 8%, allows 4% daily loss against an 8% static floor, wants four profitable days in each phase, and has to be finished inside 180 days. It also carries the M2 Account Saver: at 2% floating loss on any open position, every trade on the account is closed. One trigger on a phase or a funded account cuts the funded split to 50% permanently, and a second trigger anywhere deactivates the account. A trader comparing OMO with the Standard 2-Step on targets alone is missing the only term that matters.</p><p>The Instant line has no evaluation at all. There is nothing to reach; the account is funded from purchase, with a 2% daily loss, a 3% floor trailing your highest equity, and a 1% maximum floating loss rule that can close a position before the daily limit is anywhere near. Two conditions sit between a trader and a payout: 3% of the initial balance in profit, and a 20% consistency score, meaning no single winning day may exceed a fifth of net profit. The add-on raises that to 30%, which is the opposite of what most traders assume an add-on does.</p><p>Instant Mini is the smaller version, with a 70% split, the same 2% daily and 3% trailing floor, and a 15% consistency score applied per trade. It is the cheapest way to experience the funded rules without an evaluation, and the split tells you what the firm thinks that is worth.</p><p>Buy Now, Pay Later asks for a 4% target with no daily limit during the evaluation, against a 10% static floor. Once funded the terms tighten considerably: the floor becomes 8% and starts trailing, a 4% daily limit appears, and a 20% consistency rule applies. A trader who passes BNPL in a fortnight on no daily limit has learned an approach that the funded account will not accept, which is the same trap as every other firm's funded-side change, only steeper.</p><p>There is also a Prediction Markets line with a 9% target, a 5% drawdown in phase one and 8% once funded, for traders who want the account traded on event contracts rather than currency pairs. We take those on a case-by-case basis and say so before anything is bought, because the instrument is different enough that the arithmetic in this page does not transfer to it.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Maven Trading challenge for me?",
+          "a": "That is what this page is for. You buy the evaluation in your own name, we trade it to target under the plan's rules for a flat $220, and you get the account back at target with the profitable days earned and a statement to prove it."
+        },
+        {
+          "q": "Which Maven plan gives the best chance of passing?",
+          "a": "The Standard 2-Step for most traders, because the 8% floor is static and the phased targets let a normal losing streak happen without ending the account. The Standard 1-Step is better only for a trader who already banks profit quickly."
+        },
+        {
+          "q": "Do I have to earn profitable days on a Maven challenge?",
+          "a": "On three of the plans, yes: the 2-Step wants three days of 0.5% or more in each phase, the OMO and Static 1-Step want four. The Standard 1-Step and 3-Step have no minimum. A target reached without the qualifying days is not a finished evaluation."
+        },
+        {
+          "q": "What is the Maven withdrawal cap?",
+          "a": "Ten thousand dollars before the split, across two payouts or any rolling 30 days, on the Standard, BNPL and Instant accounts. It lifts after the third payout. It affects how quickly a funded trader is paid rather than whether they are paid."
+        },
+        {
+          "q": "Are bots allowed on a Maven account?",
+          "a": "No. Maven prohibits expert advisors outright and expects manual trading, so any passing service that runs automated execution on a Maven account is putting the account at risk of termination whatever its results."
+        },
+        {
+          "q": "Do these Maven figures still match the firm?",
+          "a": "They were read from Maven's own plan pages, pricing page, FAQ and terms on 6 December 2026. The firm publishes rules per product and has changed them more than once, so before an order we re-read the plan you are buying and tell you if anything has moved."
+        }
+      ]
     }
   ]
 }
