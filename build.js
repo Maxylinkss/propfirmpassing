@@ -507,7 +507,10 @@ function ladderSvg(firm) {
     });
   }
   lines.push({ y: baseY, colour: '#24352e', label: 'Starting balance', value: usd(size), dash: '' });
-  if (p.daily != null) {
+  // When the daily and maximum limits are the same number, one line is drawn once:
+  // two identical labels on top of each other would be unreadable.
+  const combined = p.daily != null && p.daily === p.max;
+  if (p.daily != null && !combined) {
     lines.push({
       y: yOf(-p.daily),
       colour: '#a8621a',
@@ -519,7 +522,7 @@ function ladderSvg(firm) {
   lines.push({
     y: yOf(-p.max),
     colour: '#9c2b2b',
-    label: 'Maximum loss ' + p.max + '%',
+    label: combined ? 'Daily and maximum loss ' + p.max + '%' : 'Maximum loss ' + p.max + '%',
     value: usd(pctDollars(size, p.max)),
     dash: ''
   });
