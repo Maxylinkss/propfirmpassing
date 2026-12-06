@@ -585,3 +585,13 @@ details.faq[open] { border-color: #cfe7dd; }
 .firm-link span { display: block; margin-top: 3px; color: var(--ink-3); font-size: 13px; }
 .firm-link:hover { border-color: var(--accent); }
 @media (max-width: 760px) { .firm-grid { grid-template-columns: 1fr; } }
+
+/* Firm index hub: one card per firm page */
+.firm-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 24px 0 0; }
+.firm-card { display: block; padding: 20px 20px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); box-shadow: var(--shadow-sm); text-decoration: none; }
+.firm-card strong { display: block; margin: 7px 0 8px; font-size: 19px; line-height: 1.25; color: var(--ink); }
+.firm-card-kicker { display: block; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+.firm-card-copy { display: block; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+.firm-card-cta { display: block; margin-top: 12px; font-size: 13.5px; font-weight: 600; color: var(--accent); }
+.firm-card:hover { border-color: var(--accent); }
+@media (max-width: 760px) { .firm-cards { grid-template-columns: 1fr; } }
