@@ -432,24 +432,88 @@ const MIDDOT = ' \u00b7 ';
 
 const headline = (firm) => firm.programs.find((p) => p.name === firm.headlineProgram) || firm.programs[0];
 
+
+// Some firms publish their limits in dollars, and those dollars do not scale linearly
+// with the account size, so one percentage cannot describe them. A program may carry
+// `usd` arrays aligned with its sizes; the six percentage-based figures then use the
+// percentages at the headline size, while every table reads the real dollars.
+function dollarsFor(firm, p) {
+  if (!p.usd) return null;
+  const sizes = p.sizes || firm.sizes;
+  const arr = (key) => {
+    const v = p.usd[key];
+    if (v == null) return null;
+    return Array.isArray(v) ? v : sizes.map(() => v);
+  };
+  return {
+    sizes,
+    target1: arr('target1'),
+    target2: arr('target2'),
+    daily: arr('daily'),
+    max: arr('max')
+  };
+}
+
+function dollarAt(firm, p, key, size) {
+  const d = dollarsFor(firm, p);
+  if (!d) return pctDollars(size, p[key]);
+  const list = d[key];
+  if (!list) return null;
+  const i = d.sizes.indexOf(size);
+  const v = i === -1 ? null : list[i];
+  return v == null ? null : v;
+}
+
+function normalizeFirm(firm) {
+  if (!firm.dollarMode) return firm;
+  for (const p of firm.programs) {
+    if (!p.usd) continue;
+    for (const key of ['target1', 'target2', 'daily', 'max']) {
+      const v = dollarAt(firm, p, key, firm.headlineSize);
+      p[key] = v == null ? null : Math.round((v / firm.headlineSize) * 10000) / 100;
+    }
+  }
+  return firm;
+}
+
+const article = (word) => (/^[aeiou]/i.test(word) ? 'an' : 'a');
+
+const usdRange = (list) => {
+  if (!list) return DASH;
+  const vals = list.filter((v) => v != null);
+  if (!vals.length) return DASH;
+  const lo = Math.min(...vals);
+  const hi = Math.max(...vals);
+  return lo === hi ? usd(lo) : usd(lo) + '\u2013' + usd(hi);
+};
+
 function programMatrix(firm) {
+  const cell = (p, key) => {
+    const d = dollarsFor(firm, p);
+    if (!d) return null;
+    const list = d[key];
+    if (!list) return key === 'daily' ? 'None' : DASH;
+    return usdRange(list);
+  };
   const rows = firm.programs.map((p) => ({
-    cells: [
-      p.name,
-      p.market,
-      p.target1 == null ? 'No evaluation' : p.target1 + '%',
-      p.target2 == null ? DASH : p.target2 + '%',
-      p.daily == null ? 'None' : p.daily + '%',
-      p.max + '% ' + p.maxType,
-      p.split
-    ]
+    cells: firm.dollarMode
+      ? [p.name, p.market, cell(p, 'target1'), cell(p, 'target2'), cell(p, 'daily'), cell(p, 'max') + ' ' + p.maxType, p.split]
+      : [
+          p.name,
+          p.market,
+          p.target1 == null ? 'No evaluation' : p.target1 + '%',
+          p.target2 == null ? DASH : p.target2 + '%',
+          p.daily == null ? 'None' : p.daily + '%',
+          p.max + '% ' + p.maxType,
+          p.split
+        ]
   }));
   return table({
     columns: [
       firm.short + ' program',
       'Market',
-      'Phase 1 target',
-      'Phase 2 target',
+      firm.dollarMode ? 'Profit target' : 'Phase 1 target',
+      firm.dollarMode ? 'Phase 2' : 'Phase 2 target',
       'Daily loss',
       'Maximum loss',
       'Profit split'
@@ -461,21 +525,26 @@ function programMatrix(firm) {
 function dollarTable(firm) {
   const rows = [];
   for (const p of firm.programs) {
-    for (const size of p.sizes || firm.sizes) {
+    const sizes = p.sizes || firm.sizes;
+    const d = dollarsFor(firm, p);
+    const cell = (size, key) => {
+      if (d) {
+        const list = d[key];
+        const v = list ? list[d.sizes.indexOf(size)] : null;
+        return v == null ? (key === 'daily' ? 'None' : DASH) : usd(v);
+      }
+      return p[key] == null ? (key === 'daily' ? 'None' : DASH) : usd(pctDollars(size, p[key]));
+    };
+    for (const size of sizes) {
       rows.push({
-        cells: [
-          p.name + MIDDOT + usd(size),
-          p.target1 == null ? DASH : usd(pctDollars(size, p.target1)),
-          p.daily == null ? 'None' : usd(pctDollars(size, p.daily)),
-          usd(pctDollars(size, p.max))
-        ]
+        cells: [p.name + MIDDOT + usd(size), cell(size, 'target1'), cell(size, 'daily'), cell(size, 'max')]
       });
     }
   }
   return table({
     columns: [
       firm.short + ' program and account size',
-      'Target in dollars',
+      firm.dollarMode ? 'Profit target in dollars' : 'Target in dollars',
       'Daily loss in dollars',
       'Maximum loss in dollars'
     ],
@@ -501,8 +570,8 @@ function ladderSvg(firm) {
     lines.push({
       y: yOf(p.target1),
       colour: '#16624a',
-      label: 'Profit target ' + p.target1 + '%',
-      value: usd(pctDollars(size, p.target1)),
+      label: firm.dollarMode ? 'Profit target' : 'Profit target ' + p.target1 + '%',
+      value: usd(dollarAt(firm, p, 'target1', size)),
       dash: ''
     });
   }
@@ -514,16 +583,16 @@ function ladderSvg(firm) {
     lines.push({
       y: yOf(-p.daily),
       colour: '#a8621a',
-      label: 'Daily loss line ' + p.daily + '%',
-      value: usd(pctDollars(size, p.daily)),
+      label: firm.dollarMode ? 'Daily loss line' : 'Daily loss line ' + p.daily + '%',
+      value: usd(dollarAt(firm, p, 'daily', size)),
       dash: ' stroke-dasharray="8 5"'
     });
   }
   lines.push({
     y: yOf(-p.max),
     colour: '#9c2b2b',
-    label: combined ? 'Daily and maximum loss ' + p.max + '%' : 'Maximum loss ' + p.max + '%',
-    value: usd(pctDollars(size, p.max)),
+    label: firm.dollarMode ? 'Maximum loss' : combined ? 'Daily and maximum loss ' + p.max + '%' : 'Maximum loss ' + p.max + '%',
+    value: usd(dollarAt(firm, p, 'max', size)),
     dash: ''
   });
 
@@ -622,6 +691,7 @@ const shortUsd = (n) =>
 // Programs ask for a target and allow a loss budget. Drawn to one scale, the two bars
 // show whether a program's target is shorter or longer than the room it gives to lose.
 function programBarsSvg(firm) {
+  if (firm.dollarMode) return programBarsDollar(firm);
   const all = firm.programs.filter((p) => p.target1 != null);
   const progs = all.slice(0, 6);
   const maxScale = Math.max(1, ...progs.map((p) => Math.max(p.target1, p.max))) + 1;
@@ -667,6 +737,7 @@ function programBarsSvg(firm) {
 // with size, so the lines are straight, but the dollars involved do not look straight to
 // anyone deciding which account they can afford to lose.
 function sizeScaleSvg(firm) {
+  if (firm.dollarMode) return sizeScaleDollar(firm);
   const p = headline(firm);
   const sizes = (p.sizes || firm.sizes).slice(0, 8);
   const series = [
@@ -786,7 +857,7 @@ function floorSvg(firm) {
   const trailing = /trailing/i.test(p.maxType);
   return `<figure class="figure">
       <div class="figure-head">
-        <p class="figure-kicker">Figure 4 ${DASH} the floor under a ${esc(p.name)} account</p>
+        <p class="figure-kicker">Figure 4 ${DASH} the floor under ${article(p.name)} ${esc(p.name)} account</p>
         <p>The green path is an illustrative run of profits. The red line is a static floor at ${m}% below the start. The amber line is what the same floor does when it trails the peak instead.</p>
       </div>
       <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Static and trailing ${m} percent drawdown floors under an illustrative ${esc(
@@ -1107,6 +1178,118 @@ function firmSchema(firm) {
   };
 }
 
+// The dollar-mode versions of figures 1 and 3: bars and lines of the real dollar limits
+// rather than percentages of a balance, because on these plans the percentages change
+// with the size the trader buys.
+function programBarsDollar(firm) {
+  const size = firm.headlineSize;
+  const progs = firm.programs.filter((p) => dollarsFor(firm, p)).slice(0, 6);
+  const data = progs.map((p) => ({
+    name: p.name,
+    target: dollarAt(firm, p, 'target1', size),
+    max: dollarAt(firm, p, 'max', size)
+  }));
+  const maxScale = Math.max(1, ...data.map((d) => Math.max(d.target || 0, d.max || 0))) * 1.04;
+  const W = 700;
+  const left = 215;
+  const right = 585;
+  const rowH = 54;
+  const top = 46;
+  const H = top + data.length * rowH + 8;
+  const scale = (right - left) / maxScale;
+  const rows = data
+    .map((d, i) => {
+      const y = top + i * rowH;
+      const tw = (d.target || 0) * scale;
+      const mw = (d.max || 0) * scale;
+      return (
+        `<text x="${left - 12}" y="${y + 14}" text-anchor="end" class="fig-label">${esc(d.name)}</text>` +
+        (d.target == null ? '' : `<rect x="${left}" y="${y}" width="${tw}" height="13" rx="2" fill="#16624a"/><text x="${left + tw + 7}" y="${y + 11}" class="fig-value">${usd(d.target)} target</text>`) +
+        `<rect x="${left}" y="${y + 18}" width="${mw}" height="13" rx="2" fill="#9c2b2b" opacity="0.85"/><text x="${left + mw + 7}" y="${y + 29}" class="fig-value">${usd(d.max)} max loss</text>`
+      );
+    })
+    .join('\n        ');
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 1 ${DASH} what each ${esc(firm.short)} plan asks against what it allows</p>
+        <p>Profit goal and maximum loss in dollars at the ${usd(size)} size. The longer the green bar relative to the red one beneath it, the less room the plan leaves for the losing weeks every evaluation contains.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart comparing profit goals with maximum loss for ${esc(firm.short)} plans at ${usd(size)}">
+        <line x1="${left}" y1="${top - 8}" x2="${left}" y2="${H - 12}" stroke="#c9c2b6" stroke-width="1.4"/>
+        ${rows}
+      </svg>
+      <figcaption class="figure-note">Dollars at the ${usd(size)} account. The same plan at a smaller size does not keep these proportions: the firm sets each size\'s limits itself, which is why the table above lists every size rather than a single percentage.</figcaption>
+    </figure>`;
+}
+
+function sizeScaleDollar(firm) {
+  const p = headline(firm);
+  const d = dollarsFor(firm, p);
+  const sizes = (p.sizes || firm.sizes).slice(0, 8);
+  const series = [
+    { label: 'Profit target', colour: '#16624a', list: d.target1 },
+    { label: 'Daily loss', colour: '#a8621a', list: d.daily },
+    { label: 'Maximum loss', colour: '#9c2b2b', list: d.max }
+  ].filter((s2) => s2.list && s2.list.some((v) => v != null));
+  const at = (s2, i) => {
+    const j = d.sizes.indexOf(sizes[i]);
+    return s2.list[j] == null ? null : s2.list[j];
+  };
+  const yMax = Math.max(1, ...sizes.map((z, i) => Math.max(...series.map((s2) => at(s2, i) || 0))));
+  const X0 = 88;
+  const X1 = 640;
+  const Y0 = 268;
+  const Y1 = 62;
+  const xOf = (i) => (sizes.length === 1 ? Math.round((X0 + X1) / 2) : Math.round(X0 + (i * (X1 - X0)) / (sizes.length - 1)));
+  const yOf = (v) => Math.round(Y0 - (v / yMax) * (Y0 - Y1));
+  const grid = [0, 0.25, 0.5, 0.75, 1]
+    .map((f) => {
+      const y = yOf(yMax * f);
+      return (
+        `<line x1="${X0}" x2="${X1}" y1="${y}" y2="${y}" stroke="#e4ddd1" stroke-width="1"/>` +
+        `<text x="${X0 - 10}" y="${y + 4}" text-anchor="end" class="fig-label">${shortUsd(yMax * f)}</text>`
+      );
+    })
+    .join('\n        ');
+  const labelled = new Set();
+  const paths = series
+    .map((s2) => {
+      const vals = sizes.map((z, i) => at(s2, i));
+      const pts = vals.map((v, i) => (v == null ? null : xOf(i) + ',' + yOf(v))).filter(Boolean).join(' ');
+      const dots = vals
+        .map((v, i) => (v == null ? '' : `<circle cx="${xOf(i)}" cy="${yOf(v)}" r="3.2" fill="${s2.colour}"/>`))
+        .join('');
+      const lastIdx = vals.reduce((best, v, i) => (v == null ? best : i), -1);
+      const lastValue = lastIdx === -1 ? null : vals[lastIdx];
+      const label = lastValue == null || labelled.has(lastValue) ? '' : `<text x="${xOf(lastIdx) + 10}" y="${yOf(lastValue) + 4}" class="fig-label">${usd(lastValue)}</text>`;
+      if (lastValue != null) labelled.add(lastValue);
+      return `<polyline points="${pts}" fill="none" stroke="${s2.colour}" stroke-width="2.4" stroke-linejoin="round"/>` + dots + label;
+    })
+    .join('\n        ');
+  const legend = series
+    .map(
+      (s2, i) =>
+        `<circle cx="${92 + i * 190}" cy="34" r="5" fill="${s2.colour}"/><text x="${102 + i * 190}" y="38" class="fig-label">${esc(s2.label)}</text>`
+    )
+    .join('\n        ');
+  const sizeLabels = sizes
+    .map((z, i) => `<text x="${xOf(i)}" y="${Y0 + 22}" text-anchor="middle" class="fig-label">${shortUsd(z)}</text>`)
+    .join('\n        ');
+  return `<figure class="figure">
+      <div class="figure-head">
+        <p class="figure-kicker">Figure 3 ${DASH} ${esc(p.name)} limits at every published size</p>
+        <p>The firm sets the dollars for each size; they are not one percentage multiplied out. Read the gap between the green and red lines at the size you would buy.</p>
+      </div>
+      <svg class="fig-svg" viewBox="0 0 700 300" role="img" aria-label="Line chart of ${esc(p.name)} profit goal, daily loss and maximum loss in dollars across published account sizes">
+        ${legend}
+        ${grid}
+        ${paths}
+        ${sizeLabels}
+      </svg>
+      <figcaption class="figure-note">Dollars exactly as the firm publishes them for ${esc(p.name)}. Room does not always grow in proportion to the account: on several futures ladders the largest size carries a smaller percentage of room than the smallest.</figcaption>
+    </figure>`;
+}
+
 function firmPage(firm, firms) {
   const p = headline(firm);
   const size = firm.headlineSize;
@@ -1120,7 +1303,7 @@ function firmPage(firm, firms) {
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/#firms">Firms</a> / ${esc(firm.name)}</p>
     <p class="eyebrow">${esc(firm.display || firm.short)} prop firm evaluations${MIDDOT}${esc(firm.market)}${MIDDOT}${firm.sizes.map((s) => usd(s)).join(', ')}</p>
-    <h1>We pass your ${esc(firm.short)} challenge</h1>
+    <h1>${esc(firm.h1 || 'We pass your ' + firm.short + ' challenge')}</h1>
     <p class="lede">${esc(firm.lede)}</p>
     <div class="cta-row">${tg}<a class="btn btn-ghost" href="/#demo">How the free demo works</a></div>
     ${c.intro}
@@ -1135,24 +1318,24 @@ function firmPage(firm, firms) {
     ${programMatrix(firm)}
     ${programBarsSvg(firm)}
     ${c.more || ''}
-    <p class="figure-note">Read from ${esc(firm.name)}'s own program and rule pages on 6 December 2026. Targets and loss limits are percentages of the account balance.</p>
+    <p class="figure-note">Read from ${esc(firm.name)}'s own program and rule pages on 6 December 2026. ${firm.dollarMode ? 'Profit goals and loss limits are dollars, set by the firm for each account size.' : 'Targets and loss limits are percentages of the account balance.'}</p>
   </div>
 </section>
 
 <section class="section alt" id="dollars">
   <div class="wrap">
-    <h2>2. What ${esc(firm.short)}'s percentages cost in dollars</h2>
+    <h2>2. ${firm.dollarMode ? `What ${esc(firm.short)}'s dollar limits mean at each size` : `What ${esc(firm.short)}'s percentages cost in dollars`}</h2>
     ${ladderSvg(firm)}
     ${c.dollars}
     ${dollarTable(firm)}
     ${sizeScaleSvg(firm)}
-    <p class="figure-note">The daily and maximum figures are independent: the daily line resets, the maximum does not.</p>
+    <p class="figure-note">${firm.dollarMode ? 'Daily and maximum limits are independent: the daily line resets, the maximum does not. Every figure here is drawn at the ' + usd(firm.headlineSize) + ' size.' : 'The daily and maximum figures are independent: the daily line resets, the maximum does not.'}</p>
   </div>
 </section>
 
 <section class="section" id="lost">
   <div class="wrap">
-    <h2>3. Where ${esc(firm.name)} challenges are actually lost</h2>
+    <h2>3. ${esc(firm.lostHeading || 'Where ' + firm.name + ' challenges are actually lost')}</h2>
     ${c.lost}
     ${lostCards(firm)}
   </div>
@@ -1198,7 +1381,7 @@ function firmPage(firm, firms) {
     ${streakSvg(firm)}
     <p class="figure-note">Winners needed assumes a fixed ${
       firm.assumedRR || 1.5
-    }R target per position and does not compound. Consecutive losses are a worst-case ordering, not a probability.</p>
+    }R target per position and does not compound. Consecutive losses are a worst-case ordering, not a probability.${firm.dollarMode ? ` Percentages in this section are of the ${usd(firm.headlineSize)} starting balance; the dollars are in section 2.` : ''}</p>
   </div>
 </section>
 
@@ -1321,6 +1504,7 @@ function build() {
   const { snapshot, file } = latestSnapshot();
   const faq = loadFaq();
   const { firms } = loadFirms();
+  firms.forEach(normalizeFirm);
 
   const tokens = {
     '{{PRICES_CHECKED}}': esc(snapshot.passingServices.checked),
