@@ -461,7 +461,7 @@ function programMatrix(firm) {
 function dollarTable(firm) {
   const rows = [];
   for (const p of firm.programs) {
-    for (const size of firm.sizes) {
+    for (const size of p.sizes || firm.sizes) {
       rows.push({
         cells: [
           p.name + MIDDOT + usd(size),
@@ -660,15 +660,102 @@ function firmsIndex(firms, current) {
     .filter((f) => f.slug !== current)
     .map(
       (f) =>
-        `<a class="firm-link" href="/${esc(f.slug)}/"><strong>${esc(
-          f.name
-        )}</strong><span>${esc(f.market)}${MIDDOT}up to ${usd(
+        `<a class="firm-link" href="/${esc(f.slug)}/"><strong>We pass ${esc(
+          f.display || f.name
+        )} challenges</strong><span>${esc(f.market)}${MIDDOT}up to ${usd(
           Math.max(...f.sizes)
         )}</span></a>`
     )
     .join('\n        ');
   if (!links) return '';
   return `<div class="firm-grid">\n        ${links}\n      </div>`;
+}
+
+function firmsHubPage(firms) {
+  const cards = firms
+    .map(
+      (f) =>
+        `<a class="firm-card" href="/${esc(f.slug)}/">` +
+        `<span class="firm-card-kicker">${esc(f.market)}${MIDDOT}up to ${usd(Math.max(...f.sizes))}</span>` +
+        `<strong>We pass ${esc(f.display || f.name)} challenges</strong>` +
+        `<span class="firm-card-copy">${esc((f.lede || '').split('. ')[0])}.</span>` +
+        `<span class="firm-card-cta">${esc(f.name)} page ${DASH} flat $220</span>` +
+        `</a>`
+    )
+    .join('\n        ');
+
+  const body = `
+<section class="intro">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / Firms</p>
+    <p class="eyebrow">Prop firm passing, one page per firm</p>
+    <h1>The prop firms we pass challenges for</h1>
+    <p class="lede">Every firm below has its own page, with that firm's rule tables, its limits converted to dollars at every account size, and the arithmetic of reaching the target without breaching the daily line. Each one is written for the firm it covers, because a futures trailing drawdown and a CFD daily limit are not the same problem.</p>
+    <div class="cta-row"><a class="btn btn-tg" href="${TELEGRAM.url}" target="_blank" rel="noopener">${TG_ICON}<span>Order a pass ${DASH} $220</span></a><a class="btn btn-ghost" href="/">The service and the price</a></div>
+    <p class="micro">Flat $220 at any account size${MIDDOT}retries covered${MIDDOT}rules re-read on the day you order</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Firm pages</h2>
+    <div class="firm-cards">
+        ${cards}
+    </div>
+    <p class="figure-note">${firms.length} firm page${firms.length === 1 ? '' : 's'} so far. If the firm you trade is not here yet, message us anyway: the rules are read from the firm's own document before anything is agreed, and a page follows once the arithmetic is written up.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Order a pass ${DASH} flat $220, any firm, any size</h2>
+    <p class="lede">Tell us the firm, the exact plan and the account size. We confirm the current rules before you buy anything.</p>
+    <div class="cta-row"><a class="btn btn-tg" href="${TELEGRAM.url}" target="_blank" rel="noopener">${TG_ICON}<span>Message ${esc(TELEGRAM.handle)}</span></a></div>
+  </div>
+</section>
+`;
+
+  return layout({
+    title: 'Prop Firms We Pass: ' + firms.map((f) => f.display || f.name).join(', ') + ' | Prop Firm Passing',
+    desc:
+      'One page per prop firm we pass evaluations for: ' +
+      firms.map((f) => f.display || f.name).join(', ') +
+      ". Each carries that firm's own rules, dollar limits and the arithmetic of a pass. Flat $220 at any account size.",
+    canonical: SITE.url + '/firms/',
+    body,
+    linkBase: '/',
+    schemaData: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'CollectionPage',
+          '@id': SITE.url + '/firms/',
+          name: 'Prop firms we pass',
+          url: SITE.url + '/firms/',
+          isPartOf: { '@id': SITE.url + '/#website' },
+          about: firms.map((f) => ({
+            '@type': 'Service',
+            name: 'Passing a ' + f.name + ' evaluation',
+            url: SITE.url + '/' + f.slug + '/'
+          }))
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+            { '@type': 'ListItem', position: 2, name: 'Firms', item: SITE.url + '/firms/' }
+          ]
+        }
+      ]
+    },
+    navItems: [
+      { href: '/', label: 'Order ' + DASH + ' $220', cls: 'nav-order' },
+      { href: '/#steps', label: 'How it works' },
+      { href: '/#cost', label: 'Price' },
+      { href: '/#proof', label: 'Evidence' },
+      { href: '/#faq', label: 'FAQ' }
+    ]
+  });
 }
 
 function firmSchema(firm) {
@@ -798,8 +885,9 @@ function firmPage(firm, firms) {
 
 <section class="section" id="worked">
   <div class="wrap">
-    <h2>7. What a ${esc(firm.short)} target costs at three sizes</h2>
+    <h2>7. What a ${esc(firm.short)} target costs, in CFDs and in futures</h2>
     ${c.worked}
+    ${c.futures || ''}
   </div>
 </section>
 
@@ -875,7 +963,7 @@ ${
   <div class="wrap">
     <h2>Other firms we pass</h2>
     ${firmsIndex(firms, firm.slug)}
-    <p class="figure-note">Each page carries that firm's own rules and arithmetic. The price is the same on all of them.</p>
+    <p class="figure-note">Each page carries that firm's own rules and arithmetic, and the price is the same on all of them. The <a href="/firms/">firm index</a> lists every page published so far.</p>
   </div>
 </section>`
       : ''
@@ -898,7 +986,7 @@ ${
     linkBase: '/',
     schemaData: firmSchema(firm),
     navItems: [
-      { href: '/#firms', label: 'All firms' },
+      { href: '/firms/', label: 'All firms' },
       { href: '/#cost', label: 'Price' },
       { href: '/#steps', label: 'How it works' },
       { href: '/#proof', label: 'Evidence' },
@@ -972,6 +1060,8 @@ function build() {
 
   // One page per firm, from data/firms.json. The sitemap entry is written in the same
   // loop, so a firm cannot be published without also being submitted.
+  written.push(write('firms/index.html', firmsHubPage(firms)));
+
   for (const firm of firms) {
     written.push(write(firm.slug + '/index.html', firmPage(firm, firms)));
   }
@@ -1017,16 +1107,16 @@ function build() {
 
   // Every indexable URL the build produces, from one list, so a new page cannot be
   // published without also being submitted.
-  const sitemapEntries =
-    `  <url><loc>${SITE.url}/</loc><lastmod>${SITE.updated}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n` +
-    firms
-      .map(
-        (f) =>
-          `  <url><loc>${SITE.url}/${f.slug}/</loc><lastmod>${
-            f.updated || SITE.updated
-          }</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>`
-      )
-      .join('\n');
+  const sitemapEntries = [
+    `  <url><loc>${SITE.url}/</loc><lastmod>${SITE.updated}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
+    `  <url><loc>${SITE.url}/firms/</loc><lastmod>${SITE.updated}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>`,
+    ...firms.map(
+      (f) =>
+        `  <url><loc>${SITE.url}/${f.slug}/</loc><lastmod>${
+          f.updated || SITE.updated
+        }</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>`
+    )
+  ].join(String.fromCharCode(10));
 
   fs.writeFileSync(
     path.join(OUT, 'sitemap.xml'),
