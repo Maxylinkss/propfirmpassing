@@ -572,3 +572,16 @@ details.faq[open] { border-color: #cfe7dd; }
   html { scroll-behavior: auto; }
   .btn, .btn-tg { transition: none; }
 }
+
+/* Firm pages: breadcrumb, figure SVG text, firm index */
+.crumbs { margin: 0 0 14px; font-size: 13px; color: var(--ink-3); }
+.crumbs a { color: var(--ink-3); }
+.fig-svg { display: block; width: 100%; height: auto; margin: 4px 0 0; }
+.fig-label { font-family: inherit; font-size: 12.5px; fill: var(--ink-2); }
+.fig-value { font-family: inherit; font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.firm-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0 0; }
+.firm-link { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); box-shadow: var(--shadow-sm); text-decoration: none; }
+.firm-link strong { display: block; color: var(--ink); font-size: 15px; }
+.firm-link span { display: block; margin-top: 3px; color: var(--ink-3); font-size: 13px; }
+.firm-link:hover { border-color: var(--accent); }
+@media (max-width: 760px) { .firm-grid { grid-template-columns: 1fr; } }
