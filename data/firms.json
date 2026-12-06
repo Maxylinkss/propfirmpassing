@@ -776,6 +776,424 @@
           "a": "They were read from Equity Edge's own trading rules, plan and payout pages on 6 December 2026. The firm publishes rules per plan and the funded terms change by line, so before an order we re-read the plan you are buying and tell you if anything has moved."
         }
       ]
+    },
+    {
+      "slug": "breakout",
+      "name": "Breakout",
+      "short": "Breakout",
+      "display": "Breakout",
+      "aliases": [
+        "Breakout",
+        "breakoutprop",
+        "Breakout prop",
+        "Breakout prop firm"
+      ],
+      "market": "Crypto, indices and commodities",
+      "marketShort": "crypto",
+      "site": "https://www.breakoutprop.com/",
+      "platforms": "Breakout Terminal",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "1-Step Pro",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Breakout Prop Firm Challenge — Flat $220",
+      "description": "We pass Breakout prop firm challenges for a flat $220 at any size, $5,000 to $200,000, on the Classic, Pro or Turbo evaluation. Rules re-read before we start.",
+      "lede": "We pass Breakout challenges, also written breakoutprop. That is the whole job: you buy the one-step evaluation, we trade it to target inside the firm's own limits, and the account upgrades to funded with the statement to prove it. Flat $220 at any size, from $5,000 to $200,000.",
+      "programs": [
+        {
+          "name": "1-Step Classic",
+          "market": "Crypto / index",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 0,
+          "consistency": "None",
+          "split": "80% (90% upgrade)",
+          "payout": "On demand, 24/7, $50 minimum",
+          "sizes": [
+            5000,
+            10000,
+            25000,
+            50000,
+            100000
+          ],
+          "notes": "The widest room Breakout sells: a 10% target on a 6% floor fixed at the starting balance, with the same 3% daily line as every other plan. Capped at $100,000."
+        },
+        {
+          "name": "1-Step Pro",
+          "market": "Crypto / index",
+          "target1": 12,
+          "target2": null,
+          "daily": 3,
+          "max": 5,
+          "maxType": "static",
+          "minDays": 0,
+          "consistency": "None",
+          "split": "80% (90% upgrade)",
+          "payout": "On demand, 24/7, $50 minimum",
+          "notes": "The highest target on the site at 12% against a 5% static floor. Buyers choose it for the $200,000 ceiling rather than for the number."
+        },
+        {
+          "name": "1-Step Turbo",
+          "market": "Crypto / index",
+          "target1": 9,
+          "target2": null,
+          "daily": 3,
+          "max": 3,
+          "maxType": "static",
+          "minDays": 0,
+          "consistency": "None",
+          "split": "80% (90% upgrade)",
+          "payout": "On demand, 24/7, $50 minimum",
+          "notes": "The cheapest entry at $20. A 9% target and a 3% floor with a 3% daily line means the total allowance equals a single day's limit."
+        },
+        {
+          "name": "Spark002",
+          "market": "NQ / ES focus",
+          "target1": 6,
+          "target2": null,
+          "daily": null,
+          "max": 3,
+          "maxType": "trailing, 00:30 UTC",
+          "minDays": 0,
+          "consistency": "None",
+          "split": "80% (90% upgrade)",
+          "payout": "On demand, 24/7, $50 minimum",
+          "sizes": [
+            50000
+          ],
+          "notes": "A $50,000 experiment with no daily loss limit and one trailing risk limit of $1,500 that follows the highest equity including open positions. Sold out on release."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Breakout is a prop firm run in partnership with Payward Oceanic, the Kraken entity that approves its payouts. It sells one-step evaluations on the Breakout Terminal, its own web trading platform, across crypto, indices and commodities, and pays profits in USDC on Ethereum rather than by bank transfer. Traders reach it under both spellings, Breakout and breakoutprop. This page is about the other half of it: we pass Breakout challenges for a flat $220, at any size.</p>",
+        "programs": "<p>Breakout currently sells three one-step evaluations and one experiment. Classic, Pro and Turbo all share a 3% daily loss limit and a static drawdown floor fixed at the starting balance; they differ in target and in how much room the floor leaves. Classic asks 10% on 6%, Pro asks 12% on 5%, Turbo asks 9% on 3%.</p><p>The pricing runs the opposite way to the difficulty. Turbo is the cheapest at $20 and has the least room, Classic starts at $45 and has the most, and Pro sits between them at $33 despite carrying the highest target. The account ceiling explains it: Classic stops at $100,000, while Pro and Turbo go to $200,000. A trader buying the $200,000 Pro is not buying an easier pass, they are buying a bigger account at a higher target.</p><p>The fourth product, Spark002, is not a variant of these three. It is a $50,000 account with a 6% target, no daily loss limit at all, and a single trailing risk limit of $1,500 that follows the highest equity the account has ever reached, including open positions. It was released at $99 and sold out its 1,550 evaluations on 19 November 2026, with a waitlist for the next release. Treating it as a cheaper Classic is the mistake it invites: the drawdown mechanics are the reverse of the other three.</p><p>The two-step evaluation is no longer sold to new buyers. Accounts bought before that change keep the rules that applied at purchase, which is worth knowing if you are reading a review written in 2024 and wondering why it does not match this table. Every plan on the site currently passes automatically at target, with no minimum trading days, no time limit and no consistency rule.</p>",
+        "dollars": "<p>At $50,000 the three static plans differ by less than a thousand dollars of daily allowance and by a good deal more than that in total room.</p><p>Classic: target $5,000, daily limit $1,500, floor fixed at $3,000 below the starting balance. Six percent of room to earn ten percent of target.</p><p>Pro: target $6,000, daily limit $1,500, floor fixed at $2,500 below the start. Five percent of room to earn twelve percent.</p><p>Turbo: target $4,500, daily limit $1,500, floor fixed at $1,500 below the start. Three percent of room to earn nine percent, and the daily limit and the total floor are the same number.</p><p>That last line is the whole of Turbo. A plan with a $1,500 total cushion and a $1,500 daily limit offers no second day: the first day's limit and the account's entire life are the same amount, so a single session that reaches the daily line ends the account rather than pausing it. Classic and Pro both allow the daily limit to be hit twice before the floor matters.</p><p>Spark002 inverts it again. A $3,000 target on a $1,500 trailing floor with no daily limit means a bad day has no stopping point at 3%; it has a stopping point at equity $1,500 below the highest equity the account has ever printed. A trader carrying a $400 unrealised gain into a reversal has a floor that has already risen to meet them.</p>",
+        "lost": "<p>Breakout accounts fail in four ways, and the first is a mechanic almost no summary explains.</p>",
+        "lostCards": [
+          {
+            "h": "Assuming open profit buys you room",
+            "p": "The 3% daily allowance is recalculated at 00:30 UTC from the closed balance, so profit still sitting in an open position does not raise it. The limit is then enforced against equity, which means open losses count immediately while open gains count for nothing until they are closed. A trader who is $800 up on an open position and adds size is working from the same $1,500 allowance they had that morning."
+          },
+          {
+            "h": "Buying Turbo and expecting a second attempt",
+            "p": "Turbo's total floor and its daily line are both 3%, which on a $50,000 account is $1,500 for the day and $1,500 for the account's life. Breaching the daily limit and ending the account are the same event. It is the cheapest evaluation on the site and the only one where that sentence is true."
+          },
+          {
+            "h": "Planning a payout that lowers the floor",
+            "p": "On Spark002 a payout lowers the high-water mark by the full amount withdrawn before the split, so the trailing floor drops with it and an account can breach at the next 00:30 UTC update if equity sits below the new floor. Withdrawing most of a good week's profit from a trailing account tightens the account you keep trading."
+          },
+          {
+            "h": "Expecting a bank transfer",
+            "p": "Breakout pays in USDC on Ethereum, ERC-20, and offers no bank option. The payout is approved by Payward Oceanic, usually within 12 to 24 hours, and then the dashboard asks for a wallet address. A trader who does not hold an Ethereum wallet has to acquire one before the first payout, not after it is approved."
+          }
+        ],
+        "rules": "<p>Five rules decide how a Breakout account has to be run, and the first is the one that decides most passes.</p><p><strong>The daily allowance comes from closed balance, at 00:30 UTC.</strong> Not from equity, and not at midnight. Profit in an open position does not raise the next day's limit; realised profit does. The limit is enforced against equity, so open losses are counted the moment they exist. The asymmetry is deliberate and it is the single most useful fact about this firm.</p><p><strong>The floor is static on Classic, Pro and Turbo.</strong> Six, five or three percent below the starting balance, fixed at account creation, never moving with profit. A trader who is 8% up on Classic still has the same $3,000 of room below the start that they had on day one.</p><p><strong>Turbo's floor and daily line are the same 3%.</strong> The consequence is that a day at the daily limit is a dead account, not a bad day. Anyone choosing Turbo should be choosing it because their losing sessions are short and their risk per trade is small enough that 3% is never approached.</p><p><strong>Third-party strategies are restricted and copied signals are prohibited.</strong> Breakout's own wording restricts bots and third-party strategies, and cross-account or cross-trader hedging is banned; single-account hedging is conditional. A pass built on positions that mirror another account is not a pass.</p><p><strong>Reaching target passes automatically.</strong> No minimum days, no time limit, no consistency score, no news restrictions, no profit cap. The evaluation ends when the target is hit, which removes the usual final-week waiting game and also removes the buffer a slower pass would build.</p>",
+        "equity": "<p>Two paths to Turbo's 9% target on a $50,000 account. The difference is not the entries, it is whether the trader ever lets a day approach the 3% line.</p><p>On Turbo the daily limit and the total floor are both $1,500, so the equity curve has no room to be interesting. A trader risking 0.3% and banking most of what they make walks a path that never touches the line; a trader risking 1% and holding through reversals produces an intraday dip that ends the evaluation on a day the account was still above its starting balance.</p><p>On Classic the same 9% target has $3,000 of total room and the same $1,500 daily line, which is the plan's actual selling point: the day can be survived without ending the account.</p>",
+        "process": "<p>Seven steps, and the plan choice happens before any purchase because Turbo and Classic fail in different ways.</p>",
+        "processSteps": [
+          "You message on Telegram with the plan and size you are considering: Classic, Pro or Turbo.",
+          "We re-read that plan's rules on the day, since Spark has sold out and re-released twice and the plan set has changed before.",
+          "We tell you whether the plan fits how you trade, and which of the three we would buy instead, including when the answer is a smaller size.",
+          "You buy the evaluation in your own name on the Breakout Terminal, by card or crypto.",
+          "You can watch the method on a free seven-day demo before paying anything.",
+          "You send the credentials. We trade to target without leaving open profit that the daily rule will not credit.",
+          "The account upgrades automatically at target; you get it back with the statement once the funded side is live."
+        ],
+        "worked": "<p>A $100,000 Classic, worked through, because the numbers on the biggest account show how little the 3% daily line has to do with the 6% floor.</p><p>Target $10,000. Daily limit $3,000. Floor fixed at $6,000 below the starting balance. At 0.5% risk a loss costs $500 and a winner at 1.5R brings $750, so the target takes fourteen net winners, the daily line takes six losses, and the floor takes twelve. Twelve losses from the start is the account's life; six in one day is the day's.</p><p>At 1% risk a loss costs $1,000 and a winner brings $1,500: seven net winners for target, three losses for the day, six for the account. The margin between \"three bad trades\" and \"twelve bad trades\" is what makes a size survivable rather than merely profitable.</p><p>The Pro on the same $100,000 changes only the numbers. Target $12,000, floor $5,000, daily $3,000. The account now has less total room than Classic for a larger target, which is why Pro's real audience is the $200,000 size rather than the smaller ones. At $200,000 Pro the target is $24,000 and the floor $10,000 against a $6,000 daily line, and the same rule set suddenly has enough absolute room to be traded properly.</p><p>Spark002 is a different exercise. $50,000, target $3,000, floor $1,500 below the highest equity ever reached, no daily limit. A $2,000 open gain raises the floor to $1,500 below that peak; if it reverses to flat, the account is $500 from breach while the balance has not moved. That is the mechanic to understand before buying Spark rather than after.</p>",
+        "sizing": "<p>Sizing at Breakout is set by the plan's ratio of total room to daily room, because the firm supplies those two numbers and nothing else.</p><p>Turbo gives a 1:1 ratio: 3% total and 3% daily. Any size that can produce a 3% day is a size that can end the account in one session, so the risk per trade has to keep a normal losing sequence far from that line. On a $50,000 Turbo, 0.25% risk is $125 a trade and twelve consecutive losses reach the daily line.</p><p>Classic gives 6% total and 3% daily, a 2:1 ratio. The daily line can be reached and survived, and the floor still has room. That is why Classic is the plan to buy at the smaller sizes where a stop is a larger percentage of the account.</p><p>Pro gives 5% total and 3% daily, and the higher target means more trades are needed to reach it at the same risk. The plan is priced lower than Classic and is not easier; it is wider in absolute dollars at the sizes Classic does not offer.</p><p>Spark002 has no daily line, so the only limit is distance from the peak. Sizing there has to be set from the trailing floor rather than from a daily figure: a $1,500 floor on $50,000 is 3%, and with no daily stop the number of trades between a good week and a breach is whatever the drawdown from the peak happens to be.</p>",
+        "payout": "<p>Breakout's payout terms are the most distinctive part of the firm, and they are short enough to state exactly.</p><p>Any time, any day, weekends included, provided no positions are open and the account has not been breached. Minimum $50 after the split. The requested amount leaves the balance immediately and trading continues in the same account while the request is processed. Payward Oceanic approves, typically within 12 to 24 hours, and the dashboard then asks for a USDC address on Ethereum, because ERC-20 is the only payout rail. There is no bank transfer option.</p><p>The split is 80/20 as standard on every plan and size. The 90/10 upgrade is bought at checkout and is permanent for the life of the account, so it cannot be added later: a trader who decides after a good month that they want the better split is buying a new evaluation, not an upgrade.</p><p>There is no payout buffer, no profit cap, no consistency gate and no qualifying-day requirement. A request also widens that day's loss allowance by the amount withdrawn, until the next 00:30 UTC reset, which is a sensible rule that most firms do not have and is worth knowing before a large withdrawal on a volatile day.</p><p>Two honest caveats. Payouts are not insured, and Breakout makes no adjustment if USDC drifts from one dollar. And the funded agreement is with Payward Oceanic rather than with a payments processor, which is a stronger arrangement than most firms offer but is still not a bank deposit guarantee.</p>",
+        "handover": "<p>What comes back at target is a statement covering every closed position, the plan's limits quoted from its own rules page, and the credentials with the account in the state the automatic upgrade leaves it.</p><p>Two notes are specific to this firm. The first records the closed balance at each 00:30 UTC reset alongside the equity high, because on Breakout the gap between those two numbers is what actually governs the next day's allowance. The second records any position that was held through a reset with unrealised profit, since that is the situation where a trader can believe they have room they do not have.</p><p>On Spark002 the handover instead records the highest equity reached including open positions and the floor underneath it, because that plan's entire risk model is distance from that high-water mark rather than from the starting balance.</p><p>We stop at the evaluation. The payout rail, the split tier, the USDC conversion and the approval by Payward Oceanic are all funded-side, and none of them are exercised by the challenge.</p>",
+        "fit": "<p>Which Breakout plan to buy is decided by how much total room you need against a 3% day, and whether the account ceiling matters. In plain terms:</p>",
+        "fits": [
+          {
+            "profile": "Wants room and a survivable day",
+            "program": "1-Step Classic",
+            "why": "A 10% target on a 6% static floor with a 3% daily line — the only plan here with twice the total room of its daily limit, and therefore the only one where a bad day does not end the account."
+          },
+          {
+            "profile": "Needs the $200,000 size",
+            "program": "1-Step Pro",
+            "why": "The 12% target is the highest on the site, but the $200,000 ceiling and $10,000 floor are the reason to buy it. Below $100,000, Classic is the better plan."
+          },
+          {
+            "profile": "Trades small and wants the cheapest entry",
+            "program": "1-Step Turbo",
+            "why": "From $20 with a 9% target. Only sensible if your worst session is nowhere near 3%, because on Turbo a day at the daily limit is a breached account."
+          },
+          {
+            "profile": "Indices only, no daily limit",
+            "program": "Spark002",
+            "why": "A $50,000 account with no daily loss limit and one trailing $1,500 floor that follows your peak equity. Waitlist only; sold out on release, so the next window is the one to watch."
+          },
+          {
+            "profile": "Wants the largest funded balance",
+            "program": "1-Step Pro",
+            "why": "Funded capital is capped at $200,000 per trader across all accounts, so the size that gets you to the cap fastest is the one worth buying once your method is stable."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not describe the four plans as one product at four prices. Classic, Pro and Turbo share a daily line and differ in total room; Spark002 has no daily line and a trailing floor that the other three do not have. A trader who reads Spark as a discount Classic is reading the opposite of what it is.</p><p>It will not quote a refund. Breakout describes the evaluation fee as one-time and as the only cost at risk, and there is no refund promise on the pages we read. If a return of the fee matters to your decision, ask support before buying rather than assuming it.</p><p>And it will not present the payout as a bank transfer. USDC on Ethereum is the only rail, approved by Payward Oceanic, usually within a day. That is a real constraint for anyone who wants the money in a bank account, and it is better said now than discovered at approval.</p>",
+        "more": "<h3>What Spark actually is, and what it is not</h3><p>Spark is Breakout's experiment line and it does not behave like the rest of the site. Spark002 is a $50,000 account with a $3,000 target, no daily loss limit, no consistency rule and no minimum days, priced at $99 with leverage up to 40x on the S&P 500 and Nasdaq 100 and 20x on commodities. Its one risk limit is a $1,500 trailing maximum drawdown that follows the highest equity the account has ever reached, including open positions, and is only moved at the 00:30 UTC update. Non-crypto instruments carry a fee of roughly 0.04 basis points per side plus a daily swap, which is a cost structure the static plans do not share.</p><p>The consequence of that single trailing limit is that Spark has no daily stop. On Classic a bad day is capped at 3% and the account survives; on Spark a bad day runs until equity is $1,500 below the peak, which may be midday or may be a gap. The absence of a daily limit is not freedom from a limit, it is the removal of the intermediate stop that protects the account from a single bad session.</p><p>Spark002 sold out its 1,550 evaluations on the day it went on sale, after Spark001 sold 1,500 on its own release. A waitlist exists for the next release. This page does not treat a released-and-sold-out product as available: if Spark is the plan you want, the honest answer is that you will be waiting for the next window, and we will tell you what the rules are for that release when they are published rather than assuming they match Spark002.</p><p>The two-step evaluation is in the same category of historical product. It is no longer sold to new buyers, and accounts bought while it existed keep the rules from their purchase date. Nothing on this page prices or quotes it, because a plan nobody can buy is not a plan a passing service should be selling.</p>",
+        "history": "<p>Breakout's short history is the reason its rule set looks unusual. It launched as a crypto-native alternative to firms built for forex: its own terminal rather than MetaTrader, 24/7 trading rather than a market-hours calendar, and stablecoin payouts rather than bank rails. The partnership that matters is with Payward Oceanic, the Kraken entity that approves payouts, which is a stronger arrangement than the third-party payment processors most prop firms use.</p><p>The plan set has changed more than once. A two-step evaluation was sold and then withdrawn. The Spark line has been released twice, each time as a limited run that sold out in a day, and each time with a changed drawdown mechanic: Spark001 tracked closing-balance highs, Spark002 follows equity including open positions. A trader reading a review from earlier in 2026 may be reading rules for a product that no longer exists and a mechanic that has been replaced.</p><p>That churn is the reason this page is dated and re-read at order. The static plans, Classic, Pro and Turbo, have been the stable core, but even they have moved: the current program rules were last updated in late October 2026, and the account ceilings are not the same as they were at launch.</p>",
+        "instruments": "<p>Breakout trades on the Breakout Terminal, its own web platform, across 63 markets: BTC, ETH, SOL and a long list of other crypto pairs, plus the Nasdaq 100 as XYZ100, the S&P 500, gold, silver, copper, Brent crude, WTI and natural gas. There is no MetaTrader and no TradingView execution: the terminal is the product, and a trader who has only used MT5 is learning a new interface at the same time as a new rulebook.</p><p>Leverage is set per instrument and cannot be changed. It is 10x on BTC, copper, the S&P 500 and XYZ100, 5x on a broad set including ETH, gold, silver, most large-cap crypto and the oil contracts, 3x on a group of smaller names, and 2x on everything else. That is high leverage by forex prop standards and it interacts badly with a 3% daily limit if position size is set from margin rather than from risk.</p><p>Holding overnight and over the weekend is allowed, with financing and swap costs applied, which is unusual for a firm with a 24/7 market. Fees on non-crypto instruments are quoted in basis points per side rather than as a spread markup, so a strategy that trades frequently has a cost that is visible in advance and worth modelling before choosing Turbo.</p>",
+        "why": "<p>The summaries of Breakout online quote three targets, a 3% daily limit and a static floor, and stop there. What they leave out is the way the daily number is built: from the closed balance at 00:30 UTC, enforced against equity. That one sentence decides more passes than the target does, because it means open profit is not room and open loss is immediate.</p><p>The second thing worth knowing is the ratio inside each plan. Turbo offers a 3% floor and a 3% daily line, so the cheapest evaluation on the site is also the one where a single day can end the account. Classic is the only plan where the total room is twice the daily room. That is not a matter of difficulty, it is a matter of whether the plan can survive an ordinary bad day, and it is not on the pricing page.</p><p>If you want the same treatment applied elsewhere, the <a href=\"/equityedge/\">Equity Edge page</a> covers a firm where the line you buy decides whether the floor trails or stays still, and the <a href=\"/firms/\">firm index</a> lists every page published so far. We write these pages this way because a passing service that cannot quote your plan's daily number in dollars, and the clock it resets on, is guessing.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Breakout challenge for me?",
+          "a": "That is the service. You buy the one-step evaluation in your own name on the Breakout Terminal, we trade it to target under the plan's rules for a flat $220, and the account upgrades automatically at target. You get it back with the statement."
+        },
+        {
+          "q": "Which Breakout plan is easiest to pass?",
+          "a": "Classic, for most traders: a 10% target on a 6% static floor with a 3% daily line, so total room is twice the daily room. Turbo is cheaper and harder in the way that matters, because its 3% floor and 3% daily limit are the same number."
+        },
+        {
+          "q": "When does the Breakout daily loss limit reset?",
+          "a": "At 00:30 UTC, recalculated from the closed balance. Open profit does not raise the allowance; open losses are counted against it because the limit is enforced against equity. Realising profit before the reset is what increases tomorrow's room."
+        },
+        {
+          "q": "How does Breakout pay out?",
+          "a": "On request, any day including weekends, once positions are closed, with a $50 minimum after the split. Payward Oceanic approves, usually within 12 to 24 hours, and payment is in USDC on Ethereum ERC-20. There is no bank transfer option."
+        },
+        {
+          "q": "Is the Breakout evaluation fee refunded?",
+          "a": "Breakout describes the fee as one-time and as the only cost at risk, and we found no refund promise on its pages. If a returned fee matters to your decision, ask support before buying rather than assuming it."
+        },
+        {
+          "q": "Are these Breakout figures still current?",
+          "a": "They were read from Breakout's program rules, pricing and FAQ pages on 6 December 2026. The plan set has changed repeatedly, including the withdrawal of the two-step and two sold-out Spark releases, so before an order we re-read the plan you are buying and tell you if anything has moved."
+        }
+      ]
+    },
+    {
+      "slug": "holaprime",
+      "name": "Hola Prime",
+      "short": "Hola Prime",
+      "display": "Hola Prime",
+      "aliases": [
+        "Hola Prime",
+        "HolaPrime",
+        "holaprime",
+        "Hola Prime prop firm"
+      ],
+      "market": "Forex and CFDs",
+      "marketShort": "forex",
+      "site": "https://holaprime.com/",
+      "platforms": "MT5, cTrader, Match-Trader, TradeLocker",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "headlineProgram": "1-Step Prime",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Hola Prime Prop Firm Challenge — Flat $220",
+      "description": "We pass Hola Prime challenges for a flat $220 at any size, $5,000 to $200,000. 1-Step, 2-Step or Fly evaluations, rules re-read on the day you order.",
+      "lede": "We pass Hola Prime challenges, also written HolaPrime, from the $5,000 2-Step Prime up to the $200,000 single-step. You buy the evaluation in your own name, we trade it to target inside the plan's own limits, and you get the funded account back with the statement. Flat $220 at any size, and the same price on the Fly line as on the older Prime line.",
+      "programs": [
+        {
+          "name": "1-Step Prime",
+          "market": "Forex / CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% bi-weekly or 95% monthly",
+          "payout": "Bi-weekly, monthly or on demand",
+          "notes": "A single phase, a 10% target and the smallest loss allowance Hola Prime sells outside the Fly line: 3% a day against a 6% floor."
+        },
+        {
+          "name": "2-Step Prime",
+          "market": "Forex / CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "None",
+          "split": "80% bi-weekly or 95% monthly",
+          "payout": "Bi-weekly, monthly or on demand",
+          "notes": "The most popular plan on the site: two phases, an 8% then a 5% target, and double the daily room of the one-step in exchange for the second phase. Three trading days per phase."
+        },
+        {
+          "name": "2-Step Pro",
+          "market": "Forex / CFD",
+          "target1": 8,
+          "target2": 5,
+          "daily": 5,
+          "max": 10,
+          "maxType": "static",
+          "minDays": 2,
+          "consistency": "None",
+          "split": "80% bi-weekly or 95% monthly",
+          "payout": "Bi-weekly, monthly or on demand",
+          "notes": "The same targets as 2-Step Prime with twice the leverage, two trading days per phase, a lot-size restriction, and news and weekend holding banned once funded."
+        },
+        {
+          "name": "1-Step Fly",
+          "market": "Forex / CFD",
+          "target1": 10,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 0,
+          "consistency": "50% in challenge",
+          "split": "70%",
+          "payout": "Anytime, 0.5% buffer",
+          "sizes": [
+            10000,
+            25000,
+            50000,
+            100000
+          ],
+          "notes": "The cheapest one-step route: a 10% target with no minimum days, a 50% consistency rule, and a funded account advertised as rule-free. Sizes stop at $100,000."
+        },
+        {
+          "name": "2-Step Fly",
+          "market": "Forex / CFD",
+          "target1": 8,
+          "target2": 8,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": 3,
+          "consistency": "50% in phase 2",
+          "split": "70% to 80%, pages differ",
+          "payout": "Anytime, 0.1% buffer",
+          "sizes": [
+            10000,
+            25000,
+            50000,
+            100000
+          ],
+          "notes": "Two phases at 8% each, a 3% daily line against a 6% floor, and a funded stage with no daily loss limit. The most room per dollar on the site."
+        }
+      ],
+      "copy": {
+        "intro": "<p>Hola Prime is the firm that changed the shape of the market in late 2026 by advertising a funded account with no rules, and the claim is true in the narrow sense that matters to a trader: once you are funded on a Fly account, the daily loss limit, the risk-per-trade rule and the consistency requirement are gone. What the marketing does not say is that the evaluation in front of that funded account is entirely conventional, with a daily loss limit, a static floor and, on the Fly line, a consistency rule that decides more passes than the target does.</p><p>That gap between the funded account and the challenge is the reason this page exists. Hola Prime is a Hong Kong company with a Cyprus subsidiary and a Mauritius licence for MT5 services, it runs seven platforms, and it publishes two things almost no competitor does: a rule change log with the date, the old number and the new one, and a payout transparency report covering a full year of payouts, account journeys and trade records, reviewed by Deloitte. Both are worth reading before you buy, and both are quoted further down.</p>",
+        "programs": "<p>Hola Prime sells two families of product and they behave differently enough that they should not be read as one catalogue. The older line is the Prime and Pro challenges plus a Direct account: a single phase or two phases, then a funded stage that carries the 2% risk-per-trade limit and a mandatory stop-loss. The newer line is Proving Ground, or Fly: 1-Step Fly, 2-Step Fly and Direct Fly, whose funded stages are sold on having no daily limit, no risk rule and no consistency requirement.</p><p>Five plans have a fixed target and are worth comparing directly. 1-Step Prime asks 10% once on a 3% daily line and a 6% floor. 2-Step Prime asks 8% then 5% on a 5% daily line and a 10% floor, with three trading days in each phase. 2-Step Pro has the same 8% and 5% targets, two days a phase, double the leverage and a lot-size restriction, and it is the one plan here that bans news trading and weekend holding on the funded side. 1-Step Fly asks 10% with no minimum days but adds a 50% consistency rule. 2-Step Fly asks 8% twice, three days in the first phase, a 50% consistency rule in the second, and gives the most total room: 16% of target against a 6% floor.</p><p>Two structural details run across the whole catalogue. The daily loss limit is a percentage of the previous day's closing balance, not a fixed dollar figure taken from the starting balance, so it grows when you profit and shrinks when you lose. And at $200,000 the two two-step plans quietly tighten: the daily limit drops from 5% to 4% and the maximum loss from 10% to 8%, which makes the largest size the strictest one on the page.</p><p>Pricing runs from $39 for a $5,000 2-Step Prime to roughly $909 for a $200,000 1-Step Prime, with the Fly line sitting below the Prime line at the same size. The fee is one-time, the plans carry no minimum time limit beyond the trading-day requirement, and a passed account upgrades without an extra payment.</p>",
+        "dollars": "<p>At $50,000 the five plans differ in ways the percentages hide. 1-Step Prime: target $5,000, daily limit $1,500, floor fixed at $47,000. 2-Step Prime: $4,000 then $2,500, a daily limit of $2,500, and a floor at $45,000 that never moves. 2-Step Pro: the same dollars as 2-Step Prime, with the same floor, and a lot-size cap instead of the extra day.</p><p>The Fly pair is where the arithmetic gets interesting. 1-Step Fly at $50,000 is identical to 1-Step Prime: $5,000 target, $1,500 daily line, $47,000 floor. 2-Step Fly asks $4,000 in each phase and keeps the 3% daily line, so it pays a lower price for the same daily room and one more phase to deliver two 8% targets. At $200,000 the two two-step plans switch to 4% and 8%: a $8,000 daily line and a $16,000 floor on the 2-Step Prime, which is a smaller percentage of the account than the $50,000 buyer gets.</p>",
+        "lost": "<p>Hola Prime accounts are lost in five ways, and only the first is the obvious one. The daily limit is calculated from the previous day's closing balance, which means a good day buys more room tomorrow and a bad day takes room away immediately. The limit is enforced against both balance and equity, so an open position that is underwater counts the moment it moves, while an open winner does not add a dollar of allowance until it is closed. A trader who is $900 up on an open trade at 23:00 and adds size is working from yesterday's number.</p><p>The second way is the consistency rule, which is not a footnote. On-demand payouts on the Prime line require a 40% consistency score, meaning no single day can account for more than 40% of the total profit claimed. On the Fly line the consistency rule moves into the challenge: 50% on 1-Step Fly and 50% in phase 2 of 2-Step Fly. A trader who makes the whole 10% in one session and nothing on the other days has passed the target and broken the rule at the same time.</p><p>The third is the 2% risk-per-trade rule on every funded Prime and Direct account. Risk is measured from the stop-loss, the stop-loss is mandatory, overlapping positions count as one idea, and re-entering the same market in the same direction within ten minutes is the same idea again. The fourth is news: allowed everywhere on the Prime plans, banned on funded 2-Step Pro and funded Direct accounts, and banned for five minutes either side of a high-impact release. The fifth is inactivity: one trade every 30 calendar days, on every plan.</p>",
+        "lostCards": [
+          {
+            "h": "Treating the daily limit as a fixed dollar number",
+            "p": "It is a percentage of the previous day's closing balance, not of the starting balance. After a +2% day on a $50,000 account the next day's line is 3% of $51,000, or $1,530; after a -4% day it is 3% of $48,000, or $1,440. Sizing that does not move with it drifts toward a breach in exactly the weeks when the account is already down."
+          },
+          {
+            "h": "Passing the target without the consistency score",
+            "p": "1-Step Fly needs a 50% consistency score in the challenge and 2-Step Fly needs 50% in phase 2. A single large day that carries the account to target can fail the rule even though the profit is there, which is why the plan is not the fastest route for a trader who trades one setup per week."
+          },
+          {
+            "h": "Adding to a position past the 2% risk cap",
+            "p": "On a funded Prime account the limit is risk per trade idea, measured from the stop-loss, and the stop is compulsory. Two overlapping positions in the same instrument, or a re-entry in the same direction within ten minutes, are one idea and their stops are added together. Three separate 0.8% positions are a 2.4% breach."
+          },
+          {
+            "h": "Reading 'no rules' as if it covered the challenge",
+            "p": "The no-rules claim is about the Sim. Funded stage on Fly accounts. The Fly challenge still has a 3% daily line, a 6% static floor and a 50% consistency rule, and the funded stage still keeps a trailing maximum loss that locks at the starting balance. That is a lighter rulebook than the Prime line, not an absent one."
+          }
+        ],
+        "rules": "<p>Five Hola Prime rules decide most passes, and the first is the one nearly every summary gets wrong.</p><p><strong>The daily limit moves with the balance.</strong> It is 3% on the one-step and 5% on the two-step, calculated from the previous day's closing balance, and on day one from the starting balance. That is different from the static floor, which is fixed at the starting balance minus the percentage and never moves. The two numbers answer different questions: the floor asks how far the account can fall in total, the daily line asks how far it can fall today.</p><p><strong>The largest account is the strictest.</strong> On 2-Step Prime and 2-Step Pro at $200,000 the daily limit becomes 4% and the maximum loss 8%. At every other size it is 5% and 10%. A trader who assumes the $200,000 behaves like a doubled $100,000 is buying a tighter product.</p><p><strong>Consistency is measured on the total, not the day.</strong> The 40% on-demand score means the best day divided by the total profit claimed must be 40% or less. It is not a per-day cap on profit and it does not block trading; it blocks the payout until the ratio comes down. The practical response is more profitable days, not smaller ones.</p><p><strong>News is plan-specific.</strong> Prime accounts allow news trading and weekend holding at every stage. 2-Step Pro and Direct ban both on the funded side; trades opened or closed within five minutes of a high-impact release can have the profit removed. The Fly challenge allows news and weekend holding during the challenge only, and the funded stage again drops the prohibition in favour of no rule at all.</p><p><strong>The funded stage changes the arithmetic.</strong> Prime and Direct funded accounts add a 2% risk-per-trade cap with a mandatory stop, whatever the plan allowed in the challenge. Fly funded accounts drop the daily, risk and consistency rules but keep a trailing maximum loss: 5% end-of-day on 1-Step Fly, 6% on 2-Step Fly, both locking at the initial balance, with 2-Step Fly also capping orders at five lots.</p>",
+        "equity": "<p>Two paths to 2-Step Prime's second phase on a $50,000 account, and the difference is not the entries. The plan asks 8% and then 5%, with three trading days in each phase, a 5% daily line and a 10% floor.</p><p>Path one: 0.5% risk a trade, a 1.5R target, and a run of eight net winners in the first phase. That is $4,000 on $50,000 across the two required days, with the daily line at $2,500 leaving room for the normal losing streak inside the phase. Path two: 1% risk, six winners and two losses, the target reached on day three with a peak day at $1,400, comfortably inside the daily line and comfortably inside the floor of $45,000. Both pass. The second path is faster and leaves less margin if the losing sequence arrives first.</p><p>The plan the same trader should compare it with is 1-Step Fly. One phase, the same 10% target as the one-step Prime, but a 50% consistency score means the profit has to be spread across days, and the daily line is 3% rather than 5%. A trader who makes their money in a handful of sessions is better served by 2-Step Prime, which has no consistency rule in the challenge at all.</p>",
+        "process": "<p>Seven steps, and the plan choice happens before anything is bought because the five plans fail in different ways. A trader who trades the New York open with a stop on every position is choosing between 2-Step Prime and 1-Step Prime; a trader who holds through releases is limited to the Prime line or the Fly challenge; a trader who wants the funded account to have no daily limit is buying Fly.</p>",
+        "processSteps": [
+          "You message on Telegram with the plan and size you are considering: 1-Step Prime, 2-Step Prime, 2-Step Pro, 1-Step Fly or 2-Step Fly.",
+          "We re-read that plan's objectives on the day, because Hola Prime logs rule changes and changed three of these plans in November 2026.",
+          "We tell you whether the plan fits how you trade, including when the answer is a smaller size or a different plan.",
+          "You buy the evaluation in your own name on the Hola Prime dashboard, by card or crypto.",
+          "You can watch the method on a free seven-day demo before paying anything.",
+          "You send the credentials. We trade to the target inside the daily line, the static floor and the consistency rule, and close the book before requesting anything.",
+          "The account moves to Sim. Funded at target; you get it back with the statement and the payout schedule that applies to it."
+        ],
+        "worked": "<p>A $100,000 2-Step Prime, worked through, because it is the plan most buyers choose and its two phases have different jobs.</p><p>Phase 1 asks $8,000. The daily limit is 5% of the previous day's closing balance, so on day one it is $5,000; the floor is fixed at $90,000. Three trading days minimum, no consistency rule, no news restriction. At 0.5% risk a trade, a loss costs $500 and a winner at 1.5R brings $750, so the phase needs about eleven net winners and survives a ten-loss run at the start without touching the floor.</p><p>Phase 2 asks $5,000 from the phase-1 closing balance of $108,000. The daily line becomes 5% of $108,000, or $5,400, and the floor stays at $90,000, which means the second phase starts with $18,000 of room and a target of $5,000. That is a materially easier phase than the first and the reason the two-step has a better completion rate than its headline 13% suggests.</p><p>Once funded, the account keeps the 5% daily line, the static floor and adds the 2% risk rule. The first payout on the bi-weekly cycle needs three profitable days of at least 0.5% inside fourteen days, so $500 a day on this size, and the split is 80%. The monthly cycle pays 95% after seven such days in thirty.</p>",
+        "sizing": "<p>Sizing on a Hola Prime account is set by three numbers, not one: the risk per trade the plan allows, the daily line, and the floor. On funded Prime accounts the first is capped at 2% by the rules, measured from a mandatory stop-loss, with overlapping positions and ten-minute re-entries counted together.</p><p>0.5% risk is the working number on every plan here. On a $50,000 1-Step Prime it is $250 a trade against a $1,500 daily line, so a six-loss day is the worst case and a single trade cannot come close to the limit. On the same account at 2% risk, the maximum the rules allow, a single trade is $1,000 and one more loser breaches the day: the cap is a ceiling, not a recommendation.</p><p>The floor and the daily line should be compared directly before sizing up. On 1-Step Prime the ratio is 6% to 3%, two days of full daily loss. On 2-Step Fly it is 6% to 3% as well. On 2-Step Prime it is 10% to 5%, the same two-day ratio at double the scale. No plan here gives more than two full daily losses of total room, which is why a size that can produce a normal day is a size that can end the account inside two bad sessions.</p>",
+        "payout": "<p>Hola Prime's payout terms are the most documented part of the firm and the easiest to state exactly, because the firm publishes the cycles, the thresholds and the fee.</p><p>Three cycles on the Prime line: bi-weekly at 80% after three profitable days of at least 0.5% inside fourteen days; monthly at 95% after seven such days in thirty; and on demand at 80% with a 40% consistency score and at least 2% of the initial balance in profit. The Fly line is different: payouts anytime, unlimited requests a day, against a buffer of 0.5% of the balance on 1-Step Fly and 0.1% on 2-Step Fly, processed in under an hour. The split on the Fly pages is quoted as 70% in one place and 80% in another, and we would confirm which applies to the size you buy before ordering.</p><p>Methods are bank wire, crypto (BTC, USDC, ETH, USDT on ERC-20 or TRC-20) and Rise, with a $50 minimum except Rise at $500. A 2.5% processing fee applies to every method, with a minimum fee of $25 on wire and Rise and $5 on crypto, so a small first withdrawal is mostly fee. Every request goes through an account review that can take up to 24 business hours; once that clears, payment is within an hour.</p><p>Two details are worth more than the marketing. The firm publishes a payout transparency report covering a full year of payouts, account journeys and trade records, reviewed by Deloitte, which is a level of audit no competitor in this price range publishes. And it advertises a zero-denial payout policy, with an appeal path named in the email that flags a rule breach. Neither removes the risk that a breach is a breach; they do mean the firm puts its numbers where a trader can check them.</p>",
+        "handover": "<p>What comes back at target is a statement covering every closed position, the plan's limits quoted from its own objectives page, the consistency score as it will be calculated, and the credentials with the account in the state the upgrade leaves it.</p><p>Two notes are specific to Hola Prime. The first records the previous day's closing balance at each rollover, because on this firm the daily line is a percentage of that number and not of the starting balance; a handover that lists only the target and the floor is missing the line that actually ends accounts. The second records the funded stage you have entered, because Fly funded accounts have a 0.5% or 0.1% payout buffer and no daily limit while Prime funded accounts have a 2% risk cap and a daily limit, and a trader who plans the wrong one plans the wrong risk.</p>",
+        "fit": "<p>Which Hola Prime plan to buy is decided by two questions: does the funded account need a daily limit, and does the challenge have a consistency rule. In plain terms:</p>",
+        "fits": [
+          {
+            "profile": "Wants the cheapest funded account with no daily limit",
+            "program": "2-Step Fly",
+            "why": "Two 8% phases on a 3% daily line and a 6% floor, then a funded stage with no daily loss, no risk rule and no consistency requirement, against a 0.1% payout buffer and the lowest fee of the fly line."
+          },
+          {
+            "profile": "Trades news and holds over weekends",
+            "program": "1-Step Prime",
+            "why": "News trading and weekend holding are allowed at every stage on the Prime line, unlike 2-Step Pro and Direct, which ban both once funded. One phase, 10% target, 6% static floor."
+          },
+          {
+            "profile": "Wants the most room per dollar without a consistency rule",
+            "program": "2-Step Prime",
+            "why": "A 5% daily line against a 10% floor, 8% then 5% targets and no consistency rule in either phase. Three trading days a phase is the only pacing requirement."
+          },
+          {
+            "profile": "Wants maximum leverage and a fast second phase",
+            "program": "2-Step Pro",
+            "why": "Up to 100x against 50x on the others, two trading days per phase, at the cost of a lot-size restriction and a funded account that bans news and weekend holding."
+          },
+          {
+            "profile": "Passes in a handful of sessions",
+            "program": "2-Step Prime",
+            "why": "No consistency rule anywhere in the challenge, unlike 1-Step Fly and 2-Step Fly, where a single dominant day can fail the 50% score even after the target is reached."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not repeat 'no rules' as if it applied to the challenge. The Fly funded stage genuinely removes the daily loss limit, the risk rule and the consistency requirement, and that is the product. The Fly challenge keeps a 3% daily line, a 6% static floor and a 50% consistency rule, and the funded stage keeps a trailing maximum loss that locks at the starting balance. A trader who buys expecting the challenge to be rule-free has bought the wrong product.</p><p>It will not quote a fee refund. We found no refund promise on the plan pages, the FAQ or the terms, and the fee is described as one-time rather than refundable. If a returned fee is part of your decision, ask support before buying rather than assuming it.</p><p>It will not present the split as a single number. The Prime line is explicit at 80% bi-weekly and 95% monthly; the Fly pages quote 70% and 80% in different places, and the buffer is 0.5% on one plan and 0.1% on the other. Those are small differences until the first payout is calculated, so they belong in writing before an order.</p>",
+        "more": "<h3>The Direct accounts, which have no evaluation at all</h3><p>Hola Prime also sells two accounts with no challenge phase, and they belong in a different conversation from the five above. The Direct Account is the older line: a 3% daily limit, a 7% end-of-day trailing floor, the 2% risk-per-trade rule from day one, news and weekend holding banned once live, and bi-weekly payouts at 80% with a 20% consistency score for the on-demand route. Direct Fly is the newer one: it starts in Take-Off mode with no challenge, unlocks Turbo mode and unlimited anytime payouts at a 2% profit milestone, and pays from day one.</p><p>Neither is an evaluation, so neither can be passed. They are also the most expensive way into the same funded stage: a $50,000 Direct Account costs more than a Prime challenge and arrives with a trailing floor rather than a static one. We list them so the catalogue is complete, not because they are the plan most buyers should take. A 2-Step Prime at $50,000 is cheaper, has a static floor and pays 95% monthly.</p><h3>The 2-Step Lite, which sits between them</h3><p>Hola Prime lists a 2-Step Lite in its objectives tabs, a lower-priced two-step whose exact numbers are shown inside the account-size widget rather than in the comparison table. We have left it out of the matrix for that reason: the five plans above are the ones with published targets on the rule pages, and a table that guessed the Lite's numbers would be worse than one that leaves a row for it. Ask support for its objectives before buying it, and compare the daily line with the floor the same way as for the others.</p>",
+        "history": "<p>Hola Prime is a young firm that scaled on two things: platforms and payout evidence. It offers MT5, cTrader, Match-Trader, TradeLocker and its own mobile app, where most of the market offers MetaTrader and one alternative. Traders in the United States and the United Kingdom are routed to Match-Trader and TradeLocker rather than MT5, which is one of the reasons the platform list is long.</p><p>The corporate structure is layered and stated on every page. Hola Prime Limited is registered in Hong Kong (76274750); Hola Prime Limited Cyprus (HE 454359) is a wholly owned subsidiary; MT5 services are provided by Hola Prime Ltd Mauritius under FSC licence GB24203729. The firm also lists ISO 9001, ISO 22301 and ISO/IEC 27001 certifications, and a published pass rate for the twelve months to 30 September 2026: 25.07% on forex and 32.17% on futures, among traders who bought an evaluation. That is a lower number than most marketing implies and a useful one.</p><p>The rule change log is the part worth reading before a purchase. It records, for example, that on 20 November 2026 the 1-Step Fly challenge floor moved from 5% to 6%, its consistency rule from 40% to 50%, news and weekend holding became allowed in the challenge phase only, and the funded trailing loss moved from 5% intraday to 5% end-of-day balance, along with a 2-Step Fly payout buffer cut from 0.5% to 0.1%. Each entry names what changed and links the rule. This is rare, and it is the reason this page quotes a date for every number.</p>",
+        "instruments": "<p>Forex is the core of the catalogue, with leverage of 50:1 on majors, 5:1 on exotics, 10:1 on indices and metals, 2:1 on commodities and 1:1 on crypto, with 2-Step Pro quoted at up to 100x. Swap-free and expert-advisor options are add-ons at checkout, not defaults, and the inactivity rule is one trade every 30 calendar days across every plan.</p><p>Capital allocation is capped: up to four $50,000 accounts, two $100,000 accounts or one $200,000 account, with a combined forex and futures ceiling of $800,000 and a lower country-specific limit for some jurisdictions. The firm does not serve residents of Afghanistan, Belarus, Burundi, China, Cuba, Congo, Sudan, Sri Lanka, North Korea or Yemen, and the prohibited-strategies list still applies in the challenge even on plans whose funded stage drops it.</p>",
+        "why": "<p>The summaries of Hola Prime online repeat one sentence, that it sells funded accounts with no rules, and stop there. What they leave out is that the sentence describes the funded stage of the Fly line and nothing else: the Fly challenge behind that account has a 3% daily line, a 6% static floor and a 50% consistency rule, and the Prime line's funded accounts carry a 2% risk-per-trade cap that most buyers do not discover until their first payout is reviewed.</p><p>The second thing worth knowing is the daily limit's base. Calculating 3% or 5% from the previous day's closing balance rather than the starting balance makes the line shrink exactly when the account is losing, and it makes the $200,000 two-step plans stricter than the $100,000 ones. That single mechanic decides more passes than the profit target does, and it is not visible in a percentage table.</p><p>The third is that this firm is unusually checkable. The Deloitte-reviewed payout report, the dated rule change log and the published pass rates are the sort of evidence a trader can use, and they are the reason this page is short on adjectives and long on numbers. We still re-read the plan before every order, because the log shows three changes to the Fly plans in a single November and a table written today can be wrong next month.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Hola Prime challenge for me?",
+          "a": "That is the service. You buy the evaluation in your own name, we trade it to target inside the plan's daily line, static floor and consistency rule for a flat $220, and the account moves to Sim. Funded at target. We do not resell accounts or log in to funded accounts."
+        },
+        {
+          "q": "Which Hola Prime plan is easiest to pass?",
+          "a": "2-Step Prime, for most traders: an 8% then a 5% target, a 5% daily line against a 10% floor, and no consistency rule in either phase. 1-Step Prime is shorter but stricter, because 10% has to be earned on a 3% daily line and a 6% floor with only two days to satisfy."
+        },
+        {
+          "q": "Is the Fly account really rule-free once funded?",
+          "a": "The daily loss limit, the 2% risk rule and the consistency requirement are gone, and there is no prohibited-strategies list on the funded stage. A trailing maximum loss remains, 5% end-of-day on 1-Step Fly and 6% on 2-Step Fly, locking at the starting balance, and 2-Step Fly caps orders at five lots. The challenge in front of it still has all three rules."
+        },
+        {
+          "q": "How is the Hola Prime daily loss limit calculated?",
+          "a": "As a percentage of the previous day's closing balance: 3% on the one-step plans and 5% on the two-step, dropping to 4% on 2-Step Prime and 2-Step Pro at $200,000. Day one uses the starting balance. Open profit does not raise it, and it is enforced against balance and equity, so open losses count immediately."
+        },
+        {
+          "q": "How do Hola Prime payouts work?",
+          "a": "Prime accounts pay bi-weekly at 80% after three profitable days of 0.5%, monthly at 95% after seven, or on demand at 80% with a 40% consistency score. Fly accounts pay anytime against a 0.5% or 0.1% buffer. Every request passes an account review of up to 24 business hours and is then paid within an hour, with a 2.5% processing fee and a $50 minimum."
+        },
+        {
+          "q": "Is the Hola Prime evaluation fee refunded?",
+          "a": "We found no refund promise on the plan pages, the FAQ or the terms. The fee is described as one-time and the account upgrades at target without an extra payment, but a returned fee is not part of the published terms. Ask support before buying if that matters to you."
+        },
+        {
+          "q": "What happens if I breach the 2% risk rule on a funded account?",
+          "a": "Exceeding 2% risk on a single trade idea can terminate the account. Overlapping positions and re-entries in the same direction within ten minutes are counted together, a stop-loss is mandatory, and the firm reserves the right to cut the limit to 1% for prohibited behaviour. Risk is measured from the stop, not from what the trade eventually loses."
+        },
+        {
+          "q": "Are these Hola Prime figures current?",
+          "a": "They were read from the plan objectives, comparison table, Fly pages, payout policy and rule change log on 6 December 2026. The firm changed the Fly plans on 10 and 20 November 2026 and publishes each change, so before an order we re-read the plan you are buying and tell you if anything has moved."
+        }
+      ]
     }
   ]
 }
