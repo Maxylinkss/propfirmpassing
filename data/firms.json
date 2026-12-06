@@ -1,0 +1,223 @@
+{
+  "updated": "2026-12-06",
+  "firms": [
+    {
+      "slug": "sharkfunded",
+      "name": "SharkFunded",
+      "short": "Shark Funded",
+      "aliases": [
+        "Shark Funded",
+        "SharkFunded",
+        "shark funded prop firm"
+      ],
+      "market": "CFD and forex",
+      "marketShort": "cfd",
+      "site": "https://sharkfunded.com/",
+      "platforms": "MetaTrader 5, with more than 300 instruments",
+      "sizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "headlineProgram": "Lite 2-Step",
+      "headlineSize": 50000,
+      "assumedRR": 1.5,
+      "title": "We Pass Your Shark Funded Challenge — Flat $220, Any Account Size",
+      "description": "We pass Shark Funded evaluations for a flat $220 at any account size: Lite, Prime, Strike or Instant. Rules re-read before we start, free 7-day demo, retries covered.",
+      "lede": "We pass Shark Funded challenges. That is the whole job: you buy the evaluation, we trade it to target under Shark Funded's own rulebook, and you get the account back at target with the statement to prove it. Flat $220 at any size, from $5,000 to $100,000, on any of the firm's evaluation products.",
+      "programs": [
+        {
+          "name": "Lite 2-Step",
+          "market": "CFD",
+          "target1": 6,
+          "target2": 6,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% base",
+          "payout": "Weekly, 7 trading days minimum",
+          "notes": "The cheapest route into a funded account and the one most traders should take first."
+        },
+        {
+          "name": "Lite 1-Step",
+          "market": "CFD",
+          "target1": 9,
+          "target2": null,
+          "daily": 3,
+          "max": 6,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% base",
+          "payout": "Weekly, 7 trading days minimum",
+          "notes": "One phase, a 9% target on a 3% daily limit. Same drawdown as the two-step, half the phases, one and a half times the target."
+        },
+        {
+          "name": "Prime 2-Step",
+          "market": "CFD",
+          "target1": 9,
+          "target2": 6,
+          "daily": 4,
+          "max": 10,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% base",
+          "payout": "Weekly",
+          "notes": "The widest room on the menu: a 10% maximum loss carrying a 9% first-phase target."
+        },
+        {
+          "name": "Strike 1-Step",
+          "market": "CFD",
+          "target1": 8,
+          "target2": null,
+          "daily": null,
+          "max": 3,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "None",
+          "split": "80% base",
+          "payout": "Between 24 hours and the firm's review window",
+          "notes": "No daily loss limit at all. The entire risk budget is a 3% maximum loss and an 8% target, which inverts every habit a drawdown-trained trader has."
+        },
+        {
+          "name": "Prime Instant",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 4,
+          "max": 7,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "Depends on the funded terms purchased",
+          "split": "Depends on the funded terms purchased",
+          "payout": "Daily requests",
+          "notes": "No evaluation. You are funded at purchase, with a 4% daily loss and a 7% maximum loss, and the funded-account rules apply from the first trade."
+        },
+        {
+          "name": "Instant Bolt",
+          "market": "CFD",
+          "target1": null,
+          "target2": null,
+          "daily": 3,
+          "max": 4,
+          "maxType": "static",
+          "minDays": null,
+          "consistency": "Not stated on the rule page",
+          "split": "70/30",
+          "payout": "A request every 24 hours",
+          "notes": "The tightest account on the site: 3% daily and 4% maximum, with a 30-day validity window on the account itself."
+        }
+      ],
+      "copy": {
+        "programs": "<p>Shark Funded does not sell one product. It sells seven, across three lines, and the differences between them decide whether a challenge is passable or not much better than a coin toss. Lite is the cheap line: a 3% daily loss against a 6% maximum. Prime is the wider line: a 4% daily against a 10% maximum. Bolt and Strike are the newer experiment, and Strike is the one worth understanding before anything else, because it removes the daily loss limit entirely.</p><p>What matters for a pass is not the target. It is the ratio between the daily loss limit and the maximum loss. On Lite 2-Step the account can absorb two full bad days before the maximum is gone, and only if the first is recovered from nothing. On Prime 2-Step it absorbs about two and a half. On Strike it absorbs one bad day, full stop, because a single 3% loss ends the account.</p><p>Every one of the evaluation products carries no consistency rule and no minimum trading days, which is unusual and works in a trader's favour. You can hit the target in one session. You can also lose the account in one session, which is what most traders do.</p>",
+        "dollars": "<p>Percentages hide how small these limits are. A 3% daily loss on a $5,000 Lite account is $150. That is fifteen pips of a half-lot on EURUSD, or one bad two-minute candle on gold. The same 3% on a $100,000 account is $3,000, which sounds generous until you price a position that risks anything near it.</p><p>Read the table by column, not by row. The maximum loss column is the total budget for the whole evaluation. The daily column is how much of it can vanish before the day is over. When the daily figure is half the maximum, as it is on every Lite account, one bad day consumes half the account's entire risk allowance, and the second bad day ends it.</p><p>The Strike line is the exception and the reason we treat it as a separate job: no daily figure at all, so every decision is measured against one number, 3%. A trader who is used to 'I can lose 3% today and still trade tomorrow' will lose a Strike account on the first afternoon.</p>",
+        "lost": "<p>Almost nobody fails a Shark Funded evaluation on the profit target. The target is arithmetic, and arithmetic can be ground out at small size over enough sessions. Accounts die on the daily loss limit, and they die in three recognisable ways.</p>",
+        "lostCards": [
+          {
+            "h": "The first loss of the day becomes the whole day",
+            "p": "A 3% daily limit on a $25,000 Lite account is $750. A trader who opens with one position risking $300, takes the loss, doubles up to recover, takes another, and is now down $700 with four hours of the session left. The next position breaches. The limit was never the problem. The recovery trade was."
+          },
+          {
+            "h": "Sizing for the target instead of for the limit",
+            "p": "A 6% target invites a trader to think in sixes: risk 2% a trade, three good trades, done by Wednesday. That works until the first two trades lose, at which point the account is 4% down with a 3% daily limit already breached earlier in the sequence. Targets should size nothing. The loss limit sizes everything."
+          },
+          {
+            "h": "Treating a static maximum as a trailing one",
+            "p": "Shark Funded's evaluation maximums are static: a fixed floor below the starting balance that does not follow profits upward. Traders coming from firms with trailing drawdowns over-manage in the opposite direction, refusing to give back any open profit because they expect the floor to rise behind them. It does not. A static floor means realised profit is banked and cannot be taken back by the rulebook, only by the market."
+          },
+          {
+            "h": "Ignoring the funded-side change",
+            "p": "The evaluation maximum and the funded maximum are not always the same, and a 1% maximum floating loss rule applies once funded. A trader who passes by holding a position through a 2% drawdown in profit has learned a habit that the funded account will punish, which turns a clean pass into a forfeited account within a week."
+          }
+        ],
+        "equity": "<p>The two lines below are the same target, the same limits and the same trader, separated by one decision. The upper path takes 0.5% risk per position, accepts nine losing trades across eleven sessions, and reaches 6% on day fourteen. The lower path takes its first three trades at 1.5% risk, loses two, and is inside the daily limit before the fourth.</p><p>Neither line is a forecast. They exist to make one point visible: with these limits a pass is a question of how much is risked per decision, not of how good the entries are.</p>",
+        "process": "<p>The service is deliberately boring, because boring is what survives a rulebook. Seven steps, in order, every account.</p>",
+        "processSteps": [
+          "You message us on Telegram with the firm, the program and the account size you are considering, before you buy anything.",
+          "We re-read that exact program's rule page on the day, because Shark Funded changes terms between lines and the differences matter more than the marketing.",
+          "We tell you plainly whether the program you picked is the one we would pick, and if it is not, which one is and why.",
+          "You buy the evaluation yourself, on your own account, in your own name. We never ask you to buy through us and we do not resell accounts.",
+          "You run the free seven-day demo first if you want to see the method on live prices before any money moves.",
+          "You send the credentials over Telegram. We trade to target inside the daily limit, with a hard stop on the day rather than a soft one.",
+          "At target you get the account back with the statement, and you decide whether to keep trading it yourself or take a second pass later."
+        ],
+        "rules": "<p>Four things in Shark Funded's rulebook get misread, and each one costs an account rather than a trade.</p><p><strong>The maximum loss is static, not trailing.</strong> A static floor sits at a fixed distance below the starting balance and stays there no matter how much profit is made. Traders arriving from firms with trailing drawdowns behave as though the floor is climbing behind them, refusing to give back a single dollar of open profit and holding a winner long past the point where it should have been closed. On a static floor that caution is unnecessary. Realised profit is banked, and the rulebook cannot take it back. The market can.</p><p><strong>The daily limit is measured from the day's opening balance or equity.</strong> That means the number resets, but the arithmetic is done against whatever the account was worth when the session opened, not against the starting balance of the evaluation. A trader who is 4% up on the week and then gives back 3% in one session is not in the same position as a trader who is flat and loses 3%: the first has breached the daily line even though the account is still in profit. This is the single most common way a profitable account dies.</p><p><strong>The floating rule only exists once you are funded.</strong> A 1% maximum floating loss applies to funded accounts. During the evaluation nothing of the sort applies, so a pass can be built on holding a losing position through a 2% dip and waiting for it to come back. That habit has no equivalent on the funded side, and the account is closed by a rule the evaluation never exercised.</p><p><strong>The split depends on the product.</strong> Shark Funded's pages do not agree with each other on the ceiling: the marketing pages advertise up to 90% or up to 100%, the help centre describes up to 100%, Bolt is written as a 70/30 split, and Strike is documented at 80% to the trader. None of that makes the firm unusable. It does mean the split for your exact product should be in writing before you trade it, and it is why we quote the product page rather than the homepage.</p><p>The reset time is the one figure we will not state. Several third-party rule trackers record it as undocumented for these programs, and a reset time that is assumed wrongly is worse than one that is checked at purchase. Ask support for it in writing, in your timezone, on the day you buy.</p>",
+        "worked": "<p>Take a $25,000 Lite 2-Step, the account most first-time buyers choose. The numbers are unforgiving in a way the percentages hide.</p><p>The profit target is $1,500. The maximum loss is also $1,500. That symmetry is the whole story of this product: the account has to earn exactly as much as it is allowed to lose, and one careless week cancels a good one. The daily line is $750, half the total budget.</p><p>At 0.5% risk per position, a loser costs $125 and a winner at 1.5R brings $187.50. Reaching $1,500 takes eight net winners. Losing $750 in a day takes six losses, which is a bad session but not a catastrophic one: a trader taking four positions a day and hitting a 40% win rate produces six losses across two days routinely.</p><p>At 1.5% risk, a loser costs $375 and a winner brings $562.50. The target now takes three net winners, which sounds like progress until you price the daily line: two consecutive losses is $750, and the day is over. A 40% win rate produces two consecutive losses in the first hour of most sessions.</p><p>Now the part that decides it. A trader aiming for $1,500 in a fortnight takes roughly fifteen to twenty positions. At a 45% win rate that is nine winners and eleven losers. At $125 a loss, the losers cost $1,375, the winners bring $1,687, and the account is $312 up after two weeks of ordinary trading quality. It needs four more weeks at that rate. This is why these evaluations take a month and not a weekend, and why the traders who finish them are the ones who were bored for most of it.</p><p>The same trader at $375 a loss has eleven losses costing $4,125 against a $1,500 maximum. The account is gone inside the first week and the reason recorded will be a drawdown breach, but the cause is that the position was three times the size the limit could carry.</p><p>Move the same trade to the $5,000 account and the figures shrink to the point where the product stops being a training exercise. The target is $300, the daily line $150, the maximum $300. A 0.5% risk position risks $25 and earns $37.50, so eight net winners still reach target, but eight net winners at $25 a decision is a fortnight of screen time for a $300 result. The fee is small, so the arithmetic works only if the point of the account is practice rather than income. Buy it to learn the platform and the reset, not to fund a lifestyle.</p><p>At $100,000 the reverse problem appears. The target is $6,000 on a $3,000 daily line, and the position sizes that were invisible on a small account now interact with everything else: spreads widen at the rollover, gold moves 1% in a minute, and a $3,000 daily loss is forty standard lots of EURUSD moving seven pips against you. Traders who scaled from $10,000 to $100,000 without changing anything but the number on the application form lose the larger account faster than they lost the small one, because they are still thinking in pips and the account is thinking in dollars.</p><p>Our rule for choosing a size is one line: pick the account where a 0.5% position is a number you would not agonise over, and let the target take as long as it takes. If the daily line is a figure you would feel, the account is too big for you today, whatever the profit target promises.</p>",
+        "handover": "<p>What you get back at target is short and checkable. A statement for the evaluation covering every closed position. A note of the rule references we worked to, quoted from the program page as it read on the day. The credentials, with two-factor authentication reset to your device rather than left on ours. And a plain summary of any day where the account came within one percentage point of the daily line, because those are the days that tell you whether the pass was skill or a good week.</p><p>Three things we do not do. We do not continue into the funded account: that phase is yours, and mixing it into a passing service is how traders end up with a payout decision made by somebody else. We do not submit KYC or a payout request on your behalf, because those are identity questions the firm has to answer with you. And we do not promise a payout. The evaluation ends at the target. The funded account has its own target, its own floor, and its own rules on news and floating loss, and every one of those is a separate test from the one we just passed.</p><p>If you want the account back at a specific moment, say so before we start. Otherwise the pass runs until the target is hit and the statement is sent the same day.</p>",
+        "sizing": "<p>Here is the arithmetic that decides most Shark Funded evaluations, using the Lite 2-Step as the example: a 6% target, a 3% daily limit, a 6% maximum loss.</p><p>At 0.5% risk per position with a 1.5 reward-to-risk ratio, each winner adds 0.75% and each loser costs 0.5%. Reaching 6% needs eight net winners. Twelve consecutive losses would be needed to breach the daily limit, which at normal position counts is not a realistic sequence. At 1.5% risk, four consecutive losses breach the daily limit on their own, and a trader taking three to five positions a day will meet four consecutive losses within a month without doing anything especially wrong.</p><p>That is the whole argument for small size: not that it wins more, but that it makes the daily limit almost unreachable by accident.</p>",
+        "payout": "<p>Passing is not the same as getting paid, and Shark Funded's funded terms are where the two diverge. The published cadence is a payout request every 24 hours on the daily products and weekly on the Lite line, with a minimum of seven trading days before a Lite request. Payouts are processed in USDT or an e-wallet, with a $10 minimum withdrawal, and requests are described as processed within 24 to 48 hours after checks, weekends excluded.</p><p>The base profit split is 80%, and the site's own pages do not agree on the ceiling. The about page advertises up to 90%, the help centre says up to 100%, the Bolt rule page states a 70/30 split, and Strike is written as 80% to the trader. None of that is a reason to avoid the firm, but it is a reason to get the split for your exact product in writing before you trade it. We quote figures only from the page for the product you are buying.</p><p>Two funded-side rules do most of the damage to traders who passed on the evaluation and assumed the same rules applied. A 1% maximum floating loss rule applies once funded, which closes trades that the evaluation would have tolerated. And news trading, which is allowed during the evaluation, is restricted on funded accounts. A pass built on holding through red-folder releases is a pass built on a habit the funded account will not accept.</p>",
+        "fit": "<p>Which Shark Funded product to buy is a question about your temperament, not about the target. Written as plainly as we can put it:</p>",
+        "fits": [
+          {
+            "profile": "First evaluation, smallest sensible spend",
+            "program": "Lite 2-Step",
+            "why": "The cheapest route with the widest margin between daily and maximum loss. Six percent twice at 3% daily is the most forgiving shape on the menu."
+          },
+          {
+            "profile": "Wants one phase, hates waiting",
+            "program": "Lite 1-Step",
+            "why": "One 9% target on the same 3% daily and 6% maximum. Half the phases, one and a half times the target: it is a faster and harder version of the same account."
+          },
+          {
+            "profile": "Experienced, wants room to be wrong",
+            "program": "Prime 2-Step",
+            "why": "A 4% daily against a 10% maximum. The only Shark Funded evaluation where a normal distribution of losing days does not immediately threaten the account."
+          },
+          {
+            "profile": "Trades without a daily loss habit",
+            "program": "Strike 1-Step",
+            "why": "No daily limit, a 3% maximum and an 8% target. Only take this if you already stop out on your own terms, because the rulebook will not do it for you."
+          },
+          {
+            "profile": "Already funded elsewhere, wants a second account now",
+            "program": "Prime Instant",
+            "why": "No evaluation, a 4% daily and a 7% maximum from day one. The trade-off is that funded-side rules apply immediately, including the tighter maximum."
+          }
+        ],
+        "limits": "<p>Three things this page will not do.</p><p>It will not promise a funded payout. A pass ends at the evaluation. The funded account has its own target, its own drawdown floor and its own rules on news, floating loss and profit split, and those are governed by terms that a passing service cannot test for you.</p><p>It will not pretend the rules are stable. Shark Funded has run at least seven products across three lines and has retired and renamed products before. Every figure on this page was read from the firm's own program pages and rule articles in December 2026. Where a figure matters to your decision, we re-read it on the day you order and tell you if it has moved.</p><p>And it will not hide the restriction list. Shark Funded does not accept traders resident in the United States, North Korea or Pakistan, and a passing service cannot change your residency status or the KYC that follows a payout request. Check you are eligible before buying an evaluation, not after passing it.</p>",
+        "history": "<p>Shark Funded is a Cyprus-registered CFD firm that arrived in the prop space promising something the sector had made rare: daily payouts. Its differentiator is not the challenge design, which follows the industry template closely, but the cadence on the funded side, with performance reward requests advertised inside 24 hours and an average processing time the firm puts at around six hours.</p><p>That promise explains the product line. Seven programs across Lite, Prime and Bolt look like indecision until you read them as an attempt to cover every trader's budget: a $24 route in at the bottom, a $178 route at $100,000 on Lite two-step, a no-daily-limit experiment in Strike, and instant accounts for people who would rather not sit an evaluation at all.</p><p>For our purposes the history matters for one reason. A firm that ships new products quickly also changes terms quickly, and a page like this one goes stale in weeks. That is why we do not publish a rule table and walk away. The table below is dated, we re-read the program page before every order, and if a figure has changed between your read and your purchase, we tell you before we touch the account.</p>",
+        "instruments": "<p>Everything runs on MetaTrader 5, with the firm advertising more than 300 instruments across forex majors, minors and exotics, metals, energy, indices, and crypto pairs. Evaluation leverage is advertised up to 1:100, weekend holding is allowed, and news trading is permitted during the evaluation and restricted once funded. Commissions differ by product: Prime Instant is documented at $7 per standard lot round turn, and the evaluation lines carry their own spreads rather than a separate commission.</p><p>Practically, the instrument list matters for one reason: 3% of a $5,000 account is $150, and there is no combination of gold, indices and exotics at 1:100 leverage where $150 is a comfortable stop. The leverage is not the risk. Position size is, and the leverage only makes it easier to build a position that the stop cannot survive.</p><p>Our own trading on Shark Funded stays in the majors, sized so that the 3% daily line is twelve losing trades away rather than four. If you want the account traded on gold and US30 during New York, tell us before ordering and we will say no, because those instruments turn a 3% daily limit into a two-trade limit on a bad afternoon.</p>",
+        "why": "<p>This page exists because the search results for Shark Funded are almost entirely rule summaries. They will tell you the target is 6% and the daily loss is 3%. None of them tell you what that means at your account size, why the account dies on a Tuesday rather than at the target, or what to do about it. We pass these evaluations for a living, so we wrote the page we would want to read before buying one.</p><p>There is a second reason. A passing service is a strange thing to buy from a page that does not name the firm's rules, and most of the pages in this market do not: they list brands, promise a percentage, and leave the arithmetic to a chat message. That works until the buyer reads the rulebook and finds the maximum loss was static all along, or that the daily line is measured from the opening balance rather than the starting balance. Writing the rules out first is not generosity. It is the only way the conversation that follows is about the account instead of about whether the provider knows what it is doing.</p><p>We also wrote it because the search results for this firm all say the same four numbers in the same order, and none of them answer the question a buyer actually has: what does a 3% daily line mean for the position I want to take on Thursday. If this page answers that, it has done its job even for traders who never buy anything.</p>"
+      },
+      "faq": [
+        {
+          "q": "Can you pass a Shark Funded challenge for me?",
+          "a": "That is what this page is for. You buy the evaluation in your own name, we trade it to target under the firm's rules for a flat $220, and you get the account back at target with the statement. We do not resell accounts or log in to funded accounts."
+        },
+        {
+          "q": "Which Shark Funded program should I buy if I want the highest chance of a pass?",
+          "a": "Lite 2-Step at the size you can afford to lose, for most people. It has the widest ratio between the daily loss and the maximum loss, no consistency rule and no minimum trading days, so a bad session costs a third of the account's risk budget rather than half of it."
+        },
+        {
+          "q": "Does the $220 price change with account size?",
+          "a": "No. It is flat from $5,000 to $100,000, and across Lite, Prime and Strike. The work is the same either way: reach the target without breaching the daily or maximum loss."
+        },
+        {
+          "q": "What happens if the evaluation is breached?",
+          "a": "Retries are covered. Tell us what happened, we read the statement, and we go again on a new account. What we cannot do is recover a breached account, because Shark Funded terminates it immediately when the maximum loss is touched."
+        },
+        {
+          "q": "Is news trading allowed during a Shark Funded evaluation?",
+          "a": "Yes during the evaluation, and restricted once funded. That distinction is the most common trap for traders who pass: a method built on red-folder releases does not transfer to the funded account, and the account can be closed for a trade the evaluation would have allowed."
+        },
+        {
+          "q": "How long does a Shark Funded pass usually take?",
+          "a": "On a 6% target at a 3% daily limit, with position sizing that keeps the daily line twelve losses away, most accounts reach target inside two to four weeks of sessions. Faster is possible and is usually a sign of sizing that would have breached the daily limit on a different week."
+        },
+        {
+          "q": "Do the figures on this page still match the firm?",
+          "a": "They were read from Shark Funded's own program pages and rule articles on 6 December 2026, and the firm changes terms between products without a changelog. Before an order we re-read the page for your exact program and tell you if anything has moved. If it has, the plan changes before the account is touched, not after."
+        },
+        {
+          "q": "Can I watch the account being traded?",
+          "a": "Yes on a demo before you buy, which is what the free seven-day test is for: you see the method on live prices with no evaluation at risk. Once a real evaluation is running we send a daily note with the position count, the day's P&L and the distance to the daily line, and the statement covers every closed position at handover."
+        }
+      ]
+    }
+  ]
+}
