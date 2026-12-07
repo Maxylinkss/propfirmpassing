@@ -36,14 +36,14 @@ const SITE = {
   name: 'Prop Firm Passing',
   domain: 'propfirmpassing.space',
   url: 'https://propfirmpassing.space',
-  title: 'Prop Firm Passing Service: Flat $220, Any Firm, Any Size',
+  title: 'Prop Firm Rules: 20 Firms, Targets and Drawdown Compared',
   description:
-    'Prop firm passing service: your evaluation traded to target for a flat $220 at any account size. Free 7-day demo test, retries covered, firm rules checked first.',
+    "Prop firm rules for 20 firms, read from each firm's own rulebook: profit target, daily and maximum loss in dollars, drawdown type and payout split. Flat $220 pass.",
   lastReviewed: '2026-12-05',
   // Date the document itself last changed, which is not the date the figures were
   // read: a structural edit should refresh the sitemap entry without claiming the
   // prices were re-checked. Used only for sitemap lastmod.
-  updated: '2026-12-06',
+  updated: '2026-12-07',
   // The one outbound link to the sibling site. It lives here rather than in
   // content/index.html because every layout() page carries the same footer, so the
   // homepage and 404.html cannot drift apart.
@@ -1021,6 +1021,50 @@ function lostCards(firm) {
   return `<div class="card-grid">\n        ${cards}\n      </div>`;
 }
 
+// The homepage's primary artifact now: every firm's headline plan on one scale, so the
+// page answers "what are this firm's rules" before it asks for an order. Dollars are
+// used where the firm publishes dollars, because a percentage of a balance is not the
+// number a trader has to survive.
+function rulesMatrix(firms) {
+  const cell = (firm, p, key) => {
+    const v = dollarAt(firm, p, key, firm.headlineSize);
+    if (v == null) return key === 'daily' ? 'None' : DASH;
+    if (firm.dollarMode) return usd(v);
+    return p[key] + '%';
+  };
+  const rows = firms.map((firm) => {
+    const p = headline(firm);
+    return {
+      cells: [
+        (firm.display || firm.name) + '|' + firm.slug,
+        firm.market,
+        p.name + MIDDOT + usd(firm.headlineSize),
+        cell(firm, p, 'target1'),
+        cell(firm, p, 'daily'),
+        cell(firm, p, 'max') + ' ' + p.maxType,
+        p.split
+      ]
+    };
+  });
+  // The first cell carries "name|slug" so the table can link the firm to its own page
+  // without a second column of identical anchors.
+  const t = table({
+    columns: [
+      'Firm',
+      'Market',
+      'Headline program',
+      'Profit target',
+      'Daily loss',
+      'Maximum loss',
+      'Profit split'
+    ],
+    rows
+  });
+  return t.replace(/<th scope="row">([^|<]+)\|([^<]+)<\/th>/g, (m, name, slug) =>
+    `<th scope="row"><a href="/${slug}/">${name}</a></th>`
+  );
+}
+
 function firmsIndex(firms, current) {
   const links = firms
     .filter((f) => f.slug !== current)
@@ -1515,6 +1559,7 @@ function build() {
     '{{SNAPSHOT_LABEL}}': esc(snapshot.label),
     '{{FAQ_COUNT}}': String(faq.items.length),
     '{{FAQ}}': faqBlock(faq),
+    '{{RULES_MATRIX}}': rulesMatrix(firms),
     '{{FIRM_GRID}}': firmsIndex(firms, null),
     '{{FIRM_COUNT}}': String(firms.length),
     '{{TELEGRAM_URL}}': TELEGRAM.url,
