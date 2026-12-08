@@ -38,7 +38,7 @@ const SITE = {
   url: 'https://propfirmpassing.space',
   title: 'Prop Firm Rules: 20 Firms, Targets and Drawdown Compared',
   description:
-    "Prop firm rules for 20 firms, read from each firm's own rulebook: profit target, daily and maximum loss in dollars, drawdown type and payout split. Flat $220 pass.",
+    "Prop firm rules for 20 firms, read from each firm's own rulebook: targets, daily and max loss in dollars, drawdown type and payout split. $220 pass or 25% funded account management.",
   lastReviewed: '2026-12-05',
   // Date the document itself last changed, which is not the date the figures were
   // read: a structural edit should refresh the sitemap entry without claiming the
@@ -182,7 +182,7 @@ function schema(snapshot, faq) {
         name: SITE.name,
         url: SITE.url + '/',
         sameAs: [TELEGRAM.url],
-        description: 'Managed prop firm evaluation passing service.'
+        description: 'Prop firm evaluation passing service and funded account management.'
       },
       {
         '@type': 'WebSite',
@@ -208,6 +208,23 @@ function schema(snapshot, faq) {
           '@type': 'Offer',
           price: '220',
           priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+          url: TELEGRAM.url
+        }
+      },
+      {
+        '@type': 'Service',
+        '@id': SITE.url + '/#account-management',
+        name: 'Funded prop firm account management',
+        serviceType: 'Funded prop firm account management',
+        description:
+          "Ongoing management of a funded prop firm account at any firm, for 25% of each payout and nothing charged up front, subject to the firm's own funded terms permitting third-party account management.",
+        url: SITE.url + '/#manage',
+        areaServed: 'Worldwide',
+        provider: { '@id': SITE.url + '/#organization' },
+        offers: {
+          '@type': 'Offer',
+          description: '25% of each payout, charged only when a payout is made',
           availability: 'https://schema.org/InStock',
           url: TELEGRAM.url
         }
@@ -275,6 +292,7 @@ ${schemaData ? `<script type="application/ld+json">\n${JSON.stringify(schemaData
       ${(
         navItems || [
           { href: linkBase + '#order', label: 'Order — $220', cls: 'nav-order' },
+          { href: linkBase + '#manage', label: 'Manage — 25%' },
           { href: linkBase + '#demo', label: 'Demo test' },
           { href: linkBase + '#cost', label: 'Prices' },
           { href: linkBase + '#firms', label: 'Firm terms' },
