@@ -160,6 +160,7 @@ strong { font-weight: 660; }
 /* ------------------------------------------------------------------- order */
 
 .order-band { padding: 0 0 42px; }
+.order-band + .order-band { border-top: 1px solid var(--line); padding-top: 42px; }
 .order-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 360px;
