@@ -100,6 +100,7 @@ const GUIDES = [
     title: 'How a Prop Firm Passing Service Works: The Credentials, the Demo, the Handover',
     desc:
       'What a passing service actually does with your account, which credentials you should and should not send, what the firm sees during the evaluation, and what the word passed does not cover.',
+    hero: '01-desk.jpg',
     updated: '2026-12-13'
   },
   {
@@ -108,6 +109,7 @@ const GUIDES = [
     title: 'Third-Party Trading Rules at Prop Firms: What to Check Before You Pay',
     desc:
       'The four phrases to search for in a rulebook, the three ways firms word the rule, what a breach costs at payout review, and how to get an answer in writing before you pay anyone.',
+    hero: '01-contract.jpg',
     updated: '2026-12-13'
   },
   {
@@ -116,6 +118,7 @@ const GUIDES = [
     title: 'Prop Firm Retry Cost vs a Flat Passing Fee: The Arithmetic',
     desc:
       'Evaluation fee divided by your pass rate is the real cost of retrying a challenge. A worked table at a $550 fee, the five things the formula leaves out, and which route fits which situation.',
+    hero: '01-calculator.jpg',
     updated: '2026-12-13'
   }
 ];
@@ -1681,6 +1684,7 @@ function guidePage(guide) {
           description: guide.desc,
           url: canonical,
           mainEntityOfPage: canonical,
+          image: SITE.url + '/assets/guides/' + guide.slug + '/' + guide.hero,
           datePublished: guide.updated,
           dateModified: guide.updated,
           inLanguage: 'en',
@@ -1800,6 +1804,14 @@ function build() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   fs.copyFileSync(path.join(ROOT, 'assets', 'style.css'), path.join(OUT, 'assets', 'style.css'));
   written.push('assets/style.css');
+
+  // Guide photographs, one folder per guide. Copied rather than committed to docs/
+  // for the same reason the pages are generated: docs/ is build output.
+  const guideImages = path.join(ROOT, 'assets', 'guides');
+  if (fs.existsSync(guideImages)) {
+    fs.cpSync(guideImages, path.join(OUT, 'assets', 'guides'), { recursive: true });
+    written.push('assets/guides/');
+  }
 
   written.push(write('vps/index.html', vpsPage()));
   fs.copyFileSync(path.join(ROOT, 'assets', 'vps.css'), path.join(OUT, 'assets', 'vps.css'));

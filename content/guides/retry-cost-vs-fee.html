@@ -16,6 +16,16 @@
     <p>The same logic applied to a flat fee <strong>F</strong> whose retries are covered: you pay F once, so the expected cost is F divided by the chance the provider actually gets it done, call that <strong>q</strong>.</p>
     <p class="callout"><strong>Expected cost of a flat fee = F / q</strong></p>
     <p>The flat fee is cheaper whenever F/q is less than f/p. Everything else - the firm, the size, the plan - only changes which numbers go into those two expressions.</p>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/01-calculator.jpg" alt="A desk calculator next to a stack of paper receipts and a pen" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>Two divisions decide the comparison. The hard part is not the arithmetic but the two numbers going in, one of which you know and one of which you do not.</figcaption>
+    </figure>
+
+    <h3>Why it is a division and not a multiplication</h3>
+    <p>People read "the fee is $550 and I failed three times" as $1,650 and stop. That figure is the past, not the estimate. What matters going forward is the distribution of outcomes, and a success rate is exactly the summary of that distribution you need: at a 30 percent pass rate, one attempt in three succeeds on average, so the average cost of a success is the fee times a bit more than three.</p>
+    <p>The same trick works for anything with a repeated cost and an uncertain outcome: job applications, exam retakes, and dating all reduce to cost divided by hit rate. What makes this case worth writing down is the size of the ratio. At a 20 percent pass rate you are paying five times the sticker price for one account, and most people budgeting for an evaluation have not multiplied by five.</p>
+    <p>There is one simplification to admit. The formula assumes attempts are independent, which is not quite true: repeated failures tell you something, either about the strategy or about the rulebook, so a real trader should expect p to move after each failure. Section 4 handles that. The formula is the starting point, not the answer.</p>
   </div>
 </section>
 
@@ -23,6 +33,12 @@
   <div class="wrap">
     <h2>2. Worked table: a $550 evaluation</h2>
     <p>Take a $550 evaluation fee, which is a middle-of-the-range figure for a $100,000 CFD plan, and a flat passing fee of F = $220. The third column is the delivery rate at which the flat fee stops being the cheaper route, solved from F/q = f/p.</p>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/02-coins.jpg" alt="Four small stacks of coins at different heights on a plain surface" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>Each stack is one attempt. The number of stacks you will need is a fact about you, not about the provider, and it is the first thing to write down.</figcaption>
+    </figure>
+
     <div class="table-scroll">
       <table>
         <thead><tr><th>Your pass rate</th><th>Expected spend retrying</th><th>Flat fee wins above this delivery rate</th></tr></thead>
@@ -39,6 +55,25 @@
     </div>
     <p class="figure-note">Read the third column as the honest test of a provider, not a forecast of one. At a 30% pass rate, $220 is the cheaper route unless the provider delivers on less than 12% of the accounts it takes.</p>
     <p>Two things follow. The first is that retrying is expensive at any pass rate a real trader actually has, and the fee table on the <a href="/#cost">price section</a> of the home page is not where you should be looking for a bargain. The second is that the arithmetic has moved the risk: a buyer comparing prices is comparing the wrong numbers, because the only number that matters is q, and nobody hands you that.</p>
+
+    <h3>The same table at other fees</h3>
+    <p>$550 is one point on a wide range. The threshold scales linearly: halve the evaluation fee and the required delivery rate halves with it.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Evaluation fee</th><th>Cost per success at a 25% pass rate</th><th>Delivery rate the $220 fee must beat</th></tr></thead>
+        <tbody>
+          <tr><td>$149</td><td>$596</td><td>37%</td></tr>
+          <tr><td>$299</td><td>$1,196</td><td>18%</td></tr>
+          <tr><td>$550</td><td>$2,200</td><td>10%</td></tr>
+          <tr><td>$1,000</td><td>$4,000</td><td>5.5%</td></tr>
+          <tr><td>$2,500</td><td>$10,000</td><td>2.2%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The bottom rows are where the flat fee looks unbeatable and where the maths hides a trap. A $2,500 evaluation is usually a large account at a premium firm, and the same premium firms are the ones with the strictest funded rules and the longest review. The fee route buys the pass; it does not buy the payout, which is the next section's subject.</p>
+
+    <h3>Where the break-even sits for you</h3>
+    <p>The middle column of the first table is the only number most people need. Find your pass rate, read across, and compare with what you would actually spend over the next six months. If the answer is under a few hundred dollars, the flat fee has nothing to sell you. If the answer is four figures, the question changes from "is this worth $220" to "who can I trust with it".</p>
   </div>
 </section>
 
@@ -46,6 +81,12 @@
   <div class="wrap">
     <h2>3. What the table leaves out</h2>
     <p>Five things sit outside the formula and each one changes the answer.</p>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/03-bars.jpg" alt="A printed bar chart on paper with three green bars of different heights, seen at an angle" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>A bar chart is an average of outcomes that felt nothing like an average. The formula is the same idea: useful for a decision, useless for a feeling.</figcaption>
+    </figure>
+
     <ul>
       <li><strong>Time.</strong> An attempt runs two to four weeks in most rulebooks, and a minimum trading-day rule sets the floor. Retrying four times is a quarter of a year, not four clicks.</li>
       <li><strong>The refund on first payout.</strong> Several firms refund the evaluation fee with the first payout, so the self-funding route gets part of the fee back on success. That lowers f without changing anything else. Check whether your firm does this before you trust the table.</li>
@@ -53,12 +94,22 @@
       <li><strong>Currency and tax.</strong> Evaluation fees are quoted in dollars, pounds or euros. A £449 fee is roughly $565 at the exchange rate on the day, so convert before comparing. Add VAT if your firm charges it.</li>
       <li><strong>Non-delivery.</strong> If a provider takes the money and produces nothing, the fee route costs F with no account at the end. That is the risk q measures, and it is why the <a href="/guides/how-passing-services-work/">demo test</a> exists: it is the only part of q you can see before paying.</li>
     </ul>
+
+    <h3>Time is the one that gets forgotten</h3>
+    <p>A month of evaluation is a month in which nothing else is happening with that capital. For most people the cost is not the fee, it is the six weeks. Put a number on your own time - even a rough one - and add it to both sides. Four attempts of three weeks is twelve weeks; one pass with a two-week overrun is four. The flat fee route wins on calendar even when it loses on cash.</p>
+    <p>That cuts both ways. If the flat fee route takes three weeks longer than promised, the difference has been paid in time and no part of the contract mentions it. Ask for the expected completion date in writing, and ask what happens if it slips.</p>
   </div>
 </section>
 
 <section class="section alt">
   <div class="wrap">
     <h2>4. Which route to pick, by situation</h2>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/04-planner.jpg" alt="A weekly planner page with empty day boxes and a green pen across it, seen from above" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>Write the attempts into a calendar before choosing. Most people who think they have a cash problem find a calendar problem.</figcaption>
+    </figure>
+
     <div class="table-scroll">
       <table>
         <thead><tr><th>Your situation</th><th>Route that usually makes sense</th></tr></thead>
@@ -72,9 +123,217 @@
       </table>
     </div>
     <p>The last row is what <a href="/">this site sells</a>: $220 flat at any account size, retries covered while the evaluation runs, and the funded rules stated before the account comes back. It is not free money and it is not a promise about a payout. It is one line in the table above, priced.</p>
+
+    <h3>The four cases where the flat fee wins outright</h3>
+    <ol>
+      <li><strong>You have failed twice already on the same plan.</strong> The third attempt is not independent: you have evidence that this plan does not fit you, and the formula assumes otherwise.</li>
+      <li><strong>You cannot trade during the firm's news windows.</strong> Many rulebooks ban holding through major releases. If your working hours collide with the windows, the evaluation is a calendar puzzle you cannot win with more money.</li>
+      <li><strong>Your pass rate is under 20 percent and you have no funded account.</strong> The expected spend is over $2,750 before the time cost. That is a budget line, not a fee.</li>
+      <li><strong>You want one account, once.</strong> The flat fee is a bad deal for a trader who wants ten attempts on ten firms, and a good deal for a trader who wants the job done once and to move on to the funded rules.</li>
+    </ol>
+
+    <h3>The three where it does not</h3>
+    <ol>
+      <li><strong>You are close.</strong> A 15 percent shortfall on the target that you can fix in one plan change is worth fixing yourself. You learn nothing from buying a pass, and the funded stage will ask the same question in a month.</li>
+      <li><strong>The firm forbids it.</strong> Then the arithmetic is irrelevant; the answer is in <a href="/guides/third-party-trading-rules/">the second guide</a>.</li>
+      <li><strong>You cannot verify the provider.</strong> Without a demo login and a written retry term, q is unknown and the expected cost is unknown. An unknown in the numerator is not a bargain.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>5. Your own numbers, in six lines</h2>
+    <p>Do this on paper. It takes five minutes and produces a single figure that is comparable across every route, including the one this site sells.</p>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/05-path.jpg" alt="A fork in a quiet country path through soft green trees in misty morning light" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>Two routes, one decision. The one on the right is faster only if you know what is at the end of it.</figcaption>
+    </figure>
+
+    <ol>
+      <li><strong>Your pass rate.</strong> Not your best month. Attempts that produced a funded account, divided by attempts, over your last year. If it is zero, use 10 percent and treat the result as a lower bound on cost.</li>
+      <li><strong>Your evaluation fee.</strong> The exact number, in the currency you pay, with tax and card fees added.</li>
+      <li><strong>Attempts per year you can afford.</strong> This is the real constraint, and it is usually lower than the number you would like.</li>
+      <li><strong>Weeks per attempt.</strong> Read the minimum trading days on the plan page and add the days you actually have free.</li>
+      <li><strong>The flat fee and its retry term.</strong> F, plus what happens if the first attempt fails.</li>
+      <li><strong>Your hour value.</strong> Optional, and the number people lie about most. Use your wage, not your ambition.</li>
+    </ol>
+
+    <h3>The arithmetic on a real shape</h3>
+    <p>Take a trader with a 20 percent pass rate, a $550 fee, and three weeks per attempt. Expected attempts: five. Expected spend: $2,750. Expected calendar: fifteen weeks, before counting the weeks where nothing is available to trade. Now the flat fee: $220, four weeks, with retries covered while the account is live. Even if the provider needs two attempts to finish, the spend is $220 plus four to eight weeks.</p>
+    <p>The comparison is not close at that pass rate, and it is still not a recommendation. The recommendation depends on q, and q is a fact about a provider, not about arithmetic. The formula only tells you what q has to be for the fee route to make sense, which at a 20 percent pass rate is 8 percent.</p>
+
+    <h3>Why 8 percent is the number to remember</h3>
+    <p>It is the bar a provider must clear to be worth more than doing the work yourself. It sounds low, and that is the point: at a low pass rate, almost any provider that delivers at all is cheaper than retrying. The failure mode is not "delivers less often than advertised". It is "does not deliver", which is why the demo and the written retry term matter more than the price by an order of magnitude.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>6. Why a flat fee is the price it is</h2>
+    <p>A flat fee that covers retries has to be higher than one attempt's worth of work, because the provider absorbs the failures. That is not a marketing story; it is the same arithmetic as section 1, read from the other side of the desk.</p>
+    <p>Suppose a provider's own delivery rate is 70 percent on one attempt. To finish 100 accounts it runs about 143 attempts. Its cost is therefore the cost of one attempt times 1.43, and any price below that is a loss it must make up somewhere: a faster method, a cheaper operator, or a promise it does not keep. A fee that looks impossibly low is a statement about one of those three.</p>
+    <p>The same calculation explains why a flat fee is often quoted per size rather than per hour. The hours do not scale with the account; the risk per trade does, and the provider's exposure to a breach grows with the size. A provider quoting one price at every size has decided that the work is the same, which is true, and that its risk is bounded by the retry term, which is only true if the retry term is written down.</p>
+
+    <p class="callout"><strong>Price and cost are different sentences. A low price with an unknown delivery rate is not cheaper; it is unmeasured.</strong></p>
+
+    <h3>The three things the fee has to cover</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Cost</th><th>What it is</th><th>Who bears it if the fee does not</th></tr></thead>
+        <tbody>
+          <tr><td>The successful attempts</td><td>Trading the accounts that finish inside the term</td><td>The provider</td></tr>
+          <tr><td>The failed attempts</td><td>Breaches and accounts that run out of time before reaching target</td><td>The provider, if retries are covered; you, if they are not</td></tr>
+          <tr><td>The declined accounts</td><td>Firms whose rules prohibit the work, and plans that cannot be traded</td><td>Nobody. This is the cost of doing the terms check first</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The third row is free and it is where a serious provider spends the most time, because a declined account is a client who was told the truth before paying. It is also the only row you can test for yourself, at the cost of one message.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>7. A six-month worked example</h2>
+    <p>Two traders, the same firm, the same $100,000 plan at a $550 fee, six months to spend. Trader A retries alone; Trader B buys one flat-fee pass at $220 and uses the saved weeks to trade a funded account from a second, smaller firm.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th></th><th>Trader A, retrying</th><th>Trader B, flat fee</th></tr></thead>
+        <tbody>
+          <tr><td>Spend on evaluations</td><td>2 attempts at $550: $1,100</td><td>$550 for the evaluation, $220 for the pass</td></tr>
+          <tr><td>Weeks used</td><td>6 to 8</td><td>4 to 5</td></tr>
+          <tr><td>Outcome at month six</td><td>One funded account, or none if the second fails</td><td>One funded account, plus the weeks to trade it</td></tr>
+          <tr><td>What was learned</td><td>How the firm's rules behave in practice</td><td>What a provider's handover looks like</td></tr>
+          <tr><td>Risk carried</td><td>A third attempt at $550 if the second fails</td><td>That the provider does not deliver, in which case $220 is lost</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The example is deliberately kind to Trader A: it gives a 50 percent pass rate, which is high, and it gives the second attempt a real chance. At a 20 percent rate the same six months holds six attempts at $550, and the probability of at least one success is 74 percent, not the 100 percent that people assume when they budget for "a few retries".</p>
+    <p>That 74 percent is the most useful number in this section. It says that a quarter of traders who spend $3,300 over six months on retries end the half-year with no funded account at all, and it says so before any consideration of the weeks lost. The flat fee route has its own failure case, which is the provider that does not deliver, and it is a failure that arrives once rather than five times.</p>
+    <p>There is a version of the comparison that favours retrying and it is worth stating plainly. A trader who is improving, whose last three attempts each ended closer to target, is buying information with each fee. The flat fee route buys none of that information back; it buys a result. If the goal is a funded account this quarter, buy the result. If the goal is a funded account for years, the information may be worth more than the quarter.</p>
+    <p>What the example cannot show is the funded stage. Trader A, having passed twice, has two sets of funded rules to manage and knows the firm from the inside. Trader B has one. The route that is cheaper on cash is not automatically the route that produces a better funded account, and the example is a decision aid, not a recommendation.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>8. The number nobody can measure: q</h2>
+    <p>A pass rate is knowable. A provider's delivery rate is not, for three reasons that all sound like excuses and are all real.</p>
+    <ul>
+      <li><strong>Selection.</strong> A provider's own record contains only the accounts it accepted. It declines the firms it cannot trade and the sizes it does not want, so its success on the accounts it took is not the success you would get.</li>
+      <li><strong>Survivorship.</strong> Failed accounts are quieter than passed ones. The statements that circulate are the ones that worked.</li>
+      <li><strong>Incentives.</strong> A provider is paid before the outcome. That is true of most services, and it is why the retry term, not the pass rate, is the number that matters in the contract.</li>
+    </ul>
+
+    <figure class="photo">
+      <img src="/assets/guides/retry-cost-vs-fee/06-wallet.jpg" alt="A leather wallet and a folded statement on a dark wooden desk in soft side light" width="1100" height="733" loading="lazy" decoding="async">
+      <figcaption>Money moves before the result arrives on both routes. The difference is which side carries the risk of a failure, and for how long.</figcaption>
+    </figure>
+
+    <h3>What you can measure instead</h3>
+    <p>Three proxies, in ascending order of usefulness.</p>
+    <ol>
+      <li><strong>The retry term.</strong> A provider who covers retries while the evaluation is live has put its own money where its claim is. A provider who charges again after a breach has told you its own view of q.</li>
+      <li><strong>The demo.</strong> Watch it for a week. You will not learn q, but you will learn whether the thing exists and whether the operator trades like a person with a plan.</li>
+      <li><strong>The refusal.</strong> Ask about a firm whose rules prohibit third-party trading. A provider who says "we cannot do that firm" has shown you a decision boundary, and a business with boundaries is one whose other claims are more likely to be true.</li>
+    </ol>
+    <p>Notice what is not on the list: testimonials, screenshots and a pass rate in a headline. All three can be true and still tell you nothing about the next account.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>9. When to retry, and what to change first</h2>
+    <p>Retrying is the right answer more often than providers like to admit, provided something changes between attempts. An identical second attempt has the same pass rate as the first, and that is the definition of paying twice for one outcome.</p>
+
+    <h3>The four things worth changing</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>What failed</th><th>Change</th><th>Expected effect on p</th></tr></thead>
+        <tbody>
+          <tr><td>The daily line</td><td>Halve the risk per trade. Target takes longer, the line stops being a coin flip</td><td>Large, and the cheapest change on the list</td></tr>
+          <tr><td>One outsized loss</td><td>Fix a maximum stop in ticks, not in money</td><td>Large, but only if it is mechanical</td></tr>
+          <tr><td>The news window</td><td>Trade around the calendar instead of through it</td><td>Medium, and mostly about avoiding zero days</td></tr>
+          <tr><td>The plan itself</td><td>Switch to a plan whose drawdown type matches how you trade</td><td>Medium to large, and it costs a new fee</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>If you cannot name which row you are in, the second attempt is a repeat, and the expected spend is f/p again. That is the case where the flat fee is genuinely the better buy, because it is the only route that stops the repetition.</p>
+
+    <h3>The cheap version of retrying</h3>
+    <p>Before paying any fee again, do the thing that costs nothing: read the plan page again and write down the six numbers (target, maximum loss, daily line, minimum days, news rule, weekend rule). Most repeat failures are one number that was misread. Then take the smallest account size the firm offers and prove the change on it. A $5,000 pass is not the business goal, but it is a cheap test of whether the change worked.</p>
+    <p>That is also the honest test of a provider. If your own retry plan names a specific rule and a specific change, the flat fee route is buying speed, not competence. If it names nothing, the flat fee route is buying competence, and that is a much bigger claim to check.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>10. Questions the formula raises</h2>
+    <h3>Is the flat fee cheaper if my pass rate is high?</h3>
+    <p>No. At a 50 percent pass rate your expected spend is $1,100 against $220, so the flat fee is still cheaper on cash - but you are paying for something you can do, and the funded stage is where your effort would be better spent.</p>
+
+    <h3>Does a refund of the evaluation fee change the answer?</h3>
+    <p>Yes, and it moves in favour of retrying. If the fee comes back with the first payout, f is close to zero in the successful case, so the expected cost falls sharply. Check the rule before comparing: it usually applies only to the funded stage, which means the retry route has to succeed twice to collect.</p>
+
+    <h3>What about the fee on a small account?</h3>
+    <p>Small accounts have the same arithmetic and a lower absolute number. A $30,000 plan at $180 and a 20 percent pass rate is $900 expected, which is four times the flat fee. The ratio does not care about size; the budget does.</p>
+
+    <h3>Can I split the difference?</h3>
+    <p>Sometimes. Some traders buy one flat-fee pass on the firm where their plan fits and retry themselves on a second firm as a control. That is a reasonable experiment, and it costs what the two attempts cost. It also produces a real number for q that nobody else can give you.</p>
+
+    <h3>Should I count the funded stage in the comparison?</h3>
+    <p>Not in the fee, and yes in the decision. The pass does not include a payout, so the funded rules sit outside both routes. They matter because a cheap pass into a plan whose consistency cap you cannot meet is the most expensive option on the page: you paid for an account you cannot draw from without breaching.</p>
+
+    <h3>Does a bigger account change the arithmetic?</h3>
+    <p>Only through the fee. Expected spend is the fee divided by the pass rate, so a larger account with the same fee and the same rate has the same expected spend and a larger payout if it works. That is exactly why the flat fee is the more interesting product at large sizes, and why the delivery rate matters more there than the price.</p>
+
+    <h3>What if the provider fails and I have already paid?</h3>
+    <p>That is q in its worst case, and the answer lives in the payment method and the written term, not in the arithmetic. A card payment has a chargeback route; a transfer to a personal wallet does not. The cost of a total failure is F, and the only defence is paying in a way that leaves a record.</p>
+
+    <h3>How should I compare two providers with the same price?</h3>
+    <p>By the three things the price cannot show: what happens on a failure, what evidence exists before you pay, and whether the provider will decline a firm whose rules prohibit the work. Two providers at the same price are not the same product, and the one that answers those three questions with specifics is the one whose delivery rate is nearer its claim.</p>
+
+    <h3>Is it worth paying for a pass on a firm I have already passed at?</h3>
+    <p>Rarely. If you can pass at a firm, the money is better spent on the funded account's own constraints, which start where the evaluation ends. The exception is a firm whose funded rules you have never survived: then the pass buys you nothing that a smaller account and a consistent week would not buy more cheaply.</p>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>11. The whole thing on one page</h2>
+    <p>If you read nothing else, read this section and write the six numbers into a note.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Step</th><th>What to do</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Write down your pass rate from real attempts</td><td>The formula is only as good as the number going in</td></tr>
+          <tr><td>2</td><td>Divide the fee by that rate</td><td>That is the cost of one successful attempt, before time</td></tr>
+          <tr><td>3</td><td>Add the weeks, and the weeks you actually have free</td><td>Calendar is the constraint most traders hit first</td></tr>
+          <tr><td>4</td><td>Divide the flat fee by the delivery rate you can verify</td><td>An unknown delivery rate makes the fee option unmeasured, not cheap</td></tr>
+          <tr><td>5</td><td>Check whether the firm permits the work</td><td>If not, both routes are closed and the arithmetic is irrelevant</td></tr>
+          <tr><td>6</td><td>Choose the route you can test before paying</td><td>The demo is the only evidence available in advance</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Three sentences that summarise the arithmetic</h3>
+    <ul>
+      <li>Retrying costs the fee divided by your pass rate, not the fee.</li>
+      <li>A flat fee costs the price divided by the provider's delivery rate, which you cannot measure and can only partly check.</li>
+      <li>The cheaper route is the one with the smaller of those two numbers, and the safer one is the one whose weak number you can see.</li>
+    </ul>
+
+    <h3>What this page is not saying</h3>
+    <p>It is not saying a flat fee is always right. At a high pass rate, with a firm whose rules you know and a funded account already in hand, retrying yourself is the better use of money and the better use of the decision. Nor is it saying that every provider is worth checking. Most are small operations, the evidence is thin for all of them, and the only parts you can test before paying are the demo, the written retry term and the willingness to decline a firm. Nor is it saying that the fee route removes risk. It moves risk: from a series of attempts to a single payment against an unknown delivery rate. Whether that is a good trade depends on the provider, and the provider is the part arithmetic cannot judge.</p>
+
     <div class="cta-row">
       <a class="btn btn-tg" href="{{TELEGRAM_URL}}" target="_blank" rel="noopener">{{TG_ICON}}<span>Run the numbers for your firm</span></a>
       <a class="btn btn-ghost" href="/guides/">All three guides</a>
     </div>
+    <p class="figure-note">Send your firm, plan and account size, and the expected cost on both routes comes back with the numbers written out.</p>
   </div>
 </section>

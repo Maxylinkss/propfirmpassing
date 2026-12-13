@@ -287,6 +287,30 @@ ol.toc li.toc-order a::before { content: "→ "; color: var(--accent); font-weig
 .figure-head p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 74ch; }
 .figure-note { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-3); }
 
+/* Photographs on the guide pages. Fixed ratio so the columns above and below the
+   picture do not jump while the file downloads, and the caption sits at the same
+   size as a figure note. */
+.photo { margin: 28px 0; }
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--alt);
+}
+.photo figcaption {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--ink-3);
+  max-width: 82ch;
+}
+@media (min-width: 880px) {
+  .photo { margin: 34px 0; }
+}
+
 .flow {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
