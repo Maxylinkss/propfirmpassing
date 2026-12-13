@@ -87,6 +87,41 @@ const VPS = {
   ]
 };
 
+// Editorial pages. They answer the questions the sales page has to assume, and they
+// exist so the domain is not made only of offer pages: a site of 21 commercial URLs
+// and nothing else gives Google no reason to index any of them. Each body lives in
+// content/guides/<slug>.html and is written without reference to the price table
+// except where it is the subject, so the three do not read as one template. Listed
+// here rather than discovered, so the hub, the sitemap and the build cannot disagree.
+const GUIDES = [
+  {
+    slug: 'how-passing-services-work',
+    kicker: 'Guide 1 of 3',
+    title: 'How a Prop Firm Passing Service Works: The Credentials, the Demo, the Handover',
+    desc:
+      'What a passing service actually does with your account, which credentials you should and should not send, what the firm sees during the evaluation, and what the word passed does not cover.',
+    updated: '2026-12-13'
+  },
+  {
+    slug: 'third-party-trading-rules',
+    kicker: 'Guide 2 of 3',
+    title: 'Third-Party Trading Rules at Prop Firms: What to Check Before You Pay',
+    desc:
+      'The four phrases to search for in a rulebook, the three ways firms word the rule, what a breach costs at payout review, and how to get an answer in writing before you pay anyone.',
+    updated: '2026-12-13'
+  },
+  {
+    slug: 'retry-cost-vs-fee',
+    kicker: 'Guide 3 of 3',
+    title: 'Prop Firm Retry Cost vs a Flat Passing Fee: The Arithmetic',
+    desc:
+      'Evaluation fee divided by your pass rate is the real cost of retrying a challenge. A worked table at a $550 fee, the five things the formula leaves out, and which route fits which situation.',
+    updated: '2026-12-13'
+  }
+];
+
+const GUIDES_URL = SITE.url + '/guides/';
+
 // Old addresses, all retired when the tracker collapsed into one page. The host is
 // Netlify, so these are real 301s from a _redirects file rather than the meta-refresh
 // stubs GitHub Pages forced. Anything not listed here falls through to 404.html.
@@ -299,7 +334,8 @@ ${schemaData ? `<script type="application/ld+json">\n${JSON.stringify(schemaData
           { href: linkBase + '#rules', label: 'Rules' },
           { href: linkBase + '#verify', label: 'Checks' },
           { href: linkBase + '#proof', label: 'Evidence' },
-          { href: linkBase + '#faq', label: 'FAQ' }
+          { href: linkBase + '#faq', label: 'FAQ' },
+          { href: '/guides/', label: 'Guides' }
         ]
       )
         .map((i) => `<a${i.cls ? ` class="${i.cls}"` : ''} href="${esc(i.href)}">${esc(i.label)}</a>`)
@@ -1532,10 +1568,140 @@ ${
     schemaData: firmSchema(firm),
     navItems: [
       { href: '/firms/', label: 'All firms' },
+      { href: '/guides/', label: 'Guides' },
       { href: '/#cost', label: 'Price' },
       { href: '/#steps', label: 'How it works' },
       { href: '/#proof', label: 'Evidence' },
       { href: '/#faq', label: 'FAQ' },
+      { href: '/', label: 'Order ' + DASH + ' $220', cls: 'nav-order' }
+    ]
+  });
+}
+
+// The guides hub. One page, three cards, and the same layout as /firms/ so a guide
+// does not look like a different site from the one it sits under.
+function guidesHubPage() {
+  const cards = GUIDES.map(
+    (g, i) =>
+      `<a class="firm-card" href="/guides/${esc(g.slug)}/">` +
+      `<span class="firm-card-kicker">${esc(g.kicker)}</span>` +
+      `<strong>${esc(g.title.split(':')[0])}</strong>` +
+      `<span class="firm-card-copy">${esc(g.desc.split('. ')[0].replace(/\.$/, ''))}.</span>` +
+      `<span class="firm-card-cta">Read guide ${i + 1}</span>` +
+      `</a>`
+  ).join('\n        ');
+
+  const body = `
+<section class="intro">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / Guides</p>
+    <p class="eyebrow">Three guides, no offer</p>
+    <h1>Prop firm passing: the parts the price does not explain</h1>
+    <p class="lede">These three pages answer the questions a buyer asks before an order and a trader asks before a second attempt: what a passing service does with an account, what a firm's rulebook says about someone else trading it, and what retrying actually costs in money and weeks. They are written to be useful if you never buy anything here.</p>
+    <div class="cta-row"><a class="btn btn-ghost" href="/firms/">The 20 firm rule sets</a><a class="btn btn-ghost" href="/#cost">What a pass costs</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>The guides</h2>
+    <div class="firm-cards">
+        ${cards}
+    </div>
+    <p class="figure-note">All three are dated ${esc(GUIDES[0].updated)} and are revised when a rulebook they quote changes. Where a firm's own wording is used, it is quoted from that firm's document and the firm page carries the read date.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>The terms check comes before the fee</h2>
+    <p class="lede">Send your firm and exact plan name. The clause on who may trade the account comes back quoted, before any payment is discussed.</p>
+    <div class="cta-row"><a class="btn btn-tg" href="${TELEGRAM.url}" target="_blank" rel="noopener">${TG_ICON}<span>Message ${esc(TELEGRAM.handle)}</span></a></div>
+  </div>
+</section>
+`;
+
+  return layout({
+    title: 'Prop Firm Passing Guides: How It Works, the Rules, the Arithmetic',
+    desc:
+      'Three guides to prop firm passing services: what you hand over and what the firm sees, what a rulebook says about third-party trading, and what retrying a challenge really costs.',
+    canonical: GUIDES_URL,
+    body,
+    linkBase: '/',
+    schemaData: {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': GUIDES_URL,
+      url: GUIDES_URL,
+      name: 'Prop firm passing guides',
+      isPartOf: { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url + '/', name: SITE.name },
+      hasPart: GUIDES.map((g) => ({
+        '@type': 'Article',
+        headline: g.title,
+        url: SITE.url + '/guides/' + g.slug + '/',
+        dateModified: g.updated
+      }))
+    },
+    navItems: [
+      { href: '/guides/', label: 'Guides' },
+      { href: '/firms/', label: 'Firms' },
+      { href: '/#cost', label: 'Price' },
+      { href: '/', label: 'Order ' + DASH + ' $220', cls: 'nav-order' }
+    ]
+  });
+}
+
+function guidePage(guide) {
+  const source = path.join(ROOT, 'content', 'guides', guide.slug + '.html');
+  const body = fs
+    .readFileSync(source, 'utf8')
+    .split('{{TELEGRAM_URL}}')
+    .join(TELEGRAM.url)
+    .split('{{TG_ICON}}')
+    .join(TG_ICON);
+
+  if (body.includes('{{')) throw new Error('Unreplaced token left in content/guides/' + guide.slug + '.html');
+
+  const canonical = SITE.url + '/guides/' + guide.slug + '/';
+  const orgRef = { '@type': 'Organization', '@id': SITE.url + '/#organization', name: SITE.name, url: SITE.url + '/' };
+
+  return layout({
+    title: guide.title,
+    desc: guide.desc,
+    canonical,
+    body,
+    linkBase: '/',
+    schemaData: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          '@id': canonical + '#article',
+          headline: guide.title,
+          description: guide.desc,
+          url: canonical,
+          mainEntityOfPage: canonical,
+          datePublished: guide.updated,
+          dateModified: guide.updated,
+          inLanguage: 'en',
+          author: orgRef,
+          publisher: orgRef,
+          isPartOf: { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url + '/', name: SITE.name }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+            { '@type': 'ListItem', position: 2, name: 'Guides', item: GUIDES_URL },
+            { '@type': 'ListItem', position: 3, name: guide.title.split(':')[0], item: canonical }
+          ]
+        }
+      ]
+    },
+    navItems: [
+      { href: '/guides/', label: 'Guides' },
+      { href: '/firms/', label: 'Firms' },
+      { href: '/#cost', label: 'Price' },
       { href: '/', label: 'Order ' + DASH + ' $220', cls: 'nav-order' }
     ]
   });
@@ -1613,6 +1779,12 @@ function build() {
     written.push(write(firm.slug + '/index.html', firmPage(firm, firms)));
   }
 
+  // Editorial pages, in the same block as the pages they are linked from.
+  written.push(write('guides/index.html', guidesHubPage()));
+  for (const guide of GUIDES) {
+    written.push(write('guides/' + guide.slug + '/index.html', guidePage(guide)));
+  }
+
   // Netlify reads _redirects from the publish directory, and the build wipes that
   // directory, so the file is generated here rather than committed. A 301 is the
   // only redirect type that tells Google the old URL is permanently gone.
@@ -1662,6 +1834,11 @@ function build() {
         `  <url><loc>${SITE.url}/${f.slug}/</loc><lastmod>${
           f.updated || SITE.updated
         }</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>`
+    ),
+    `  <url><loc>${GUIDES_URL}</loc><lastmod>${GUIDES[0].updated}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>`,
+    ...GUIDES.map(
+      (g) =>
+        `  <url><loc>${SITE.url}/guides/${g.slug}/</loc><lastmod>${g.updated}</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>`
     )
   ].join(String.fromCharCode(10));
 
@@ -1681,6 +1858,10 @@ ${sitemapEntries}
   console.log(`Source snapshot: ${file} (prices read ${snapshot.passingServices.checked}, rules read ${snapshot.firms.forex.checked})`);
   console.log(`Page: ${countWords(html)} words, ${kb} KB html, ${cssKb} KB css, 0 image requests, 0 JS`);
   console.log(`FAQ entries: ${faq.items.length}`);
+  console.log(
+    `Guides: /guides/ + ${GUIDES.length} pages - ` +
+      GUIDES.map((g) => `/${'guides'}/${g.slug}/ (${countWords(fs.readFileSync(path.join(OUT, 'guides', g.slug, 'index.html'), 'utf8'))} words)`).join(', ')
+  );
   console.log(
     `VPS page: /vps/ — ${(fs.statSync(path.join(OUT, 'vps', 'index.html')).size / 1024).toFixed(1)} KB html, ` +
       `${VPS.plans.length} plans from $${VPS.plans[0].price}`

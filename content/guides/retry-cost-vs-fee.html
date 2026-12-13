@@ -1,0 +1,80 @@
+<section class="intro">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Retry cost vs a flat fee</p>
+    <p class="eyebrow">Guide 3 of 3</p>
+    <h1>Retry cost vs a flat passing fee: the arithmetic, with your numbers</h1>
+    <p class="lede">A challenge fee is not paid once. It is paid every time an attempt fails, so the real cost of passing a challenge yourself is the fee divided by your success rate. Put that next to a flat fee and the comparison stops being about price at all: it becomes a question about whether the provider delivers what it sold.</p>
+    <p class="micro">Written 13 December 2026. The fee figures below are examples with stated assumptions, not quotes from any firm.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>1. The formula</h2>
+    <p>If each attempt succeeds with probability <strong>p</strong>, and each attempt costs <strong>f</strong>, the expected number of attempts is 1/p and the expected spend is:</p>
+    <p class="callout"><strong>Expected cost of retrying = f / p</strong></p>
+    <p>The same logic applied to a flat fee <strong>F</strong> whose retries are covered: you pay F once, so the expected cost is F divided by the chance the provider actually gets it done, call that <strong>q</strong>.</p>
+    <p class="callout"><strong>Expected cost of a flat fee = F / q</strong></p>
+    <p>The flat fee is cheaper whenever F/q is less than f/p. Everything else - the firm, the size, the plan - only changes which numbers go into those two expressions.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>2. Worked table: a $550 evaluation</h2>
+    <p>Take a $550 evaluation fee, which is a middle-of-the-range figure for a $100,000 CFD plan, and a flat passing fee of F = $220. The third column is the delivery rate at which the flat fee stops being the cheaper route, solved from F/q = f/p.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Your pass rate</th><th>Expected spend retrying</th><th>Flat fee wins above this delivery rate</th></tr></thead>
+        <tbody>
+          <tr><td>10%</td><td>$5,500</td><td>4%</td></tr>
+          <tr><td>15%</td><td>$3,667</td><td>6%</td></tr>
+          <tr><td>20%</td><td>$2,750</td><td>8%</td></tr>
+          <tr><td>25%</td><td>$2,200</td><td>10%</td></tr>
+          <tr><td>30%</td><td>$1,833</td><td>12%</td></tr>
+          <tr><td>40%</td><td>$1,375</td><td>16%</td></tr>
+          <tr><td>50%</td><td>$1,100</td><td>20%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="figure-note">Read the third column as the honest test of a provider, not a forecast of one. At a 30% pass rate, $220 is the cheaper route unless the provider delivers on less than 12% of the accounts it takes.</p>
+    <p>Two things follow. The first is that retrying is expensive at any pass rate a real trader actually has, and the fee table on the <a href="/#cost">price section</a> of the home page is not where you should be looking for a bargain. The second is that the arithmetic has moved the risk: a buyer comparing prices is comparing the wrong numbers, because the only number that matters is q, and nobody hands you that.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>3. What the table leaves out</h2>
+    <p>Five things sit outside the formula and each one changes the answer.</p>
+    <ul>
+      <li><strong>Time.</strong> An attempt runs two to four weeks in most rulebooks, and a minimum trading-day rule sets the floor. Retrying four times is a quarter of a year, not four clicks.</li>
+      <li><strong>The refund on first payout.</strong> Several firms refund the evaluation fee with the first payout, so the self-funding route gets part of the fee back on success. That lowers f without changing anything else. Check whether your firm does this before you trust the table.</li>
+      <li><strong>Funded rules.</strong> A pass that breaches a consistency cap on the payout is not a pass in money terms, whichever route produced it.</li>
+      <li><strong>Currency and tax.</strong> Evaluation fees are quoted in dollars, pounds or euros. A £449 fee is roughly $565 at the exchange rate on the day, so convert before comparing. Add VAT if your firm charges it.</li>
+      <li><strong>Non-delivery.</strong> If a provider takes the money and produces nothing, the fee route costs F with no account at the end. That is the risk q measures, and it is why the <a href="/guides/how-passing-services-work/">demo test</a> exists: it is the only part of q you can see before paying.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>4. Which route to pick, by situation</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Your situation</th><th>Route that usually makes sense</th></tr></thead>
+        <tbody>
+          <tr><td>You have passed a challenge before and the funded stage is where you lost it</td><td>Retry yourself. The evaluation is not your problem; the funded rules are, and a passing service ends at the handover.</td></tr>
+          <tr><td>You have failed the same plan three times on the same rule</td><td>Fix the rule first. Paying someone else to avoid a daily line you keep touching moves the loss, not the cause.</td></tr>
+          <tr><td>You trade a strategy the rulebook's daily limit does not fit</td><td>A pass does not change the funded rules. Read <a href="/firms/">the firm's page</a> before buying either route.</td></tr>
+          <tr><td>You have a funded account worth managing and no time to trade it</td><td>Management is a different product with a different price, usually a share of payouts rather than a flat fee.</td></tr>
+          <tr><td>You want the evaluation done while you keep your own risk off the table</td><td>A flat fee with retries covered, ordered after the terms check and after a demo you can log into.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The last row is what <a href="/">this site sells</a>: $220 flat at any account size, retries covered while the evaluation runs, and the funded rules stated before the account comes back. It is not free money and it is not a promise about a payout. It is one line in the table above, priced.</p>
+    <div class="cta-row">
+      <a class="btn btn-tg" href="{{TELEGRAM_URL}}" target="_blank" rel="noopener">{{TG_ICON}}<span>Run the numbers for your firm</span></a>
+      <a class="btn btn-ghost" href="/guides/">All three guides</a>
+    </div>
+  </div>
+</section>
